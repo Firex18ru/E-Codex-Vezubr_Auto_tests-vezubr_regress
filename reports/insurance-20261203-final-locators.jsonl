@@ -1,0 +1,4 @@
+{"host": "expeditor.vezubr.com", "locator": "creation_ok_button", "count": 1, "visible_enabled": 1}
+{"host": "expeditor.vezubr.com", "locator": "test_contract_link", "count": 1, "visible_enabled": 1}
+{"host": "expeditor.vezubr.com", "locator": "confirm_deactivation_button", "count": 1, "visible_enabled": 1}
+{"host": "expeditor.vezubr.com", "locator": "deactivation_ok_button", "count": 1, "visible_enabled": 1}

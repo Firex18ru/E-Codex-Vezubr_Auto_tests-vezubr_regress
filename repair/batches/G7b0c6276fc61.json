@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "ElementClickInterceptedException",
+    "evidence": "undetermined",
+    "page": "",
+    "element": "",
+    "selector": "",
+    "count": null,
+    "visible": 0,
+    "route": "/new-order/city",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_scenarios.py::test_scenario_one_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_scenarios.py_test_scenario_one_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_scenarios.py_test_scenario_one_lkz[lkz]_2026.11.25.22.32.47.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

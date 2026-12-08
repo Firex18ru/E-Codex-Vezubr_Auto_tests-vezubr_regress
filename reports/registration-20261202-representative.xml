@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="51.879" timestamp="2026-12-02T20:13:49.462791+04:00" hostname="FirexPC"><testcase classname="tests.test_registration_new" name="test_simple_registration_new_lkz_with_email[without_login]" time="51.385"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'Reference element' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff6326c0f05]
+E   	(No symbol) [0x7ff6325c1db0]
+E   	(No symbol) [0x7ff632443433]
+E   	(No symbol) [0x7ff632c85fb1]
+E   	(No symbol) [0x7ff632c8620c]
+E   	(No symbol) [0x7ff632cb4607]
+E   	(No symbol) [0x7ff632475b01]
+E   	(No symbol) [0x7ff63245bea1]
+E   	(No symbol) [0x7ff63245d1d3]
+E   	(No symbol) [0x7ff632b60f0f]
+E   	(No symbol) [0x7ff632b87638]
+E   	(No symbol) [0x7ff632b7af28]
+E   	(No symbol) [0x7ff6327de62e]
+E   	(No symbol) [0x7ff6325d16f3]
+E   	(No symbol) [0x7ff6325cc304]
+E   	(No symbol) [0x7ff6325cc494]
+E   	(No symbol) [0x7ff6325b509c]
+E   	(No symbol) [0x7ffdcdf7dda7]
+E   	(No symbol) [0x7ffdcf819c6c]
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_registration_new.py:131: in test_simple_registration_new_lkz_with_email
+    reg.fill_registration_form(temp_email, "Тест", "Пользователь")
+pages\registration_page.py:487: in fill_registration_form
+    self.click_button(self.complete_button, do_assert=True)
+base\base_class.py:563: in click_button
+    self.assert_element_text(element_dict, wait_type=wait_type, match_type=match_type)
+base\base_class.py:343: in assert_element_text
+    element = self.get_element(element_info, wait_type=wait_type)['element']
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'Reference element' is not clickable within 10s</failure></testcase></testsuite></testsuites>

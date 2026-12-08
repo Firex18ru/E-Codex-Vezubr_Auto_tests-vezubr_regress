@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="3" time="105.025" timestamp="2026-12-02T19:02:47.189117+04:00" hostname="FirexPC"><testcase classname="tests.test_agreement_add_lke" name="test_agreement_client_add_lke[lke]" time="32.926"><failure message="AssertionError: Expected '02.12.2026', but found '01.01.2045'.">tests\test_agreement_add_lke.py:57: in test_agreement_client_add_lke
+    add_agr.assert_element_text(add_agr.agr_date_finish, data, wait_type='visible')
+base\base_class.py:355: in assert_element_text
+    assert re.fullmatch(re.escape(expected_value), value_word), \
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: Expected '02.12.2026', but found '01.01.2045'.</failure></testcase><testcase classname="tests.test_tariff_attach_lke" name="test_tariff_attach_client_lke[lke]" time="40.006" /><testcase classname="tests.test_extra_agreement_add_lkp" name="test_extra_agreements_client_add_lkp[lkp]" time="31.324" /></testsuite></testsuites>

@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "timeout_located",
+    "evidence": "zero_matches",
+    "page": "user_add_page.User",
+    "element": "choice_contractor",
+    "selector": "(//input[@class='ant-checkbox-input'])[2]",
+    "count": 0,
+    "visible": 0,
+    "route": "/profile/users/:id",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_user_operations_lke.py::test_user_contractor_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_user_operations_lke.py_test_user_contractor_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_user_operations_lke.py_test_user_contractor_lke[lke]_2026.11.26.00.03.02.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

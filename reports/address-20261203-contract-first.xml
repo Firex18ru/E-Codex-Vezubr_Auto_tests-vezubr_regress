@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="4" skipped="0" tests="4" time="151.311" timestamp="2026-12-03T14:05:37.694446+04:00" hostname="FirexPC"><testcase classname="tests.test_address_add" name="test_address_add_lkz[lkz]" time="41.874"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'delete_ok_button' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message:
+
+During handling of the above exception, another exception occurred:
+tests\test_address_add.py:82: in test_address_add_lkz
+    add_address.click_button(add_address.delete_ok_button, wait="lst", do_assert=True)
+&lt;string&gt;:11: in observe
+    ???
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'delete_ok_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_address_edit" name="test_address_edit_lkz[lkz]" time="33.826"><failure message="selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element &lt;li role=&quot;option&quot; id=&quot;undefined-1&quot; unselectable=&quot;on&quot; class=&quot;ant-select-dropdown-menu-item&quot; aria-selected=&quot;false&quot; style=&quot;user-select: none;&quot;&gt;...&lt;/li&gt; is not clickable at point (775, 802). Other element would receive the click: &lt;div tabindex=&quot;-1&quot; class=&quot;ant-modal-wrap &quot; role=&quot;dialog&quot; aria-labelledby=&quot;rcDialogTitle3&quot;&gt;...&lt;/div&gt;&#10;  (Session info: chrome=158.0.8127.38); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception&#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;(No symbol) [0x7ff7586d2c85]&#10;&#09;(No symbol) [0x7ff7585d4b20]&#10;&#09;(No symbol) [0x7ff758444313]&#10;&#09;(No symbol) [0x7ff758c55a42]&#10;&#09;(No symbol) [0x7ff758c5405a]&#10;&#09;(No symbol) [0x7ff758c51f4f]&#10;&#09;(No symbol) [0x7ff758c516e0]&#10;&#09;(No symbol) [0x7ff758c46362]&#10;&#09;(No symbol) [0x7ff758c62b4a]&#10;&#09;(No symbol) [0x7ff758c45da9]&#10;&#09;(No symbol) [0x7ff758c45d40]&#10;&#09;(No symbol) [0x7ff758478551]&#10;&#09;(No symbol) [0x7ff75845d3f1]&#10;&#09;(No symbol) [0x7ff75845e723]&#10;&#09;(No symbol) [0x7ff758b36cdf]&#10;&#09;(No symbol) [0x7ff758b583b8]&#10;&#09;(No symbol) [0x7ff758b4ca88]&#10;&#09;(No symbol) [0x7ff7587faede]&#10;&#09;(No symbol) [0x7ff7585e4003]&#10;&#09;(No symbol) [0x7ff7585debd4]&#10;&#09;(No symbol) [0x7ff7585ded64]&#10;&#09;(No symbol) [0x7ff7585c796c]&#10;&#09;(No symbol) [0x7ffdcdf7dda7]&#10;&#09;(No symbol) [0x7ffdcf819c6c]">tests\test_address_edit.py:101: in test_address_edit_lkz
+    add_address.dropdown_without_input(add_address.loading_type_select, "Задняя")
+base\base_class.py:980: in dropdown_without_input
+    option_element.click()
+.venv\Lib\site-packages\selenium\webdriver\remote\webelement.py:119: in click
+    self._execute(Command.CLICK_ELEMENT)
+.venv\Lib\site-packages\selenium\webdriver\remote\webelement.py:572: in _execute
+    return self._parent.execute(command, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py:458: in execute
+    self.error_handler.check_response(response)
+.venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py:233: in check_response
+    raise exception_class(message, screen, stacktrace)
+E   selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element &lt;li role="option" id="undefined-1" unselectable="on" class="ant-select-dropdown-menu-item" aria-selected="false" style="user-select: none;"&gt;...&lt;/li&gt; is not clickable at point (775, 802). Other element would receive the click: &lt;div tabindex="-1" class="ant-modal-wrap " role="dialog" aria-labelledby="rcDialogTitle3"&gt;...&lt;/div&gt;
+E     (Session info: chrome=158.0.8127.38); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff7586d2c85]
+E   	(No symbol) [0x7ff7585d4b20]
+E   	(No symbol) [0x7ff758444313]
+E   	(No symbol) [0x7ff758c55a42]
+E   	(No symbol) [0x7ff758c5405a]
+E   	(No symbol) [0x7ff758c51f4f]
+E   	(No symbol) [0x7ff758c516e0]
+E   	(No symbol) [0x7ff758c46362]
+E   	(No symbol) [0x7ff758c62b4a]
+E   	(No symbol) [0x7ff758c45da9]
+E   	(No symbol) [0x7ff758c45d40]
+E   	(No symbol) [0x7ff758478551]
+E   	(No symbol) [0x7ff75845d3f1]
+E   	(No symbol) [0x7ff75845e723]
+E   	(No symbol) [0x7ff758b36cdf]
+E   	(No symbol) [0x7ff758b583b8]
+E   	(No symbol) [0x7ff758b4ca88]
+E   	(No symbol) [0x7ff7587faede]
+E   	(No symbol) [0x7ff7585e4003]
+E   	(No symbol) [0x7ff7585debd4]
+E   	(No symbol) [0x7ff7585ded64]
+E   	(No symbol) [0x7ff7585c796c]
+E   	(No symbol) [0x7ffdcdf7dda7]
+E   	(No symbol) [0x7ffdcf819c6c]</failure></testcase><testcase classname="tests.test_address_add" name="test_address_add_lke[lke]" time="36.810"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'delete_ok_button' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message:
+
+During handling of the above exception, another exception occurred:
+tests\test_address_add.py:155: in test_address_add_lke
+    add_address.click_button(add_address.delete_ok_button, wait="lst", do_assert=True)
+&lt;string&gt;:11: in observe
+    ???
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'delete_ok_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_address_edit" name="test_address_edit_lke[lke]" time="34.870"><failure message="selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element &lt;li role=&quot;option&quot; id=&quot;undefined-1&quot; unselectable=&quot;on&quot; class=&quot;ant-select-dropdown-menu-item&quot; aria-selected=&quot;false&quot; style=&quot;user-select: none;&quot;&gt;...&lt;/li&gt; is not clickable at point (775, 868). Other element would receive the click: &lt;div tabindex=&quot;-1&quot; class=&quot;ant-modal-wrap &quot; role=&quot;dialog&quot; aria-labelledby=&quot;rcDialogTitle3&quot;&gt;...&lt;/div&gt;&#10;  (Session info: chrome=158.0.8127.38); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception&#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;(No symbol) [0x7ff7586d2c85]&#10;&#09;(No symbol) [0x7ff7585d4b20]&#10;&#09;(No symbol) [0x7ff758444313]&#10;&#09;(No symbol) [0x7ff758c55a42]&#10;&#09;(No symbol) [0x7ff758c5405a]&#10;&#09;(No symbol) [0x7ff758c51f4f]&#10;&#09;(No symbol) [0x7ff758c516e0]&#10;&#09;(No symbol) [0x7ff758c46362]&#10;&#09;(No symbol) [0x7ff758c62b4a]&#10;&#09;(No symbol) [0x7ff758c45da9]&#10;&#09;(No symbol) [0x7ff758c45d40]&#10;&#09;(No symbol) [0x7ff758478551]&#10;&#09;(No symbol) [0x7ff75845d3f1]&#10;&#09;(No symbol) [0x7ff75845e723]&#10;&#09;(No symbol) [0x7ff758b36cdf]&#10;&#09;(No symbol) [0x7ff758b583b8]&#10;&#09;(No symbol) [0x7ff758b4ca88]&#10;&#09;(No symbol) [0x7ff7587faede]&#10;&#09;(No symbol) [0x7ff7585e4003]&#10;&#09;(No symbol) [0x7ff7585debd4]&#10;&#09;(No symbol) [0x7ff7585ded64]&#10;&#09;(No symbol) [0x7ff7585c796c]&#10;&#09;(No symbol) [0x7ffdcdf7dda7]&#10;&#09;(No symbol) [0x7ffdcf819c6c]">tests\test_address_edit.py:222: in test_address_edit_lke
+    add_address.dropdown_without_input(add_address.loading_type_select, "Задняя")
+base\base_class.py:980: in dropdown_without_input
+    option_element.click()
+.venv\Lib\site-packages\selenium\webdriver\remote\webelement.py:119: in click
+    self._execute(Command.CLICK_ELEMENT)
+.venv\Lib\site-packages\selenium\webdriver\remote\webelement.py:572: in _execute
+    return self._parent.execute(command, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py:458: in execute
+    self.error_handler.check_response(response)
+.venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py:233: in check_response
+    raise exception_class(message, screen, stacktrace)
+E   selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element &lt;li role="option" id="undefined-1" unselectable="on" class="ant-select-dropdown-menu-item" aria-selected="false" style="user-select: none;"&gt;...&lt;/li&gt; is not clickable at point (775, 868). Other element would receive the click: &lt;div tabindex="-1" class="ant-modal-wrap " role="dialog" aria-labelledby="rcDialogTitle3"&gt;...&lt;/div&gt;
+E     (Session info: chrome=158.0.8127.38); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff7586d2c85]
+E   	(No symbol) [0x7ff7585d4b20]
+E   	(No symbol) [0x7ff758444313]
+E   	(No symbol) [0x7ff758c55a42]
+E   	(No symbol) [0x7ff758c5405a]
+E   	(No symbol) [0x7ff758c51f4f]
+E   	(No symbol) [0x7ff758c516e0]
+E   	(No symbol) [0x7ff758c46362]
+E   	(No symbol) [0x7ff758c62b4a]
+E   	(No symbol) [0x7ff758c45da9]
+E   	(No symbol) [0x7ff758c45d40]
+E   	(No symbol) [0x7ff758478551]
+E   	(No symbol) [0x7ff75845d3f1]
+E   	(No symbol) [0x7ff75845e723]
+E   	(No symbol) [0x7ff758b36cdf]
+E   	(No symbol) [0x7ff758b583b8]
+E   	(No symbol) [0x7ff758b4ca88]
+E   	(No symbol) [0x7ff7587faede]
+E   	(No symbol) [0x7ff7585e4003]
+E   	(No symbol) [0x7ff7585debd4]
+E   	(No symbol) [0x7ff7585ded64]
+E   	(No symbol) [0x7ff7585c796c]
+E   	(No symbol) [0x7ffdcdf7dda7]
+E   	(No symbol) [0x7ffdcf819c6c]</failure></testcase></testsuite></testsuites>

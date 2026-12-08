@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="37.405" timestamp="2026-12-01T15:43:39.365572+04:00" hostname="FirexPC"><testcase classname="tests.test_tariff_edit_lkp" name="test_ftl_ml_tariff_copy_lkp[lkp]" time="35.653"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s">base\base_class.py:260: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff7da200f05]
+E   	(No symbol) [0x7ff7da101db0]
+E   	(No symbol) [0x7ff7d9f83433]
+E   	(No symbol) [0x7ff7da7c5ff1]
+E   	(No symbol) [0x7ff7da7c624c]
+E   	(No symbol) [0x7ff7da7f4647]
+E   	(No symbol) [0x7ff7d9fb5b01]
+E   	(No symbol) [0x7ff7d9f9bea1]
+E   	(No symbol) [0x7ff7d9f9d1d3]
+E   	(No symbol) [0x7ff7da6a0f4f]
+E   	(No symbol) [0x7ff7da6c7678]
+E   	(No symbol) [0x7ff7da6baf68]
+E   	(No symbol) [0x7ff7da31e62e]
+E   	(No symbol) [0x7ff7da1116f3]
+E   	(No symbol) [0x7ff7da10c304]
+E   	(No symbol) [0x7ff7da10c494]
+E   	(No symbol) [0x7ff7da0f509c]
+E   	(No symbol) [0x7ffdfbcbdda7]
+E   	(No symbol) [0x7ffdfd839c6c]
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_tariff_edit_lkp.py:211: in test_ftl_ml_tariff_copy_lkp
+    tariff.click_button(tariff.confirm_button, do_assert=True)
+&lt;stdin&gt;:68: in trace
+    ???
+base\base_class.py:544: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:268: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s</failure><system-out>--------------------------------- Captured Out ---------------------------------
+#x1F4CC Запуск локального Chrome...
+Start test
+Current url: https://enter.vezubr.com/login
+Input in user_email_input: ***
+Input in password_input: ***
+Click on login_button
+Click on sidebar_button
+Move to directories_hover
+Click on tariffs_list_button
+Assert "Тарифы" exact "Тарифы"
+Input in tariff_name_filter: ПБ
+Click on first_tariff_link
+Click on action_menu_button
+Click on copy_tariff_button
+Element 'loading_form' is not visible within 1s
+Backspace all times and input in tariff_name_input: ПБ-20261201114358
+Click on extra_mileage_input
+COST_EDIT_BEFORE 1 44 ['2300', '12', '', '', '']
+Backspace all times and input in mileage_params_input: 44
+COST_EDIT_AFTER 1 ['2300', '12', '', '', '']
+Click on address_cost_input
+COST_EDIT_BEFORE 2 2751 ['19.01', '12', '', '', '']
+Backspace all times and input in mileage_params_input: 2751
+COST_EDIT_AFTER 2 ['19.01', '12', '', '', '']
+Click on free_downtime_input
+COST_EDIT_BEFORE 3 45 ['19.01', '2300', '', '', '']
+Backspace all times and input in mileage_params_input: 45
+COST_EDIT_AFTER 3 ['19.01', '2300', '', '', '']
+Click on add_min_price_button
+Backspace all times and input in mileage_params_input: 7772
+Click on add_min_price_button
+Backspace all times and input in mileage_params_input: 26
+Backspace all times and input in mileage_params_input: 2
+Backspace all times and input in mileage_params_input: 17
+COST_GRID_AT_SAVE ['19.01', '2300', '12', '', '', '']
+Click on add_fm_tariff_button
+Click on confirm_button
+Element 'confirm_button' is not clickable within 10s
+PAYLOAD_TYPES unavailable
+PAYLOAD_TYPES {"id": "int", "title": "text", "type": "int", "dayHourFrom": "int", "dayHourTill": "int", "serviceCosts": [{"vehicleTypeId": "int", "bodyTypes": ["int", "int", "int"], "article": "int", "costPerService": "float"}, {"vehicleTypeId": "int", "bodyTypes": ["int", "int", "int"], "article": "int", "costPerService": "float"}, {"vehicleTypeId": "int", "bodyTypes": ["int", "int", "int"], "article": "int", "costPerService": "float"}], "territoryId": "int", "serviceParams": [], "baseWorkCosts": [{"vehicleTypeId": "int", "bodyTypes": ["int", "int", "int"], "mileage": "int", "workMinutes": "int", "pointsCount": "int", "cost": "int"}]}
+SERVICE_COST_TYPES_AND_FRACTIONS [('float', True), ('float', True), ('float', True)]
+SAVE_STATUS 204
+VALIDATION_FIELDS unavailable
+SAVE_STATUS 400
+VALIDATION_FIELDS [{"propertyName": "serviceCosts.0.costPerService", "message": "str", "cause": "NoneType"}, {"propertyName": "serviceCosts.1.costPerService", "message": "str", "cause": "NoneType"}, {"propertyName": "serviceCosts.2.costPerService", "message": "str", "cause": "NoneType"}]
+
+</system-out></testcase></testsuite></testsuites>

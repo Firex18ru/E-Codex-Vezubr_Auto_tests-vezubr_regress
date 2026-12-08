@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "unknown",
+    "evidence": "undetermined",
+    "page": "sidebar.SideBar",
+    "element": "",
+    "selector": "",
+    "count": null,
+    "visible": 0,
+    "route": "/monitor/selection",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_filter_old_ftl.py::test_filter_order_ftl_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_filter_old_ftl.py_test_filter_order_ftl_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_filter_old_ftl.py_test_filter_order_ftl_lke[lke]_2026.11.25.21.53.57.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

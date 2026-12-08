@@ -1,0 +1,53 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "zero_matches",
+    "page": "cdr_ftl_page.AddCdr",
+    "element": "click_first_element",
+    "selector": "//a[@class='link-back']",
+    "count": 0,
+    "visible": 0,
+    "route": "/request-list",
+    "host": "producer.vezubr.com",
+    "nodeid": "tests/test_cdr_ftl.py::test_confirm_new_ftl_lke_lkp[lkp]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_cdr_ftl.py_test_confirm_new_ftl_lke_lkp[lkp].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_cdr_ftl.py_test_confirm_new_ftl_lke_lkp[lkp]_2026.11.25.21.13.12.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "zero_matches",
+    "page": "cdr_ftl_page.AddCdr",
+    "element": "click_first_element",
+    "selector": "//a[@class='link-back']",
+    "count": 0,
+    "visible": 0,
+    "route": "/request-list",
+    "host": "producer.vezubr.com",
+    "nodeid": "tests/test_cdr_ftl.py::test_lkp_confirm_delivery[lkp]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_cdr_ftl.py_test_lkp_confirm_delivery[lkp].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_cdr_ftl.py_test_lkp_confirm_delivery[lkp]_2026.11.25.21.11.31.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "zero_matches",
+    "page": "cdr_ftl_page.AddCdr",
+    "element": "click_first_element",
+    "selector": "//a[@class='link-back']",
+    "count": 0,
+    "visible": 0,
+    "route": "/request-list",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_cdr_ftl.py::test_republishing_new_ftl_lke_lkp[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_cdr_ftl.py_test_republishing_new_ftl_lke_lkp[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_cdr_ftl.py_test_republishing_new_ftl_lke_lkp[lke]_2026.11.25.21.12.40.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

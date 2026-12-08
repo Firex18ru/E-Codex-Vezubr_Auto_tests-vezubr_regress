@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="3" time="105.495" timestamp="2026-12-03T15:52:33.948406+04:00" hostname="FirexPC"><testcase classname="tests.test_filter_directory_lke" name="test_drivers_directory_lke[lke]" time="48.309" /><testcase classname="tests.test_filter_directory_lke" name="test_tractors_directory_lke[lke]" time="30.416"><failure message="AssertionError: Expected text 'Е406НУ' to be present on the page, but it was not found.">tests\test_filter_directory_lke.py:294: in test_tractors_directory_lke
+    add.verify_text_on_page(text='Е406НУ')
+reports\directory-20261203\run.py:20: in inspect
+    original(self, text, should_exist)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text 'Е406НУ' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_filter_directory_lke" name="test_trailer_directory_lke[lke]" time="24.600"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'trailers_list_button' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff7586d2c85]
+E   	(No symbol) [0x7ff7585d4b20]
+E   	(No symbol) [0x7ff758444313]
+E   	(No symbol) [0x7ff758c4fb11]
+E   	(No symbol) [0x7ff758c4fd6c]
+E   	(No symbol) [0x7ff758c7e117]
+E   	(No symbol) [0x7ff758478551]
+E   	(No symbol) [0x7ff75845d3f1]
+E   	(No symbol) [0x7ff75845e723]
+E   	(No symbol) [0x7ff758b36cdf]
+E   	(No symbol) [0x7ff758b583b8]
+E   	(No symbol) [0x7ff758b4ca88]
+E   	(No symbol) [0x7ff7587faede]
+E   	(No symbol) [0x7ff7585e4003]
+E   	(No symbol) [0x7ff7585debd4]
+E   	(No symbol) [0x7ff7585ded64]
+E   	(No symbol) [0x7ff7585c796c]
+E   	(No symbol) [0x7ffdcdf7dda7]
+E   	(No symbol) [0x7ffdcf819c6c]
+
+During handling of the above exception, another exception occurred:
+tests\test_filter_directory_lke.py:328: in test_trailer_directory_lke
+    base.move_and_click(move_to=sidebar.directories_hover, click_to=sidebar.trailers_list_button,
+base\base_class.py:1285: in move_and_click
+    self.click_button(click_to, index=click_index, wait_type=click_wait_type,
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'trailers_list_button' is not clickable within 10s</failure></testcase></testsuite></testsuites>

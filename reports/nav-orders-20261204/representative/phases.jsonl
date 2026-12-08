@@ -1,0 +1,2 @@
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_order_ftl_lke[lke]", "phase": "setup", "outcome": "failed", "xfail": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_order_ftl_lke[lke]", "phase": "teardown", "outcome": "passed", "xfail": false}

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="2" failures="1" skipped="0" tests="4" time="154.574" timestamp="2026-12-04T14:43:04.718256+04:00" hostname="FirexPC"><testcase classname="tests.test_settings_custom_lkp" name="test_create_custom_field_lkp[lkp]" time="39.797" /><testcase classname="tests.test_settings_custom_lkp" name="test_edit_custom_field_lkp[lkp]" time="43.729"><error message="failed on setup with &quot;selenium.common.exceptions.TimeoutException: Message: Element 'user_email_input' is not clickable within 10s&quot;">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+tests\conftest.py:136: in base_fixture
+    base, sidebar = base_test_with_login(domain, role)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\base_test.py:17: in base_test_with_login
+    login.authorization(role)
+pages\login_page.py:83: in authorization
+    self.input_in_field(self.user_email_input, accounts[role]["email"], safe=True)
+base\base_class.py:1069: in input_in_field
+    field_dict = self.get_element(updated_element_dict, wait_type)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+reports\custom-field-20261203\run-setup-diagnostic.py:19: in get_element
+    return original_get_element(self, info, wait_type, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'user_email_input' is not clickable within 10s</error></testcase><testcase classname="tests.test_settings_custom_lkp" name="test_delete_custom_field_lkp[lkp]" time="43.119"><error message="failed on setup with &quot;selenium.common.exceptions.TimeoutException: Message: Element 'user_email_input' is not clickable within 10s&quot;">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+tests\conftest.py:136: in base_fixture
+    base, sidebar = base_test_with_login(domain, role)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\base_test.py:17: in base_test_with_login
+    login.authorization(role)
+pages\login_page.py:83: in authorization
+    self.input_in_field(self.user_email_input, accounts[role]["email"], safe=True)
+base\base_class.py:1069: in input_in_field
+    field_dict = self.get_element(updated_element_dict, wait_type)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+reports\custom-field-20261203\run-setup-diagnostic.py:19: in get_element
+    return original_get_element(self, info, wait_type, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'user_email_input' is not clickable within 10s</error></testcase><testcase classname="tests.test_settings_custom_lkp" name="test_delete_custom_field2_lkp[lkp]" time="26.173"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'click_ok' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+tests\test_settings_custom_lkp.py:144: in test_delete_custom_field2_lkp
+    delete_field(*custom_fields, "Контрагент", "Числовое значение")
+tests\test_settings_custom_lkp.py:70: in delete_field
+    name, _ = create_field(settings, form, role, field_type)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_settings_custom_lkp.py:43: in create_field
+    save_field(form)
+tests\test_settings_custom_lkp.py:20: in save_field
+    form.click_button(form.click_ok)
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+reports\custom-field-20261203\run.py:20: in inspect_element
+    result = get_element(self, info, wait_type, timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+reports\custom-field-20261203\run-setup-diagnostic.py:19: in get_element
+    return original_get_element(self, info, wait_type, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'click_ok' is not clickable within 10s</failure></testcase></testsuite></testsuites>

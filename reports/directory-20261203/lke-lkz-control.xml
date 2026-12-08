@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="1" failures="1" skipped="0" tests="4" time="195.261" timestamp="2026-12-03T17:28:18.778263+04:00" hostname="FirexPC"><testcase classname="tests.test_filter_directory_lke" name="test_tractors_directory_lke[lke]" time="62.745"><error message="failed on setup with &quot;selenium.common.exceptions.TimeoutException: Message: Element 'sidebar_button' is not clickable within 17s&quot;">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff60cf52c85]
+E   	(No symbol) [0x7ff60ce54b20]
+E   	(No symbol) [0x7ff60ccc4313]
+E   	(No symbol) [0x7ff60d4cfb11]
+E   	(No symbol) [0x7ff60d4cfd6c]
+E   	(No symbol) [0x7ff60d4fe117]
+E   	(No symbol) [0x7ff60ccf8551]
+E   	(No symbol) [0x7ff60ccdd3f1]
+E   	(No symbol) [0x7ff60ccde723]
+E   	(No symbol) [0x7ff60d3b6cdf]
+E   	(No symbol) [0x7ff60d3d83b8]
+E   	(No symbol) [0x7ff60d3cca88]
+E   	(No symbol) [0x7ff60d07aede]
+E   	(No symbol) [0x7ff60ce64003]
+E   	(No symbol) [0x7ff60ce5ebd4]
+E   	(No symbol) [0x7ff60ce5ed64]
+E   	(No symbol) [0x7ff60ce4796c]
+E   	(No symbol) [0x7ffdcdf7dda7]
+E   	(No symbol) [0x7ffdcf819c6c]
+
+During handling of the above exception, another exception occurred:
+tests\conftest.py:136: in base_fixture
+    base, sidebar = base_test_with_login(domain, role)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\base_test.py:21: in base_test_with_login
+    sidebar.get_element(sidebar.sidebar_button, timeout=17)
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'sidebar_button' is not clickable within 17s</error></testcase><testcase classname="tests.test_filter_directory_lke" name="test_trailer_directory_lke[lke]" time="51.588"><failure message="AssertionError: Expected text '20240508111201' to be present on the page, but it was not found.">tests\test_filter_directory_lke.py:370: in test_trailer_directory_lke
+    add.verify_text_on_page(text='20240508111201')
+reports\directory-20261203\run.py:20: in inspect
+    original(self, text, should_exist)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text '20240508111201' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_filter_directory_lkz" name="test_tariff_directory_lkz[lkz]" time="37.269" /><testcase classname="tests.test_filter_directory_lkp" name="test_tariff_directory_lkp[lkp]" time="42.815" /></testsuite></testsuites>

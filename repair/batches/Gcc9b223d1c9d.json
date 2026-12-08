@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "zero_matches",
+    "page": "contractor_page.Contractor",
+    "element": "insurance_contract_select_lkp",
+    "selector": "//li[contains(text(),'-20251217230755»')]",
+    "count": 0,
+    "visible": 0,
+    "route": "/counterparty/:id/settings",
+    "host": "producer.vezubr.com",
+    "nodeid": "tests/test_insurance_operations.py::test_insurance_contract_attach_lkp[lkp]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_insurance_operations.py_test_insurance_contract_attach_lkp[lkp].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_insurance_operations.py_test_insurance_contract_attach_lkp[lkp]_2026.11.25.22.10.19.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

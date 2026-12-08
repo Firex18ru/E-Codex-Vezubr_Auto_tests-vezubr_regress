@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "hidden",
+    "page": "setting_page.Settings",
+    "element": "edit_field",
+    "selector": "(//img[@alt='editBlack'])[2]",
+    "count": 1,
+    "visible": 0,
+    "route": "/settings/custom-props",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_settings_custom_lke.py::test_edit_custom_field2_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_settings_custom_lke.py_test_edit_custom_field2_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_settings_custom_lke.py_test_edit_custom_field2_lke[lke]_2026.11.25.22.35.02.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

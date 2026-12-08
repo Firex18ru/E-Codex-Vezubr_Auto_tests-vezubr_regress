@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "AssertionError",
+    "evidence": "undetermined",
+    "page": "contractor_list_page.ContractorList",
+    "element": "",
+    "selector": "",
+    "count": null,
+    "visible": 0,
+    "route": "/profile/users/:id",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_filter_lkz.py::test_filter_user_responsible_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_filter_lkz.py_test_filter_user_responsible_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_filter_lkz.py_test_filter_user_responsible_lkz[lkz]_2026.11.25.21.49.22.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="9" skipped="0" tests="9" time="532.488" timestamp="2026-12-03T12:48:09.526791+04:00" hostname="FirexPC"><testcase classname="tests.test_registration_new" name="test_simple_registration_new_lkz_with_email[without_login]" time="24.024"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'repeat_password_input' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff7586d2c85]
+E   	(No symbol) [0x7ff7585d4b20]
+E   	(No symbol) [0x7ff758444313]
+E   	(No symbol) [0x7ff758c4fb11]
+E   	(No symbol) [0x7ff758c4fd6c]
+E   	(No symbol) [0x7ff758c7e117]
+E   	(No symbol) [0x7ff758478551]
+E   	(No symbol) [0x7ff75845d3f1]
+E   	(No symbol) [0x7ff75845e723]
+E   	(No symbol) [0x7ff758b36cdf]
+E   	(No symbol) [0x7ff758b583b8]
+E   	(No symbol) [0x7ff758b4ca88]
+E   	(No symbol) [0x7ff7587faede]
+E   	(No symbol) [0x7ff7585e4003]
+E   	(No symbol) [0x7ff7585debd4]
+E   	(No symbol) [0x7ff7585ded64]
+E   	(No symbol) [0x7ff7585c796c]
+E   	(No symbol) [0x7ffdcdf7dda7]
+E   	(No symbol) [0x7ffdcf819c6c]
+
+During handling of the above exception, another exception occurred:
+tests\test_registration_new.py:131: in test_simple_registration_new_lkz_with_email
+    reg.fill_registration_form(temp_email, "Тест", "Пользователь")
+pages\registration_page.py:512: in fill_registration_form
+    self.input_in_field(self.repeat_password_input, password, safe=True)
+base\base_class.py:1069: in input_in_field
+    field_dict = self.get_element(updated_element_dict, wait_type)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'repeat_password_input' is not clickable within 10s</failure></testcase><testcase classname="tests.test_registration_new" name="test_registration_new_lkp_by_lkz_link[via_link]" time="84.799"><failure message="TimeoutError: No message received within 60 seconds">tests\test_registration_new.py:98: in test_registration_new_lkp_by_lkz_link
+    reg.confirm_email(mail_api)
+&lt;string&gt;:54: in record_confirm
+    ???
+pages\registration_page.py:529: in confirm_email
+    message = mail_api.wait_for_message(timeout=60)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pages\registration_page.py:154: in wait_for_message
+    raise TimeoutError(f"No message received within {timeout} seconds")
+E   TimeoutError: No message received within 60 seconds</failure></testcase><testcase classname="tests.test_registration_new" name="test_registration_new_lkz_with_email1[via_link]" time="72.192"><failure message="TimeoutError: No message received within 60 seconds">tests\test_registration_new.py:32: in test_registration_new_lkz_with_email1
+    reg.confirm_email(mail_api)
+&lt;string&gt;:54: in record_confirm
+    ???
+pages\registration_page.py:529: in confirm_email
+    message = mail_api.wait_for_message(timeout=60)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pages\registration_page.py:154: in wait_for_message
+    raise TimeoutError(f"No message received within {timeout} seconds")
+E   TimeoutError: No message received within 60 seconds</failure></testcase><testcase classname="tests.test_registration_new" name="test_reset_password_lke[without_login]" time="77.321"><failure message="TimeoutError: No message received within 60 seconds">tests\test_registration_new.py:271: in test_reset_password_lke
+    reg.confirm_email(mail_api)
+&lt;string&gt;:54: in record_confirm
+    ???
+pages\registration_page.py:529: in confirm_email
+    message = mail_api.wait_for_message(timeout=60)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pages\registration_page.py:154: in wait_for_message
+    raise TimeoutError(f"No message received within {timeout} seconds")
+E   TimeoutError: No message received within 60 seconds</failure></testcase><testcase classname="tests.test_registration_new" name="test_simple_registration_new_lke_with_email[without_login]" time="23.980"><failure message="AssertionError: Не удалось создать почтовый ящик">tests\test_registration_new.py:162: in test_simple_registration_new_lke_with_email
+    temp_email = reg.create_temp_email(mail_api)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pages\registration_page.py:491: in create_temp_email
+    assert mail_api.account_id is not None, "Не удалось создать почтовый ящик"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: Не удалось создать почтовый ящик</failure></testcase><testcase classname="tests.test_registration_new" name="test_reset_password_lkz[without_login]" time="78.950"><failure message="TimeoutError: No message received within 60 seconds">tests\test_registration_new.py:231: in test_reset_password_lkz
+    reg.confirm_email(mail_api)
+&lt;string&gt;:54: in record_confirm
+    ???
+pages\registration_page.py:529: in confirm_email
+    message = mail_api.wait_for_message(timeout=60)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pages\registration_page.py:154: in wait_for_message
+    raise TimeoutError(f"No message received within {timeout} seconds")
+E   TimeoutError: No message received within 60 seconds</failure></testcase><testcase classname="tests.test_registration_new" name="test_registration_new_lkp_by_expeditor_link[via_link]" time="72.604"><failure message="TimeoutError: No message received within 60 seconds">tests\test_registration_new.py:60: in test_registration_new_lkp_by_expeditor_link
+    reg.confirm_email(mail_api)
+&lt;string&gt;:54: in record_confirm
+    ???
+pages\registration_page.py:529: in confirm_email
+    message = mail_api.wait_for_message(timeout=60)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pages\registration_page.py:154: in wait_for_message
+    raise TimeoutError(f"No message received within {timeout} seconds")
+E   TimeoutError: No message received within 60 seconds</failure></testcase><testcase classname="tests.test_registration_new" name="test_reset_password_lkp[without_login]" time="15.657"><failure message="requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://api.mail.tm/domains?page=1">tests\test_registration_new.py:309: in test_reset_password_lkp
+    temp_email = reg.create_temp_email(mail_api)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pages\registration_page.py:488: in create_temp_email
+    temp_email = mail_api.create_account()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+pages\registration_page.py:41: in create_account
+    domains_data = self.get_domains()
+                   ^^^^^^^^^^^^^^^^^^
+pages\registration_page.py:33: in get_domains
+    response.raise_for_status()
+.venv\Lib\site-packages\requests\models.py:1026: in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+E   requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://api.mail.tm/domains?page=1</failure></testcase><testcase classname="tests.test_registration_new" name="test_simple_registration_new_lkp_with_email[without_login]" time="76.808"><failure message="TimeoutError: No message received within 60 seconds">tests\test_registration_new.py:202: in test_simple_registration_new_lkp_with_email
+    reg.confirm_email(mail_api)
+&lt;string&gt;:54: in record_confirm
+    ???
+pages\registration_page.py:529: in confirm_email
+    message = mail_api.wait_for_message(timeout=60)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pages\registration_page.py:154: in wait_for_message
+    raise TimeoutError(f"No message received within {timeout} seconds")
+E   TimeoutError: No message received within 60 seconds</failure></testcase></testsuite></testsuites>

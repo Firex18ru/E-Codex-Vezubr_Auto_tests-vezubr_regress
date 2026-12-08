@@ -1,0 +1,2 @@
+{"role": "lke", "host": "expeditor.vezubr.com", "fixtures": {"exact_order_in_selection": "TimeoutException", "named_template_inactive": "TimeoutException"}}
+{"role": "lkz", "host": "client.vezubr.com", "fixtures": {"named_template_active": "TimeoutException", "named_template_inactive": true}}

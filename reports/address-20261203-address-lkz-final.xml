@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="71.552" timestamp="2026-12-03T13:50:05.118822+04:00" hostname="FirexPC"><testcase classname="tests.test_address_add" name="test_address_add_lkz[lkz]" time="37.299"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'additional_second_input' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff7586d2c85]
+E   	(No symbol) [0x7ff7585d4b20]
+E   	(No symbol) [0x7ff758444313]
+E   	(No symbol) [0x7ff758c4fb11]
+E   	(No symbol) [0x7ff758c4fd6c]
+E   	(No symbol) [0x7ff758c7e117]
+E   	(No symbol) [0x7ff758478551]
+E   	(No symbol) [0x7ff75845d3f1]
+E   	(No symbol) [0x7ff75845e723]
+E   	(No symbol) [0x7ff758b36cdf]
+E   	(No symbol) [0x7ff758b583b8]
+E   	(No symbol) [0x7ff758b4ca88]
+E   	(No symbol) [0x7ff7587faede]
+E   	(No symbol) [0x7ff7585e4003]
+E   	(No symbol) [0x7ff7585debd4]
+E   	(No symbol) [0x7ff7585ded64]
+E   	(No symbol) [0x7ff7585c796c]
+E   	(No symbol) [0x7ffdcdf7dda7]
+E   	(No symbol) [0x7ffdcf819c6c]
+
+During handling of the above exception, another exception occurred:
+tests\test_address_add.py:69: in test_address_add_lkz
+    add_address.input_in_field(add_address.additional_second_input, base.random_value_float_str(1, 999999),
+base\base_class.py:1069: in input_in_field
+    field_dict = self.get_element(updated_element_dict, wait_type)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;string&gt;:20: in observe
+    ???
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'additional_second_input' is not clickable within 10s</failure></testcase><testcase classname="tests.test_address_edit" name="test_address_edit_lkz[lkz]" time="33.131"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'additional_second_input' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff7586d2c85]
+E   	(No symbol) [0x7ff7585d4b20]
+E   	(No symbol) [0x7ff758444313]
+E   	(No symbol) [0x7ff758c4fb11]
+E   	(No symbol) [0x7ff758c4fd6c]
+E   	(No symbol) [0x7ff758c7e117]
+E   	(No symbol) [0x7ff758478551]
+E   	(No symbol) [0x7ff75845d3f1]
+E   	(No symbol) [0x7ff75845e723]
+E   	(No symbol) [0x7ff758b36cdf]
+E   	(No symbol) [0x7ff758b583b8]
+E   	(No symbol) [0x7ff758b4ca88]
+E   	(No symbol) [0x7ff7587faede]
+E   	(No symbol) [0x7ff7585e4003]
+E   	(No symbol) [0x7ff7585debd4]
+E   	(No symbol) [0x7ff7585ded64]
+E   	(No symbol) [0x7ff7585c796c]
+E   	(No symbol) [0x7ffdcdf7dda7]
+E   	(No symbol) [0x7ffdcf819c6c]
+
+During handling of the above exception, another exception occurred:
+tests\test_address_edit.py:63: in test_address_edit_lkz
+    add_address.input_in_field(add_address.additional_second_input, base.random_value_float_str(1, 999999),
+base\base_class.py:1069: in input_in_field
+    field_dict = self.get_element(updated_element_dict, wait_type)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;string&gt;:20: in observe
+    ???
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'additional_second_input' is not clickable within 10s</failure></testcase></testsuite></testsuites>

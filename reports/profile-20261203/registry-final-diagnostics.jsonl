@@ -1,0 +1,4 @@
+{"nodeid": "tests/test_profile_edit.py::test_profile_check_lke[lke] (call)", "step": "confirm_button", "data": [{"visible": true, "enabled": true}]}
+{"nodeid": "tests/test_profile_edit.py::test_profile_check_lke[lke] (call)", "step": "confirm_button", "data": [{"visible": true, "enabled": true}]}
+{"nodeid": "tests/test_profile_edit.py::test_profile_edit_lke[lke] (call)", "step": "confirm_button", "data": [{"visible": true, "enabled": true}]}
+{"nodeid": "tests/test_profile_edit.py::test_profile_edit_lke[lke] (call)", "step": "confirm_button", "data": [{"visible": true, "enabled": true}]}

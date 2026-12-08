@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "TimeoutException",
+    "evidence": "zero_matches",
+    "page": "settings_page.PersonalSettingsParams",
+    "element": "",
+    "selector": "(.//li[@role='option' and normalize-space(.)='Заявки'])[1]",
+    "count": 0,
+    "visible": 0,
+    "route": "/settings/personal",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_topbar.py::test_topbar_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_topbar.py_test_topbar_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_topbar.py_test_topbar_lkz[lkz]_2026.11.25.23.54.27.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

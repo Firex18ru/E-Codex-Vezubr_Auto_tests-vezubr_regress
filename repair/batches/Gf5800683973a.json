@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "hidden",
+    "page": "custom_page.CustomFieldParam",
+    "element": "confirm_add",
+    "selector": "(//button[@class='ant-btn ant-btn-primary'])[3]",
+    "count": 1,
+    "visible": 0,
+    "route": "/settings/custom-props/add",
+    "host": "producer.vezubr.com",
+    "nodeid": "tests/test_settings_custom_lkp.py::test_create_custom_field_lkp[lkp]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_settings_custom_lkp.py_test_create_custom_field_lkp[lkp].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_settings_custom_lkp.py_test_create_custom_field_lkp[lkp]_2026.11.25.22.35.55.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

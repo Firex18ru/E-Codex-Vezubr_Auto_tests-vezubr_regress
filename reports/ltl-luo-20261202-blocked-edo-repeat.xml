@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="3" time="94.554" timestamp="2026-12-02T14:56:26.845166+04:00" hostname="FirexPC"><testcase classname="tests.test_tariff_luo_add_lkz" name="test_luo_tariff_add_lkz[lkz]" time="18.726" /><testcase classname="tests.test_tariff_edit_lkp" name="test_tariff_ltl_copy_lkp[lkp]" time="43.046"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'Reference element' is not visible within 10s">E   selenium.common.exceptions.TimeoutException: Message: 
+    Stacktrace:
+    Symbols not available. Dumping unresolved backtrace:
+    	(No symbol) [0x7ff6e0e40f05]
+    	(No symbol) [0x7ff6e0d41db0]
+    	(No symbol) [0x7ff6e0bc3433]
+    	(No symbol) [0x7ff6e1405fb1]
+    	(No symbol) [0x7ff6e140620c]
+    	(No symbol) [0x7ff6e1434607]
+    	(No symbol) [0x7ff6e0bf5b01]
+    	(No symbol) [0x7ff6e0bdbea1]
+    	(No symbol) [0x7ff6e0bdd1d3]
+    	(No symbol) [0x7ff6e12e0f0f]
+    	(No symbol) [0x7ff6e1307638]
+    	(No symbol) [0x7ff6e12faf28]
+    	(No symbol) [0x7ff6e0f5e62e]
+    	(No symbol) [0x7ff6e0d516f3]
+    	(No symbol) [0x7ff6e0d4c304]
+    	(No symbol) [0x7ff6e0d4c494]
+    	(No symbol) [0x7ff6e0d3509c]
+    	(No symbol) [0x7ffdcdf7dda7]
+    	(No symbol) [0x7ffdcf819c6c]
+
+During handling of the above exception, another exception occurred:
+E   selenium.common.exceptions.TimeoutException: Message: Element 'Reference element' is not visible within 10s</failure></testcase><testcase classname="tests.test_tariff_edit_lkz" name="test_tariff_ltl_copy_lkz[lkz]" time="29.550"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'Reference element' is not visible within 10s">E   selenium.common.exceptions.TimeoutException: Message: 
+    Stacktrace:
+    Symbols not available. Dumping unresolved backtrace:
+    	(No symbol) [0x7ff6e0e40f05]
+    	(No symbol) [0x7ff6e0d41db0]
+    	(No symbol) [0x7ff6e0bc3433]
+    	(No symbol) [0x7ff6e1405fb1]
+    	(No symbol) [0x7ff6e140620c]
+    	(No symbol) [0x7ff6e1434607]
+    	(No symbol) [0x7ff6e0bf5b01]
+    	(No symbol) [0x7ff6e0bdbea1]
+    	(No symbol) [0x7ff6e0bdd1d3]
+    	(No symbol) [0x7ff6e12e0f0f]
+    	(No symbol) [0x7ff6e1307638]
+    	(No symbol) [0x7ff6e12faf28]
+    	(No symbol) [0x7ff6e0f5e62e]
+    	(No symbol) [0x7ff6e0d516f3]
+    	(No symbol) [0x7ff6e0d4c304]
+    	(No symbol) [0x7ff6e0d4c494]
+    	(No symbol) [0x7ff6e0d3509c]
+    	(No symbol) [0x7ffdcdf7dda7]
+    	(No symbol) [0x7ffdcf819c6c]
+
+During handling of the above exception, another exception occurred:
+E   selenium.common.exceptions.TimeoutException: Message: Element 'Reference element' is not visible within 10s</failure></testcase></testsuite></testsuites>

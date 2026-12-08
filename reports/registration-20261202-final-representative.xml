@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="17.240" timestamp="2026-12-02T20:21:00.352138+04:00" hostname="FirexPC"><testcase classname="tests.test_registration_new" name="test_simple_registration_new_lkz_with_email[without_login]" time="16.714"><failure message="AssertionError: Expected 'Вы успешно зарегистрировались', but found 'Вы успешно зарегистрировались. Для входа в Личный кабинет необходимо подтвердить адрес электронной почты. Пройдите по ссылке в письме, отправленному Вам.'.">tests\test_registration_new.py:131: in test_simple_registration_new_lkz_with_email
+    reg.fill_registration_form(temp_email, "Тест", "Пользователь")
+pages\registration_page.py:499: in fill_registration_form
+    self.click_button(self.complete_button, do_assert=True)
+base\base_class.py:563: in click_button
+    self.assert_element_text(element_dict, wait_type=wait_type, match_type=match_type)
+base\base_class.py:355: in assert_element_text
+    assert re.fullmatch(re.escape(expected_value), value_word), \
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: Expected 'Вы успешно зарегистрировались', but found 'Вы успешно зарегистрировались. Для входа в Личный кабинет необходимо подтвердить адрес электронной почты. Пройдите по ссылке в письме, отправленному Вам.'.</failure></testcase></testsuite></testsuites>

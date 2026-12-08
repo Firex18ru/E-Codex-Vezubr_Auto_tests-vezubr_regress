@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "AssertionError",
+    "evidence": "undetermined",
+    "page": "login_page.Login",
+    "element": "",
+    "selector": "",
+    "count": null,
+    "visible": 0,
+    "route": "/contour-join",
+    "host": "enter.vezubr.com",
+    "nodeid": "tests/test_registration_new.py::test_registration_new_lkp_by_expeditor_link[via_link]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_registration_new.py_test_registration_new_lkp_by_expeditor_link[via_link].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_registration_new.py_test_registration_new_lkp_by_expeditor_link[via_link]_2026.11.25.22.26.55.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

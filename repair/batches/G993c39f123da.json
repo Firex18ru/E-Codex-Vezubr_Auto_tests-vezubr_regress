@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "user_add_page.User",
+    "element": "confirm_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/profile/users/:id/edit",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_user_operations_lke.py::test_user_group_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_user_operations_lke.py_test_user_group_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_user_operations_lke.py_test_user_group_lke[lke]_2026.11.26.00.01.50.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

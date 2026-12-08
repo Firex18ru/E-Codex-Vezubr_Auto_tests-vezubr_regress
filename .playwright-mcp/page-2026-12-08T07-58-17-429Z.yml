@@ -1,0 +1,22 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e5]:
+    - heading "VEZUBR" [level=1] [ref=f3e6]
+    - heading "Вход в личный кабинет" [level=2] [ref=f3e7]
+    - generic [ref=f3e8]:
+      - generic [ref=f3e9]:
+        - generic [ref=f3e10]: пользователь
+        - textbox "пользователь" [ref=f3e13]:
+          - /placeholder: Эл. почта
+      - generic [ref=f3e14]:
+        - generic [ref=f3e15]: Пароль
+        - generic [ref=f3e18]:
+          - 'textbox "Пароль icon: eye-invisible" [ref=f3e19]'
+          - 'generic "icon: eye-invisible" [ref=f3e21] [cursor=pointer]'
+      - generic [ref=f3e25]:
+        - button "Вход" [ref=f3e26] [cursor=pointer]
+        - button "Регистрация" [ref=f3e27] [cursor=pointer]
+      - link "Восстановление пароля" [ref=f3e29] [cursor=pointer]:
+        - /url: /new-password/email
+  - generic [ref=f3e31]:
+    - generic [ref=f3e32] [cursor=pointer]
+    - list

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="2" time="59.751" timestamp="2026-12-02T19:41:40.795501+04:00" hostname="FirexPC"><testcase classname="tests.test_subdivision_lkz" name="test_edit_subdivision_lkz[lkz]" time="21.235" /><testcase classname="tests.test_subdivision_lke" name="test_edit_subdivision_lke[lke]" time="36.868"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'del_subdivision' is not clickable within 10s">E   selenium.common.exceptions.TimeoutException: Message: 
+    Stacktrace:
+    Symbols not available. Dumping unresolved backtrace:
+    	(No symbol) [0x7ff6326c0f05]
+    	(No symbol) [0x7ff6325c1db0]
+    	(No symbol) [0x7ff632443433]
+    	(No symbol) [0x7ff632c85fb1]
+    	(No symbol) [0x7ff632c8620c]
+    	(No symbol) [0x7ff632cb4607]
+    	(No symbol) [0x7ff632475b01]
+    	(No symbol) [0x7ff63245bea1]
+    	(No symbol) [0x7ff63245d1d3]
+    	(No symbol) [0x7ff632b60f0f]
+    	(No symbol) [0x7ff632b87638]
+    	(No symbol) [0x7ff632b7af28]
+    	(No symbol) [0x7ff6327de62e]
+    	(No symbol) [0x7ff6325d16f3]
+    	(No symbol) [0x7ff6325cc304]
+    	(No symbol) [0x7ff6325cc494]
+    	(No symbol) [0x7ff6325b509c]
+    	(No symbol) [0x7ffdcdf7dda7]
+    	(No symbol) [0x7ffdcf819c6c]
+
+During handling of the above exception, another exception occurred:
+E   selenium.common.exceptions.TimeoutException: Message: Element 'del_subdivision' is not clickable within 10s</failure></testcase></testsuite></testsuites>

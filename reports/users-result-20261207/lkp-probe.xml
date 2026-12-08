@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="1" failures="0" skipped="0" tests="2" time="148.562" timestamp="2026-12-07T14:27:43.671299+04:00" hostname="FirexPC"><testcase classname="tests.test_filter_lkp" name="test_filter_users_lkp[lkp]" time="148.455"><error message="failed on teardown with &quot;Failed: Diagnostic only, 10 mismatches&quot;">reports\users-result-20261207\users_probe.py:59: in observe
+    monkeypatch.setattr(UsersFilter, 'verify_text_on_page', check)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: Diagnostic only, 10 mismatches</error></testcase></testsuite></testsuites>

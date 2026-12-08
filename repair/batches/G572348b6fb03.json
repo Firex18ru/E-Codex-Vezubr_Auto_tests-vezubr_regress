@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "AssertionError",
+    "evidence": "undetermined",
+    "page": "sidebar.SideBar",
+    "element": "",
+    "selector": "",
+    "count": null,
+    "visible": 0,
+    "route": "/request-list",
+    "host": "producer.vezubr.com",
+    "nodeid": "tests/test_filter_new_ftl.py::test_filters_new_ftl_lkp[lkp]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_filter_new_ftl.py_test_filters_new_ftl_lkp[lkp].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_filter_new_ftl.py_test_filters_new_ftl_lkp[lkp]_2026.11.25.21.52.02.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

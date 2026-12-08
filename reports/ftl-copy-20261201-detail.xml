@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="67.243" timestamp="2026-12-01T15:39:31.340137+04:00" hostname="FirexPC"><testcase classname="tests.test_tariff_edit_lkz" name="test_ftl_ml_tariff_copy_lkz[lkz]" time="33.275"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s">base\base_class.py:260: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff7da200f05]
+E   	(No symbol) [0x7ff7da101db0]
+E   	(No symbol) [0x7ff7d9f83433]
+E   	(No symbol) [0x7ff7da7c5ff1]
+E   	(No symbol) [0x7ff7da7c624c]
+E   	(No symbol) [0x7ff7da7f4647]
+E   	(No symbol) [0x7ff7d9fb5b01]
+E   	(No symbol) [0x7ff7d9f9bea1]
+E   	(No symbol) [0x7ff7d9f9d1d3]
+E   	(No symbol) [0x7ff7da6a0f4f]
+E   	(No symbol) [0x7ff7da6c7678]
+E   	(No symbol) [0x7ff7da6baf68]
+E   	(No symbol) [0x7ff7da31e62e]
+E   	(No symbol) [0x7ff7da1116f3]
+E   	(No symbol) [0x7ff7da10c304]
+E   	(No symbol) [0x7ff7da10c494]
+E   	(No symbol) [0x7ff7da0f509c]
+E   	(No symbol) [0x7ffdfbcbdda7]
+E   	(No symbol) [0x7ffdfd839c6c]
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_tariff_edit_lkz.py:203: in test_ftl_ml_tariff_copy_lkz
+    tariff.click_button(tariff.confirm_button, do_assert=True)
+&lt;stdin&gt;:59: in traced_click
+    ???
+base\base_class.py:544: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:268: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s</failure><system-out>--------------------------------- Captured Out ---------------------------------
+#x1F4CC Запуск локального Chrome...
+Start test
+Current url: https://enter.vezubr.com/login
+Input in user_email_input: ***
+Input in password_input: ***
+Click on login_button
+SIDEBAR_MODAL ['epd']
+Click on sidebar_button
+Move to directories_hover
+Click on tariffs_list_button
+Assert "Тарифы" exact "Тарифы"
+Input in tariff_name_filter: ПБ
+Click on first_tariff_link
+Click on action_menu_button
+Click on copy_tariff_button
+Backspace all times and input in tariff_name_input: ПБ-20261201113950
+Click on extra_mileage_input
+Backspace all times and input in mileage_params_input: 36
+Click on address_cost_input
+Backspace all times and input in mileage_params_input: 2660
+Click on free_downtime_input
+Backspace all times and input in mileage_params_input: 25
+Click on add_min_price_button
+Backspace all times and input in mileage_params_input: 7006
+Click on add_min_price_button
+Backspace all times and input in mileage_params_input: 27
+Backspace all times and input in mileage_params_input: 5
+Backspace all times and input in mileage_params_input: 24
+COPY_FIELDS [{"invalid": null, "max": null, "min": "0", "value": "27"}, {"invalid": null, "max": null, "min": "0", "value": "5"}, {"invalid": null, "max": null, "min": "0", "value": "24"}, {"invalid": null, "max": null, "min": "0", "value": ""}, {"invalid": null, "max": null, "min": "0", "value": ""}, {"invalid": null, "max": null, "min": "0", "value": ""}, {"invalid": null, "max": null, "min": "1", "value": ""}]
+Click on add_fm_tariff_button
+Click on confirm_button
+COPY_STAGE first_clicked
+Element 'confirm_button' is not clickable within 10s
+COPY_HTTP {"method": null, "path": "/v:id/api/tariffs/create/mileage-point-downtime", "status": 400, "message": "Error validation request", "keys": ["errors", "message"]}
+COPY_UI ["Значение не является допустимым целым числом.Значение не является допустимым целым числом.Значение не является допустимым целым числом."]
+
+</system-out></testcase><testcase classname="tests.test_tariff_edit_lkp" name="test_ftl_ml_tariff_copy_lkp[lkp]" time="31.206"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s">base\base_class.py:260: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff7da200f05]
+E   	(No symbol) [0x7ff7da101db0]
+E   	(No symbol) [0x7ff7d9f83433]
+E   	(No symbol) [0x7ff7da7c5ff1]
+E   	(No symbol) [0x7ff7da7c624c]
+E   	(No symbol) [0x7ff7da7f4647]
+E   	(No symbol) [0x7ff7d9fb5b01]
+E   	(No symbol) [0x7ff7d9f9bea1]
+E   	(No symbol) [0x7ff7d9f9d1d3]
+E   	(No symbol) [0x7ff7da6a0f4f]
+E   	(No symbol) [0x7ff7da6c7678]
+E   	(No symbol) [0x7ff7da6baf68]
+E   	(No symbol) [0x7ff7da31e62e]
+E   	(No symbol) [0x7ff7da1116f3]
+E   	(No symbol) [0x7ff7da10c304]
+E   	(No symbol) [0x7ff7da10c494]
+E   	(No symbol) [0x7ff7da0f509c]
+E   	(No symbol) [0x7ffdfbcbdda7]
+E   	(No symbol) [0x7ffdfd839c6c]
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_tariff_edit_lkp.py:211: in test_ftl_ml_tariff_copy_lkp
+    tariff.click_button(tariff.confirm_button, do_assert=True)
+&lt;stdin&gt;:59: in traced_click
+    ???
+base\base_class.py:544: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:268: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s</failure><system-out>--------------------------------- Captured Out ---------------------------------
+#x1F4CC Запуск локального Chrome...
+Start test
+Current url: https://enter.vezubr.com/login
+Input in user_email_input: ***
+Input in password_input: ***
+Click on login_button
+Click on sidebar_button
+Move to directories_hover
+Click on tariffs_list_button
+Assert "Тарифы" exact "Тарифы"
+Input in tariff_name_filter: ПБ
+Click on first_tariff_link
+Click on action_menu_button
+Click on copy_tariff_button
+Element 'loading_form' is not visible within 1s
+Backspace all times and input in tariff_name_input: ПБ-20261201114021
+Click on extra_mileage_input
+Backspace all times and input in mileage_params_input: 50
+Click on address_cost_input
+Backspace all times and input in mileage_params_input: 2845
+Click on free_downtime_input
+Backspace all times and input in mileage_params_input: 59
+Click on add_min_price_button
+Backspace all times and input in mileage_params_input: 4165
+Click on add_min_price_button
+Backspace all times and input in mileage_params_input: 13
+Backspace all times and input in mileage_params_input: 2
+Backspace all times and input in mileage_params_input: 36
+COPY_FIELDS [{"invalid": null, "max": null, "min": "0", "value": "13"}, {"invalid": null, "max": null, "min": "0", "value": "2"}, {"invalid": null, "max": null, "min": "0", "value": "36"}, {"invalid": null, "max": null, "min": "0", "value": ""}, {"invalid": null, "max": null, "min": "0", "value": ""}, {"invalid": null, "max": null, "min": "0", "value": ""}, {"invalid": null, "max": null, "min": "1", "value": ""}]
+Click on add_fm_tariff_button
+Click on confirm_button
+COPY_STAGE first_clicked
+Element 'confirm_button' is not clickable within 10s
+COPY_HTTP {"method": null, "path": "/v:id/api/cities/list", "status": 200}
+COPY_HTTP {"method": null, "path": "/v:id/api/cities/list", "status": 200}
+COPY_HTTP {"method": "POST", "path": "/v:id/api/cities/list", "status": 200}
+COPY_HTTP {"method": "POST", "path": "/v:id/api/cities/list", "status": 200}
+COPY_HTTP {"method": null, "path": "/v:id/api/tariffs/create/mileage-point-downtime", "status": 400, "message": "Error validation request", "keys": ["errors", "message"]}
+COPY_HTTP {"method": "POST", "path": "/v:id/api/cities/list", "status": 200}
+COPY_HTTP {"method": "POST", "path": "/v:id/api/cities/list", "status": 200}
+COPY_HTTP {"method": "POST", "path": "/v:id/api/cities/list", "status": 200}
+COPY_UI ["Значение не является допустимым целым числом.Значение не является допустимым целым числом.Значение не является допустимым целым числом."]
+
+</system-out></testcase></testsuite></testsuites>

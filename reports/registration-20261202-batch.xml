@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="8" skipped="0" tests="8" time="452.331" timestamp="2026-12-02T20:21:18.218162+04:00" hostname="FirexPC"><testcase classname="tests.test_registration_new" name="test_registration_new_lkp_by_lkz_link[via_link]" time="20.146"><failure message="AssertionError: Expected 'Вы успешно зарегистрировались', but found 'Вы успешно зарегистрировались. Для входа в Личный кабинет необходимо подтвердить адрес электронной почты. Пройдите по ссылке в письме, отправленному Вам.'.">tests\test_registration_new.py:95: in test_registration_new_lkp_by_lkz_link
+    reg.fill_registration_form(temp_email, "ПВ", "Регресс")
+pages\registration_page.py:499: in fill_registration_form
+    self.click_button(self.complete_button, do_assert=True)
+base\base_class.py:563: in click_button
+    self.assert_element_text(element_dict, wait_type=wait_type, match_type=match_type)
+base\base_class.py:355: in assert_element_text
+    assert re.fullmatch(re.escape(expected_value), value_word), \
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: Expected 'Вы успешно зарегистрировались', but found 'Вы успешно зарегистрировались. Для входа в Личный кабинет необходимо подтвердить адрес электронной почты. Пройдите по ссылке в письме, отправленному Вам.'.</failure></testcase><testcase classname="tests.test_registration_new" name="test_registration_new_lkz_with_email1[via_link]" time="61.428"><failure message="AssertionError: Expected 'Вы успешно зарегистрировались', but found 'Вы успешно зарегистрировались. Для входа в Личный кабинет необходимо подтвердить адрес электронной почты. Пройдите по ссылке в письме, отправленному Вам.'.">tests\test_registration_new.py:29: in test_registration_new_lkz_with_email1
+    reg.fill_registration_form(temp_email, "ГВ", "Регресс")
+pages\registration_page.py:499: in fill_registration_form
+    self.input_in_field(self.email_input, temp_email)
+base\base_class.py:563: in click_button
+    self.assert_element_text(element_dict, wait_type=wait_type, match_type=match_type)
+base\base_class.py:355: in assert_element_text
+    assert re.fullmatch(re.escape(expected_value), value_word), \
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: Expected 'Вы успешно зарегистрировались', but found 'Вы успешно зарегистрировались. Для входа в Личный кабинет необходимо подтвердить адрес электронной почты. Пройдите по ссылке в письме, отправленному Вам.'.</failure></testcase><testcase classname="tests.test_registration_new" name="test_reset_password_lke[without_login]" time="76.987"><failure message="AssertionError: Expected 'Вы успешно зарегистрировались', but found 'Вы успешно зарегистрировались. Для входа в Личный кабинет необходимо подтвердить адрес электронной почты. Пройдите по ссылке в письме, отправленному Вам.'.">tests\test_registration_new.py:270: in test_reset_password_lke
+    reg.fill_registration_form(temp_email, "Экспедитор", "Тестовый")
+pages\registration_page.py:499: in fill_registration_form
+    self.input_in_field(self.email_input, temp_email)
+base\base_class.py:563: in click_button
+    self.assert_element_text(element_dict, wait_type=wait_type, match_type=match_type)
+base\base_class.py:355: in assert_element_text
+    assert re.fullmatch(re.escape(expected_value), value_word), \
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: Expected 'Вы успешно зарегистрировались', but found 'Вы успешно зарегистрировались. Для входа в Личный кабинет необходимо подтвердить адрес электронной почты. Пройдите по ссылке в письме, отправленному Вам.'.</failure></testcase><testcase classname="tests.test_registration_new" name="test_reset_password_lkz[without_login]" time="61.051"><failure message="AssertionError: Expected 'Вы успешно зарегистрировались', but found 'Вы успешно зарегистрировались. Для входа в Личный кабинет необходимо подтвердить адрес электронной почты. Пройдите по ссылке в письме, отправленному Вам.'.">tests\test_registration_new.py:230: in test_reset_password_lkz
+    reg.fill_registration_form(temp_email, "Тест", "Пользователь")
+pages\registration_page.py:499: in fill_registration_form
+    self.input_in_field(self.email_input, temp_email)
+base\base_class.py:563: in click_button
+    self.assert_element_text(element_dict, wait_type=wait_type, match_type=match_type)
+base\base_class.py:355: in assert_element_text
+    assert re.fullmatch(re.escape(expected_value), value_word), \
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: Expected 'Вы успешно зарегистрировались', but found 'Вы успешно зарегистрировались. Для входа в Личный кабинет необходимо подтвердить адрес электронной почты. Пройдите по ссылке в письме, отправленному Вам.'.</failure></testcase><testcase classname="tests.test_registration_new" name="test_simple_registration_new_lke_with_email[without_login]" time="85.452"><failure message="AssertionError: Expected 'Вы успешно зарегистрировались', but found 'Вы успешно зарегистрировались. Для входа в Личный кабинет необходимо подтвердить адрес электронной почты. Пройдите по ссылке в письме, отправленному Вам.'.">tests\test_registration_new.py:165: in test_simple_registration_new_lke_with_email
+    reg.fill_registration_form(temp_email, "Экспедитор", "Тестовый")
+pages\registration_page.py:499: in fill_registration_form
+    self.input_in_field(self.email_input, temp_email)
+base\base_class.py:563: in click_button
+    self.assert_element_text(element_dict, wait_type=wait_type, match_type=match_type)
+base\base_class.py:355: in assert_element_text
+    assert re.fullmatch(re.escape(expected_value), value_word), \
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: Expected 'Вы успешно зарегистрировались', but found 'Вы успешно зарегистрировались. Для входа в Личный кабинет необходимо подтвердить адрес электронной почты. Пройдите по ссылке в письме, отправленному Вам.'.</failure></testcase><testcase classname="tests.test_registration_new" name="test_registration_new_lkp_by_expeditor_link[via_link]" time="35.303"><failure message="AssertionError: Expected 'Вы успешно зарегистрировались', but found 'Вы успешно зарегистрировались. Для входа в Личный кабинет необходимо подтвердить адрес электронной почты. Пройдите по ссылке в письме, отправленному Вам.'.">tests\test_registration_new.py:57: in test_registration_new_lkp_by_expeditor_link
+    reg.fill_registration_form(temp_email, "ПВ", "Регресс")
+pages\registration_page.py:499: in fill_registration_form
+    self.input_in_field(self.email_input, temp_email)
+base\base_class.py:563: in click_button
+    self.assert_element_text(element_dict, wait_type=wait_type, match_type=match_type)
+base\base_class.py:355: in assert_element_text
+    assert re.fullmatch(re.escape(expected_value), value_word), \
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: Expected 'Вы успешно зарегистрировались', but found 'Вы успешно зарегистрировались. Для входа в Личный кабинет необходимо подтвердить адрес электронной почты. Пройдите по ссылке в письме, отправленному Вам.'.</failure></testcase><testcase classname="tests.test_registration_new" name="test_reset_password_lkp[without_login]" time="39.733"><failure message="AssertionError: Expected 'Вы успешно зарегистрировались', but found 'Вы успешно зарегистрировались. Для входа в Личный кабинет необходимо подтвердить адрес электронной почты. Пройдите по ссылке в письме, отправленному Вам.'.">tests\test_registration_new.py:310: in test_reset_password_lkp
+    reg.fill_registration_form(temp_email, "Перевозчик", "Тестовый")
+pages\registration_page.py:499: in fill_registration_form
+    self.input_in_field(self.email_input, temp_email)
+base\base_class.py:563: in click_button
+    self.assert_element_text(element_dict, wait_type=wait_type, match_type=match_type)
+base\base_class.py:355: in assert_element_text
+    assert re.fullmatch(re.escape(expected_value), value_word), \
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: Expected 'Вы успешно зарегистрировались', but found 'Вы успешно зарегистрировались. Для входа в Личный кабинет необходимо подтвердить адрес электронной почты. Пройдите по ссылке в письме, отправленному Вам.'.</failure></testcase><testcase classname="tests.test_registration_new" name="test_simple_registration_new_lkp_with_email[without_login]" time="68.331"><failure message="AssertionError: Не удалось создать почтовый ящик">tests\test_registration_new.py:196: in test_simple_registration_new_lkp_with_email
+    temp_email = reg.create_temp_email(mail_api)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pages\registration_page.py:476: in create_temp_email
+    ???
+E   AssertionError: Не удалось создать почтовый ящик</failure></testcase></testsuite></testsuites>

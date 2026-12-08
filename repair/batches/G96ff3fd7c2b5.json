@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "TimeoutException",
+    "evidence": "zero_matches",
+    "page": "user_add_page.User",
+    "element": "",
+    "selector": "(.//li[@role='option' and normalize-space(.)='второе подразделение'])[1]",
+    "count": 0,
+    "visible": 0,
+    "route": "/profile/users/:id/edit",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_user_operations_lke.py::test_user_subdivision_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_user_operations_lke.py_test_user_subdivision_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_user_operations_lke.py_test_user_subdivision_lke[lke]_2026.11.26.00.02.22.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

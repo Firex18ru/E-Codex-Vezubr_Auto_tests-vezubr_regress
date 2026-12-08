@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="2" time="96.805" timestamp="2026-12-02T14:38:52.557682+04:00" hostname="FirexPC"><testcase classname="tests.test_tariff_ltl_add_lke" name="test_ltl_tariff_add_lke[lke]" time="68.639" /><testcase classname="tests.test_tariff_edit_lke" name="test_tariff_ltl_copy_lke[lke]" time="28.039"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s">E   selenium.common.exceptions.TimeoutException: Message: 
+    Stacktrace:
+    Symbols not available. Dumping unresolved backtrace:
+    	(No symbol) [0x7ff6e0e40f05]
+    	(No symbol) [0x7ff6e0d41db0]
+    	(No symbol) [0x7ff6e0bc3433]
+    	(No symbol) [0x7ff6e1405fb1]
+    	(No symbol) [0x7ff6e140620c]
+    	(No symbol) [0x7ff6e1434607]
+    	(No symbol) [0x7ff6e0bf5b01]
+    	(No symbol) [0x7ff6e0bdbea1]
+    	(No symbol) [0x7ff6e0bdd1d3]
+    	(No symbol) [0x7ff6e12e0f0f]
+    	(No symbol) [0x7ff6e1307638]
+    	(No symbol) [0x7ff6e12faf28]
+    	(No symbol) [0x7ff6e0f5e62e]
+    	(No symbol) [0x7ff6e0d516f3]
+    	(No symbol) [0x7ff6e0d4c304]
+    	(No symbol) [0x7ff6e0d4c494]
+    	(No symbol) [0x7ff6e0d3509c]
+    	(No symbol) [0x7ffdcdf7dda7]
+    	(No symbol) [0x7ffdcf819c6c]
+
+During handling of the above exception, another exception occurred:
+E   selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s</failure></testcase></testsuite></testsuites>

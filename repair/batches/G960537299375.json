@@ -1,0 +1,104 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "zero_matches",
+    "page": "registration_page.Registration",
+    "element": "Reference element",
+    "selector": "//div[@class='ant-modal-confirm-content' and contains(text(), 'Вы успешно')]",
+    "count": 0,
+    "visible": 0,
+    "route": "/registration",
+    "host": "enter.vezubr.com",
+    "nodeid": "tests/test_registration_new.py::test_registration_new_lkp_by_lkz_link[via_link]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_registration_new.py_test_registration_new_lkp_by_lkz_link[via_link].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_registration_new.py_test_registration_new_lkp_by_lkz_link[via_link]_2026.11.25.22.27.23.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "zero_matches",
+    "page": "registration_page.Registration",
+    "element": "Reference element",
+    "selector": "//div[@class='ant-modal-confirm-content' and contains(text(), 'Вы успешно')]",
+    "count": 0,
+    "visible": 0,
+    "route": "/registration",
+    "host": "enter.vezubr.com",
+    "nodeid": "tests/test_registration_new.py::test_registration_new_lkz_with_email1[via_link]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_registration_new.py_test_registration_new_lkz_with_email1[via_link].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_registration_new.py_test_registration_new_lkz_with_email1[via_link]_2026.11.25.22.26.37.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "zero_matches",
+    "page": "registration_page.Registration",
+    "element": "Reference element",
+    "selector": "//div[@class='ant-modal-confirm-content' and contains(text(), 'Вы успешно')]",
+    "count": 0,
+    "visible": 0,
+    "route": "/registration",
+    "host": "enter.vezubr.com",
+    "nodeid": "tests/test_registration_new.py::test_reset_password_lke[without_login]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_registration_new.py_test_reset_password_lke[without_login].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_registration_new.py_test_reset_password_lke[without_login]_2026.11.25.22.29.37.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "zero_matches",
+    "page": "registration_page.Registration",
+    "element": "Reference element",
+    "selector": "//div[@class='ant-modal-confirm-content' and contains(text(), 'Вы успешно')]",
+    "count": 0,
+    "visible": 0,
+    "route": "/registration",
+    "host": "enter.vezubr.com",
+    "nodeid": "tests/test_registration_new.py::test_reset_password_lkz[without_login]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_registration_new.py_test_reset_password_lkz[without_login].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_registration_new.py_test_reset_password_lkz[without_login]_2026.11.25.22.29.15.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "zero_matches",
+    "page": "registration_page.Registration",
+    "element": "Reference element",
+    "selector": "//div[@class='ant-modal-confirm-content' and contains(text(), 'Вы успешно')]",
+    "count": 0,
+    "visible": 0,
+    "route": "/registration",
+    "host": "enter.vezubr.com",
+    "nodeid": "tests/test_registration_new.py::test_simple_registration_new_lke_with_email[without_login]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_registration_new.py_test_simple_registration_new_lke_with_email[without_login].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_registration_new.py_test_simple_registration_new_lke_with_email[without_login]_2026.11.25.22.28.18.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "zero_matches",
+    "page": "registration_page.Registration",
+    "element": "Reference element",
+    "selector": "//div[@class='ant-modal-confirm-content' and contains(text(), 'Вы успешно')]",
+    "count": 0,
+    "visible": 0,
+    "route": "/registration",
+    "host": "enter.vezubr.com",
+    "nodeid": "tests/test_registration_new.py::test_simple_registration_new_lkz_with_email[without_login]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_registration_new.py_test_simple_registration_new_lkz_with_email[without_login].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_registration_new.py_test_simple_registration_new_lkz_with_email[without_login]_2026.11.25.22.27.48.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

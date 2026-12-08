@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="8" skipped="0" tests="8" time="379.643" timestamp="2026-12-03T15:45:28.448901+04:00" hostname="FirexPC"><testcase classname="tests.test_filter_directory_lke" name="test_drivers_directory_lke[lke]" time="35.730"><failure message="AssertionError: Expected text 'Булков' to be present on the page, but it was not found.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_directory_lke.py:220: in test_drivers_directory_lke
+    add.verify_text_on_page(text='Булков')
+reports\directory-20261203\run.py:20: in inspect
+    original(self, text, should_exist)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text 'Булков' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_filter_directory_lke" name="test_tractors_directory_lke[lke]" time="26.948"><failure message="AssertionError: Expected text 'KAMAZ' to be present on the page, but it was not found.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_directory_lke.py:280: in test_tractors_directory_lke
+    add.verify_text_on_page(text='KAMAZ', should_exist=True)
+reports\directory-20261203\run.py:20: in inspect
+    original(self, text, should_exist)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text 'KAMAZ' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_filter_directory_lke" name="test_trailer_directory_lke[lke]" time="29.277"><failure message="AssertionError: Expected text 'АВТО111' to be present on the page, but it was not found.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_directory_lke.py:349: in test_trailer_directory_lke
+    add.verify_text_on_page(text='АВТО111')
+reports\directory-20261203\run.py:20: in inspect
+    original(self, text, should_exist)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text 'АВТО111' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_filter_directory_lkp" name="test_driver_directory_lkp[lkp]" time="39.927"><failure message="AssertionError: Expected text 'Ф-20241210204128' to be present on the page, but it was not found.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_directory_lkp.py:119: in test_driver_directory_lkp
+    add.verify_text_on_page(text='Ф-20241210204128', should_exist=True)
+reports\directory-20261203\run.py:20: in inspect
+    original(self, text, should_exist)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text 'Ф-20241210204128' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_filter_directory_lkp" name="test_tariff_directory_lkp[lkp]" time="34.597"><failure message="AssertionError: Expected text 'ПБ-20251224202829' to be present on the page, but it was not found.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_directory_lkp.py:42: in test_tariff_directory_lkp
+    add.verify_text_on_page(text='ПБ-20251224202829', should_exist=True)
+reports\directory-20261203\run.py:20: in inspect
+    original(self, text, should_exist)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text 'ПБ-20251224202829' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_filter_directory_lkp" name="test_trailer_directory_lkp[lkp]" time="67.333"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'car_transporter' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff7586d2c85]
+E   	(No symbol) [0x7ff7585d4b20]
+E   	(No symbol) [0x7ff758444313]
+E   	(No symbol) [0x7ff758c4fb11]
+E   	(No symbol) [0x7ff758c4fd6c]
+E   	(No symbol) [0x7ff758c7e117]
+E   	(No symbol) [0x7ff758478551]
+E   	(No symbol) [0x7ff75845d3f1]
+E   	(No symbol) [0x7ff75845e723]
+E   	(No symbol) [0x7ff758b36cdf]
+E   	(No symbol) [0x7ff758b583b8]
+E   	(No symbol) [0x7ff758b4ca88]
+E   	(No symbol) [0x7ff7587faede]
+E   	(No symbol) [0x7ff7585e4003]
+E   	(No symbol) [0x7ff7585debd4]
+E   	(No symbol) [0x7ff7585ded64]
+E   	(No symbol) [0x7ff7585c796c]
+E   	(No symbol) [0x7ffdcdf7dda7]
+E   	(No symbol) [0x7ffdcf819c6c]
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_directory_lkp.py:623: in test_trailer_directory_lkp
+    add.click_button(add.car_transporter)
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'car_transporter' is not clickable within 10s</failure></testcase><testcase classname="tests.test_filter_directory_lkp" name="test_vehicle_directory_lkp[lkp]" time="111.152"><failure message="AssertionError: Expected text 'ТС20240116131611' to be absent on the page, but it was found.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_directory_lkp.py:381: in test_vehicle_directory_lkp
+    add.verify_text_on_page(text='ТС20240116131611', should_exist=False)
+reports\directory-20261203\run.py:20: in inspect
+    original(self, text, should_exist)
+base\base_class.py:389: in verify_text_on_page
+    assert not text_found, f"Expected text '{text}' to be absent on the page, but it was found."
+           ^^^^^^^^^^^^^^
+E   AssertionError: Expected text 'ТС20240116131611' to be absent on the page, but it was found.</failure></testcase><testcase classname="tests.test_filter_directory_lkz" name="test_tariff_directory_lkz[lkz]" time="30.089"><failure message="AssertionError: Expected text 'ГГ-20250705130741' to be present on the page, but it was not found.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_directory_lkz.py:290: in test_tariff_directory_lkz
+    add.verify_text_on_page(text='ГГ-20250705130741', should_exist=True)
+reports\directory-20261203\run.py:20: in inspect
+    original(self, text, should_exist)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text 'ГГ-20250705130741' to be present on the page, but it was not found.</failure></testcase></testsuite></testsuites>

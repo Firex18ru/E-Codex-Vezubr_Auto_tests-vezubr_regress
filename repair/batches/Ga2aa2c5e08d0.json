@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "zero_matches",
+    "page": "tariff_ltl_add_page.LTLTariffAdd",
+    "element": "Reference element",
+    "selector": "//div[@class='ant-modal-confirm-content' and text()='Тариф был успешно создан']",
+    "count": 0,
+    "visible": 0,
+    "route": "/tariffs/add",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_tariff_ltl_add_lkz.py::test_ltl_tariff_add_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_tariff_ltl_add_lkz.py_test_ltl_tariff_add_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_tariff_ltl_add_lkz.py_test_ltl_tariff_add_lkz[lkz]_2026.11.25.23.52.23.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

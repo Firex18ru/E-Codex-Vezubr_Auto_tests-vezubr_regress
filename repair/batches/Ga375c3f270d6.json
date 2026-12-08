@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "hidden",
+    "page": "sidebar.SideBar",
+    "element": "reg_producer_create_old_list_button",
+    "selector": "//li[@id='formRegistryPrivate']",
+    "count": 1,
+    "visible": 0,
+    "route": "/registries/create/self",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_sorting.py::test_sorting_orders_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_sorting.py_test_sorting_orders_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_sorting.py_test_sorting_orders_lke[lke]_2026.11.25.22.58.29.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

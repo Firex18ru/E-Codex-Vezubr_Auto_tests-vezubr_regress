@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="24.097" timestamp="2026-12-07T13:34:55.287305+04:00" hostname="FirexPC"><testcase classname="tests.test_tariff_edit_lkp" name="test_tariff_ftl_cc_copy_lkp[lkp]" time="22.261"><failure message="AssertionError: Ошибка&#10;Не удалось определить населенный пункт Воронеж&#10;OK">tests\test_tariff_edit_lkp.py:90: in test_tariff_ftl_cc_copy_lkp
+    check_city_tariff_copy(base, "Воронеж", "Санкт-Петербург")
+helpers\tariff_setup.py:173: in check_city_tariff_copy
+    assert "Хотите удалить исходный тариф?" in result.text, result.text
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: Ошибка
+E   Не удалось определить населенный пункт Воронеж
+E   OK</failure></testcase></testsuite></testsuites>

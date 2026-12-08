@@ -1,0 +1,36 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "hidden",
+    "page": "settings_company_page.Company",
+    "element": "del_confirm",
+    "selector": "(//button[@class='ant-btn ant-btn-primary'])[2]",
+    "count": 1,
+    "visible": 0,
+    "route": "/settings/company",
+    "host": "producer.vezubr.com",
+    "nodeid": "tests/test_subdivision_lkp.py::test_edit_subdivision_lkp[lkp]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_subdivision_lkp.py_test_edit_subdivision_lkp[lkp].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_subdivision_lkp.py_test_edit_subdivision_lkp[lkp]_2026.11.25.23.29.26.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "hidden",
+    "page": "settings_company_page.Company",
+    "element": "del_confirm",
+    "selector": "(//button[@class='ant-btn ant-btn-primary'])[2]",
+    "count": 1,
+    "visible": 0,
+    "route": "/settings/company",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_subdivision_lkz.py::test_edit_subdivision_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_subdivision_lkz.py_test_edit_subdivision_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_subdivision_lkz.py_test_edit_subdivision_lkz[lkz]_2026.11.25.23.30.57.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

@@ -1,0 +1,107 @@
+# Failure index (hypotheses)
+Unique tests: 178; groups: 103; warnings: 0
+Only groups listed here are current. No PASS inferred.
+
+- G7c9985c4f7a9: 10 | timeout_clickable | multiple_matches | tariff_ftl_add_page.FTLTariffAdd | confirm_button | /tariffs/add | batches/G7c9985c4f7a9.json
+- G4656eb694bdb: 8 | timeout_clickable | hidden | cargo_place_add_page.CargoPlaceAdd | confirm_add_button | /cargoPlaces/add | batches/G4656eb694bdb.json
+- G423fd96374a5: 8 | timeout_clickable | multiple_matches | tariff_ftl_add_page.FTLTariffAdd | confirm_button | /tariffs/copy/:id | batches/G423fd96374a5.json
+- G922e00083aaa: 7 | timeout_clickable | multiple_matches | user_add_page.User | confirm_button | /profile/users/add | batches/G922e00083aaa.json
+- G960537299375: 6 | timeout_clickable | zero_matches | registration_page.Registration | Reference element | /registration | batches/G960537299375.json
+- G372c56fdec66: 5 | timeout_clickable | multiple_matches | agreement_add_page.AgreementAdd | confirm_add_button | /counterparty/:id/contract/add | batches/G372c56fdec66.json
+- G054519fbc1ec: 4 | timeout_clickable | multiple_matches | address_list_page.AddressesList | save_selected_address | /shipment-tasks/create | batches/G054519fbc1ec.json
+- G31542dbe8b83: 4 | timeout_clickable | multiple_matches | extra_agreement_add_page.ExtraAgreementAdd | create_button | /contract/:id/agreement/add | batches/G31542dbe8b83.json
+- G859e4dc9a9c6: 4 | timeout_clickable | zero_matches | cdr_ftl_page.AddCdr | address_radio_button | /order-form/create | batches/G859e4dc9a9c6.json
+- Gaf27c2e1616b: 4 | timeout_clickable | zero_matches | transport_add_page.TransportAdd | select_button | /trailers/:id | batches/Gaf27c2e1616b.json
+- Gec5760bd7e66: 3 | timeout_clickable | hidden | settings_company_page.Company | ok_button | /settings/company | batches/Gec5760bd7e66.json
+- G10faddd4c4a8: 3 | timeout_clickable | multiple_matches | insurance_contract_add_page.InsuranceAdd | confirm_button | /insurers/:id/contracts/add | batches/G10faddd4c4a8.json
+- G0924a5622fba: 3 | timeout_clickable | multiple_matches | settings_company_page.Company | click_ok | /profile/users/:id/edit | batches/G0924a5622fba.json
+- G04c12acb69f6: 3 | timeout_clickable | multiple_matches | tariff_ltl_add_page.LTLTariffAdd | confirm_button | /tariffs/copy/:id | batches/G04c12acb69f6.json
+- G1adcaf181084: 3 | timeout_clickable | multiple_matches | tariff_luo_add_page.LUOTariffAdd | confirm_add_button | /tariffs/add | batches/G1adcaf181084.json
+- G76e0bdac7040: 3 | timeout_clickable | multiple_matches | tariff_luo_add_page.LUOTariffAdd | confirm_button | /tariffs/copy/:id | batches/G76e0bdac7040.json
+- Gb3efca1be6f8: 3 | timeout_clickable | zero_matches | cdr_ftl_page.AddCdr | click_first_element | /request-list | batches/Gb3efca1be6f8.json
+- Gbc6dc1b28407: 3 | timeout_visible | multiple_matches | tariff_ftl_add_page.FTLTariffAdd | confirm_delete_button | /tariffs/:id | batches/Gbc6dc1b28407.json
+- G4b12847c2ed5: 2 | timeout_clickable | hidden | custom_field_param_page.CustomFieldParam | click_ok | /settings/custom-props/add | batches/G4b12847c2ed5.json
+- G909f0e4b6f18: 2 | timeout_clickable | hidden | extra_agreement_add_page.ExtraAgreementAdd | create_button | /contract/:id/agreement/add | batches/G909f0e4b6f18.json
+- Gb26e3d0b7cce: 2 | timeout_clickable | hidden | settings_company_page.Company | del_confirm | /settings/company | batches/Gb26e3d0b7cce.json
+- Gd26477df7592: 2 | timeout_clickable | multiple_matches | group_page.Group | confirm_button | /profile/groups/add | batches/Gd26477df7592.json
+- Gf10fad2f7afb: 2 | timeout_clickable | multiple_matches | profile_page.Profile | confirm_button | /profile/main | batches/Gf10fad2f7afb.json
+- G6c08ceb28eb6: 2 | timeout_clickable | multiple_matches | tariff_ltl_add_page.LTLTariffAdd | confirm_add_button | /tariffs/add | batches/G6c08ceb28eb6.json
+- G34f3e3b8af10: 2 | timeout_clickable | zero_matches | address_add_page.AddressAdd | additional_second_input | /address-form/create | batches/G34f3e3b8af10.json
+- Gd2c7241965bb: 2 | timeout_clickable | zero_matches | profile_page.Profile | Reference element | /profile/main | batches/Gd2c7241965bb.json
+- G9cd806dc8eac: 2 | timeout_located | zero_matches | cargo_place_add_page.CargoPlaceAdd | radio_button_first_address | /cargoPlaces/add | batches/G9cd806dc8eac.json
+- G27ee3d82f91b: 1 | AssertionError | hidden |  |  | /registries/request/add/incoming | batches/G27ee3d82f91b.json
+- G8bb6fb2ba59e: 1 | AssertionError | undetermined | filter_directory_page.Filter |  | /drivers | batches/G8bb6fb2ba59e.json
+- Gd27f54274a48: 1 | AssertionError | undetermined | filter_directory_page.Filter |  | /tractors | batches/Gd27f54274a48.json
+- G1227cc16a61e: 1 | AssertionError | undetermined | filter_directory_page.Filter |  | /trailers | batches/G1227cc16a61e.json
+- G5be587332b19: 1 | AssertionError | undetermined | filter_directory_page.Manual |  | /drivers | batches/G5be587332b19.json
+- G7174fb376b7c: 1 | AssertionError | undetermined | filter_directory_page.Manual |  | /tariffs | batches/G7174fb376b7c.json
+- G090b1149821f: 1 | AssertionError | undetermined | filter_directory_page.Manual |  | /trailers | batches/G090b1149821f.json
+- Gabcfd2aeb241: 1 | AssertionError | undetermined | filter_directory_page.Manual |  | /transports | batches/Gabcfd2aeb241.json
+- Gee68633b07ac: 1 | AssertionError | undetermined | filter_directory_page.Manual |  | /tariffs | batches/Gee68633b07ac.json
+- Gc7961486d81a: 1 | AssertionError | undetermined | filters_gm_lkz_lke_page.GmFilters |  | /assignments/list | batches/Gc7961486d81a.json
+- G880409209f52: 1 | AssertionError | undetermined | profile_page.UsersFilter |  | /profile/users | batches/G880409209f52.json
+- Ge618c8d615f7: 1 | AssertionError | undetermined | sidebar.SideBar |  | /shipment-tasks/list | batches/Ge618c8d615f7.json
+- Gcfb755a19bbd: 1 | AssertionError | undetermined | filters_gm_lkz_lke_page.GmFilters |  | /assignments/list | batches/Gcfb755a19bbd.json
+- Gd4f8361d70d8: 1 | AssertionError | undetermined | contractor_list_page.ContractorList |  | /profile/users/:id | batches/Gd4f8361d70d8.json
+- G340c7ec83421: 1 | AssertionError | undetermined | profile_page.UsersFilter |  | /profile/users | batches/G340c7ec83421.json
+- G75f80aa56c5e: 1 | AssertionError | undetermined | filters_new_ftl_page.NewFtlFilters |  | /request-list | batches/G75f80aa56c5e.json
+- G572348b6fb03: 1 | AssertionError | undetermined | sidebar.SideBar |  | /request-list | batches/G572348b6fb03.json
+- G4f2f8c86c7bf: 1 | AssertionError | undetermined | filters_new_ftl_page.NewFtlFilters |  | /request-list | batches/G4f2f8c86c7bf.json
+- Gb25846ecf39c: 1 | AssertionError | undetermined | sidebar.SideBar |  | /insurers/:id/orders | batches/Gb25846ecf39c.json
+- G0d730f89c43b: 1 | AssertionError | undetermined | sidebar.SideBar |  | /insurers/:id/orders | batches/G0d730f89c43b.json
+- Gd650c692e7bc: 1 | AssertionError | undetermined | filters_old_ftl_page.OldFTL |  | /requests/active | batches/Gd650c692e7bc.json
+- Gb171c58bb761: 1 | AssertionError | undetermined | filters_old_ftl_page.OldFTL |  | /requests/active | batches/Gb171c58bb761.json
+- G7fe8ce4f8be9: 1 | AssertionError | undetermined | sidebar.SideBar |  | /orders | batches/G7fe8ce4f8be9.json
+- G331b31e3de6c: 1 | AssertionError | undetermined | login_page.Login |  | /contour-join | batches/G331b31e3de6c.json
+- G50cbfbdf6f6d: 1 | AssertionError | undetermined | login_page.Login |  | /registration | batches/G50cbfbdf6f6d.json
+- G93dd344b5d19: 1 | AssertionError | undetermined | login_page.Login |  | /registration | batches/G93dd344b5d19.json
+- Gcf3469344022: 1 | ElementClickInterceptedException | undetermined |  |  | /address-form/create | batches/Gcf3469344022.json
+- G2b2544149782: 1 | ElementClickInterceptedException | undetermined |  |  | /address-form/create | batches/G2b2544149782.json
+- Ge04f95b7e81a: 1 | ElementClickInterceptedException | undetermined |  |  | /contract/:id/agreement/add | batches/Ge04f95b7e81a.json
+- G9674d7dcd62e: 1 | ElementClickInterceptedException | undetermined |  |  | /contract/:id/agreements | batches/G9674d7dcd62e.json
+- G2a6a1773cde8: 1 | ElementClickInterceptedException | undetermined |  |  | /contract/:id/agreement/add | batches/G2a6a1773cde8.json
+- G925f7cdbe67c: 1 | ElementClickInterceptedException | undetermined |  |  | /shipment-tasks/list | batches/G925f7cdbe67c.json
+- Gb8c358bf3035: 1 | ElementClickInterceptedException | undetermined |  |  | /settings/notification | batches/Gb8c358bf3035.json
+- G57d8dea830b1: 1 | ElementClickInterceptedException | undetermined |  |  | /settings/notification | batches/G57d8dea830b1.json
+- Gbea2e8cbe385: 1 | ElementClickInterceptedException | undetermined |  |  | /monitor/selection | batches/Gbea2e8cbe385.json
+- G7b0c6276fc61: 1 | ElementClickInterceptedException | undetermined |  |  | /new-order/city | batches/G7b0c6276fc61.json
+- Gf5555b21d5ac: 1 | ElementClickInterceptedException | undetermined |  |  | /contract/:id/agreements | batches/Gf5555b21d5ac.json
+- G212415764e83: 1 | TimeoutException | zero_matches | settings_page.PersonalSettingsParams |  | /settings/personal | batches/G212415764e83.json
+- G79eb212cb9a9: 1 | TimeoutException | zero_matches | user_add_page.User |  | /profile/users/add | batches/G79eb212cb9a9.json
+- G96ff3fd7c2b5: 1 | TimeoutException | zero_matches | user_add_page.User |  | /profile/users/:id/edit | batches/G96ff3fd7c2b5.json
+- G14f2ecdf0a0b: 1 | timeout_clickable | hidden | custom_field_param_page.CustomFieldParam | click_ok | /settings/custom-props/edit/:id | batches/G14f2ecdf0a0b.json
+- Gf5800683973a: 1 | timeout_clickable | hidden | custom_page.CustomFieldParam | confirm_add | /settings/custom-props/add | batches/Gf5800683973a.json
+- G68aab70fd36c: 1 | timeout_clickable | hidden | request_old_ftl_add_page.FTLAdd | publish | /new-order/city | batches/G68aab70fd36c.json
+- G782a45b7df14: 1 | timeout_clickable | hidden | request_old_ftl_add_page.FTLAdd | publish | /new-order/intercity | batches/G782a45b7df14.json
+- Gccc2c0e692fa: 1 | timeout_clickable | hidden | setting_page.Settings | delete_ok | /settings/custom-props | batches/Gccc2c0e692fa.json
+- G62b9a4cd0f12: 1 | timeout_clickable | hidden | setting_page.Settings | edit_field | /settings/custom-props | batches/G62b9a4cd0f12.json
+- G59cba91ff802: 1 | timeout_clickable | hidden | settings_page.CustomFieldsParam | done_pop_up | /settings/custom-props/add | batches/G59cba91ff802.json
+- G527aa68d492e: 1 | timeout_clickable | hidden | settings_page.EditFieldsParam | name_value | /settings/custom-props/add | batches/G527aa68d492e.json
+- Ga375c3f270d6: 1 | timeout_clickable | hidden | sidebar.SideBar | reg_producer_create_old_list_button | /registries/create/self | batches/Ga375c3f270d6.json
+- G991ca1d8e52b: 1 | timeout_clickable | hidden | sidebar.SideBar | transport_doc_old_list_button | /registries/create/self | batches/G991ca1d8e52b.json
+- Ge823f8bdf37c: 1 | timeout_clickable | hidden | topbar.TopBar | clients_list_button | /settings/personal | batches/Ge823f8bdf37c.json
+- Gf4a972e76dfa: 1 | timeout_clickable | multiple_matches | custom_page.Settings | delete_ok | /settings/custom-props | batches/Gf4a972e76dfa.json
+- Gfd8f6707b773: 1 | timeout_clickable | multiple_matches | filter_directory_page.Manual | second_save_filter | /addresses | batches/Gfd8f6707b773.json
+- G2ab398025c5d: 1 | timeout_clickable | multiple_matches | profile_page.Profile | confirm_button | /profile/groups | batches/G2ab398025c5d.json
+- G46faa8ea3344: 1 | timeout_clickable | multiple_matches | setting_page.Settings | delete_ok | /settings/custom-props | batches/G46faa8ea3344.json
+- G23c3391a760a: 1 | timeout_clickable | multiple_matches | shipment_task_page.ShipmentTaskAdd | task_delete_button_confirm | /shipment-tasks/detail/:id | batches/G23c3391a760a.json
+- G993c39f123da: 1 | timeout_clickable | multiple_matches | user_add_page.User | confirm_button | /profile/users/:id/edit | batches/G993c39f123da.json
+- G94ffe54d2f92: 1 | timeout_clickable | zero_matches | cargo_place_list_page.CargoPlaceList | reset_button | /cargoPlaces/add | batches/G94ffe54d2f92.json
+- Ga47a903232f1: 1 | timeout_clickable | zero_matches | cdr_ftl_page.AddCdr | add_cargo_place_new_button | /order-form/create | batches/Ga47a903232f1.json
+- Gcc9b223d1c9d: 1 | timeout_clickable | zero_matches | contractor_page.Contractor | insurance_contract_select_lkp | /counterparty/:id/settings | batches/Gcc9b223d1c9d.json
+- G4628eddaa0af: 1 | timeout_clickable | zero_matches | custom_page.Settings | delete_field | /settings/custom-props | batches/G4628eddaa0af.json
+- G50008f6a069a: 1 | timeout_clickable | zero_matches | custom_page.Settings | edit_field | /settings/custom-props | batches/G50008f6a069a.json
+- G35e83da40fed: 1 | timeout_clickable | zero_matches | driver_add_page.DriverAdd | attorney_date | /drivers/create | batches/G35e83da40fed.json
+- G57b0897eb5ad: 1 | timeout_clickable | zero_matches | profile_page.UsersFilter | subdivision_lke | /profile/users | batches/G57b0897eb5ad.json
+- G3783278bfbca: 1 | timeout_clickable | zero_matches | request_old_ftl_add_page.FTLAdd | continue_button | /new-order/city | batches/G3783278bfbca.json
+- G236056ba3c54: 1 | timeout_clickable | zero_matches | tariff_ftl_add_page.FTLTariffAdd | extra_mileage_input | /tariffs/copy/:id | batches/G236056ba3c54.json
+- Ga2aa2c5e08d0: 1 | timeout_clickable | zero_matches | tariff_ltl_add_page.LTLTariffAdd | Reference element | /tariffs/add | batches/Ga2aa2c5e08d0.json
+- G2b085664d63d: 1 | timeout_clickable | zero_matches |  | ftl_active_list_button | /request-list | batches/G2b085664d63d.json
+- G88bb530fd1c3: 1 | timeout_clickable | zero_matches | transport_add_page.TransportAdd | select_button | /tractors/:id | batches/G88bb530fd1c3.json
+- G7c2d010c495e: 1 | timeout_located | zero_matches | user_add_page.User | choice_contractor | /profile/users/:id | batches/G7c2d010c495e.json
+- G6c6e20da5d20: 1 | unknown | undetermined | sidebar.SideBar |  | /monitor/selection | batches/G6c6e20da5d20.json
+- G8dc9a3cb8371: 1 | unknown | undetermined | sidebar.SideBar |  | /monitor/selection | batches/G8dc9a3cb8371.json
+- G5fa5797d37c8: 1 | unknown | undetermined | sidebar.SideBar |  | /monitor/selection | batches/G5fa5797d37c8.json
+- G9c57b290519e: 1 | unknown | undetermined | sidebar.SideBar |  | /monitor/selection | batches/G9c57b290519e.json
+- G0c5b1432e84d: 1 | unknown | undetermined | sidebar.SideBar |  | /monitor/selection | batches/G0c5b1432e84d.json
+- Gf06155aa8a3a: 1 | unknown | undetermined | sidebar.SideBar |  | /monitor/selection | batches/Gf06155aa8a3a.json

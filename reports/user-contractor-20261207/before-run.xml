@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="1" failures="0" skipped="0" tests="1" time="3.649" timestamp="2026-12-07T14:13:16.104926+04:00" hostname="FirexPC"><testcase classname="tests.test_user_operations_lke" name="test_user_contractor_lke[lke]" time="3.583"><error message="failed on setup with &quot;selenium.common.exceptions.SessionNotCreatedException: Message: session not created: Chrome failed to start: crashed.&#10;  (session not created: DevToolsActivePort file doesn't exist)&#10;  (The process started from chrome location C:\Program Files\Google\Chrome\Application\chrome.exe is no longer running, so ChromeDriver is assuming that Chrome has crashed.); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception&#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;(No symbol) [0x7ff7fb8f0f05]&#10;&#09;(No symbol) [0x7ff7fb7f1db0]&#10;&#09;(No symbol) [0x7ff7fb673433]&#10;&#09;(No symbol) [0x7ff7fb68a632]&#10;&#09;(No symbol) [0x7ff7fbea3fdf]&#10;&#09;(No symbol) [0x7ff7fbed42de]&#10;&#09;(No symbol) [0x7ff7fb68bea1]&#10;&#09;(No symbol) [0x7ff7fb68d1d3]&#10;&#09;(No symbol) [0x7ff7fbd90f0f]&#10;&#09;(No symbol) [0x7ff7fbdb7638]&#10;&#09;(No symbol) [0x7ff7fbdaaf28]&#10;&#09;(No symbol) [0x7ff7fba0e62e]&#10;&#09;(No symbol) [0x7ff7fb8016f3]&#10;&#09;(No symbol) [0x7ff7fb7fc304]&#10;&#09;(No symbol) [0x7ff7fb7fc494]&#10;&#09;(No symbol) [0x7ff7fb7e509c]&#10;&#09;(No symbol) [0x7ffeb05cdda7]&#10;&#09;(No symbol) [0x7ffeb2839c6c]&quot;">E   selenium.common.exceptions.SessionNotCreatedException: Message: session not created: Chrome failed to start: crashed.
+      (session not created: DevToolsActivePort file doesn't exist)
+      (The process started from chrome location C:\Program Files\Google\Chrome\Application\chrome.exe is no longer running, so ChromeDriver is assuming that Chrome has crashed.); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+    Stacktrace:
+    Symbols not available. Dumping unresolved backtrace:
+    	(No symbol) [0x7ff7fb8f0f05]
+    	(No symbol) [0x7ff7fb7f1db0]
+    	(No symbol) [0x7ff7fb673433]
+    	(No symbol) [0x7ff7fb68a632]
+    	(No symbol) [0x7ff7fbea3fdf]
+    	(No symbol) [0x7ff7fbed42de]
+    	(No symbol) [0x7ff7fb68bea1]
+    	(No symbol) [0x7ff7fb68d1d3]
+    	(No symbol) [0x7ff7fbd90f0f]
+    	(No symbol) [0x7ff7fbdb7638]
+    	(No symbol) [0x7ff7fbdaaf28]
+    	(No symbol) [0x7ff7fba0e62e]
+    	(No symbol) [0x7ff7fb8016f3]
+    	(No symbol) [0x7ff7fb7fc304]
+    	(No symbol) [0x7ff7fb7fc494]
+    	(No symbol) [0x7ff7fb7e509c]
+    	(No symbol) [0x7ffeb05cdda7]
+    	(No symbol) [0x7ffeb2839c6c]</error></testcase></testsuite></testsuites>

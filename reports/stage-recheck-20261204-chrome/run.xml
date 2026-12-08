@@ -1,0 +1,636 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="1" failures="33" skipped="0" tests="43" time="2705.556" timestamp="2026-12-04T16:25:04.052508+04:00" hostname="FirexPC"><testcase classname="tests.test_cargo_place_edit" name="test_cargo_place_edit_own_lke[lke]" time="59.235"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'reset_button' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_cargo_place_edit.py:136: in test_cargo_place_edit_own_lke
+    cp_list.click_button(cp_list.reset_button, wait="lst")
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'reset_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_tariff_ltl_add_lkz" name="test_ltl_tariff_add_lkz[lkz]" time="70.084"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'Reference element' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_tariff_ltl_add_lkz.py:69: in test_ltl_tariff_add_lkz
+    add_tariff.click_button(add_tariff.add_tariff_button, do_assert=True)
+base\base_class.py:563: in click_button
+    self.assert_element_text(element_dict, wait_type=wait_type, match_type=match_type)
+base\base_class.py:343: in assert_element_text
+    element = self.get_element(element_info, wait_type=wait_type)['element']
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'Reference element' is not clickable within 10s</failure></testcase><testcase classname="tests.test_filter_lke" name="test_filter_users_lke[lke]" time="111.816"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'subdivision_lke' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_lke.py:385: in test_filter_users_lke
+    add.click_button(add.subdivision_lke)
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'subdivision_lke' is not clickable within 10s</failure></testcase><testcase classname="tests.test_filter_lkp" name="test_filter_users_lkp[lkp]" time="17.851"><failure message="AssertionError: Expected text 'Мануил' to be present on the page, but it was not found.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_lkp.py:136: in test_filter_users_lkp
+    add.verify_text_on_page(text="Мануил", should_exist=True)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text 'Мануил' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_filter_lkz" name="test_filter_users_lkz[lkz]" time="63.770"><error message="failed on setup with &quot;selenium.common.exceptions.TimeoutException: Message: Element 'sidebar_button' is not clickable within 17s&quot;">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+tests\conftest.py:136: in base_fixture
+    base, sidebar = base_test_with_login(domain, role)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\base_test.py:21: in base_test_with_login
+    sidebar.get_element(sidebar.sidebar_button, timeout=17)
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'sidebar_button' is not clickable within 17s</error></testcase><testcase classname="tests.test_filter_lke" name="test_filter_gm_lke[lke]" time="109.208" /><testcase classname="tests.test_filter_lkz" name="test_filter_gm_lkz[lkz]" time="20.487"><failure message="AssertionError: Expected text '2448445440000' to be present on the page, but it was not found.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_lkz.py:194: in test_filter_gm_lkz
+    add.filter_type_gm()
+pages\filters_gm_lkz_lke_page.py:350: in filter_type_gm
+    self.verify_text_on_page(text="2448445440000")
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text '2448445440000' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_filter_lkz" name="test_filter_assignment1_lkz[lkz]" time="64.876" /><testcase classname="tests.test_filter_lkz" name="test_filter_assignment2_lkz[lkz]" time="67.844"><failure message="AssertionError: Expected text '2946' to be absent on the page, but it was found.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_lkz.py:121: in test_filter_assignment2_lkz
+    add.verify_text_on_page(text="2946", should_exist=False)
+base\base_class.py:389: in verify_text_on_page
+    assert not text_found, f"Expected text '{text}' to be absent on the page, but it was found."
+           ^^^^^^^^^^^^^^
+E   AssertionError: Expected text '2946' to be absent on the page, but it was found.</failure></testcase><testcase classname="tests.test_filter_lkz" name="test_filter_user_responsible_lkz[lkz]" time="73.191"><failure message="AssertionError: Expected text 'Перевозчик' to be absent on the page, but it was found.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_lkz.py:507: in test_filter_user_responsible_lkz
+    cl.verify_text_on_page(text="Перевозчик", should_exist=False)
+base\base_class.py:389: in verify_text_on_page
+    assert not text_found, f"Expected text '{text}' to be absent on the page, but it was found."
+           ^^^^^^^^^^^^^^
+E   AssertionError: Expected text 'Перевозчик' to be absent on the page, but it was found.</failure></testcase><testcase classname="tests.test_user_operations_lke" name="test_user_contractor_lke[lke]" time="178.705" /><testcase classname="tests.test_insurance_operations" name="test_insurance_contract_attach_lkp[lkp]" time="30.464"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'insurance_contract_select_lkp' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_insurance_operations.py:127: in test_insurance_contract_attach_lkp
+    contractor.click_button(contractor.insurance_contract_select_lkp)
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'insurance_contract_select_lkp' is not clickable within 10s</failure></testcase><testcase classname="tests.test_topbar" name="test_topbar_lke[lke]" time="38.823"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'clients_list_button' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message:
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_topbar.py:135: in test_topbar_lke
+    tb.click_button(tb.clients_list_button, do_assert=True)
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'clients_list_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_topbar" name="test_topbar_lkz[lkz]" time="34.333"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'Option 'Заявки'' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_topbar.py:39: in test_topbar_lkz
+    add_param.dropdown_without_input(add_param.customizing_top_menu, option_text='Заявки')                              # https://logosoft.youtrack.cloud/issue/vz-11978
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:975: in dropdown_without_input
+    option_element = self.get_element(
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'Option 'Заявки'' is not clickable within 10s</failure></testcase><testcase classname="tests.test_filter_old_ftl" name="test_filter_delayed_order_lke[lke]" time="38.974"><failure message="AttributeError: 'SideBar' object has no attribute 'order_hover'. Did you mean: 'new_order_hover'?">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_old_ftl.py:603: in test_filter_delayed_order_lke
+    base.move_and_click(move_to=sidebar.order_hover, click_to=sidebar.deferred_list_button,
+                                ^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'SideBar' object has no attribute 'order_hover'. Did you mean: 'new_order_hover'?</failure></testcase><testcase classname="tests.test_filter_old_ftl" name="test_filter_order_ftl_lke[lke]" time="26.480"><failure message="AttributeError: 'SideBar' object has no attribute 'order_hover'. Did you mean: 'new_order_hover'?">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_old_ftl.py:397: in test_filter_order_ftl_lke
+    base.move_and_click(move_to=sidebar.order_hover, click_to=sidebar.ftl_list_button,
+                                ^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'SideBar' object has no attribute 'order_hover'. Did you mean: 'new_order_hover'?</failure></testcase><testcase classname="tests.test_filter_old_ftl" name="test_filter_order_ftl_lkz[lkz]" time="64.735"><failure message="AttributeError: 'SideBar' object has no attribute 'order_hover'. Did you mean: 'new_order_hover'?">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_old_ftl.py:290: in test_filter_order_ftl_lkz
+    base.move_and_click(move_to=sidebar.order_hover, click_to=sidebar.ftl_list_button,
+                                ^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'SideBar' object has no attribute 'order_hover'. Did you mean: 'new_order_hover'?</failure></testcase><testcase classname="tests.test_filter_old_ftl" name="test_filter_regular_order_lke[lke]" time="38.027"><failure message="AttributeError: 'SideBar' object has no attribute 'order_hover'. Did you mean: 'new_order_hover'?">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_old_ftl.py:714: in test_filter_regular_order_lke
+    base.move_and_click(move_to=sidebar.order_hover, click_to=sidebar.regular_list_button,
+                                ^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'SideBar' object has no attribute 'order_hover'. Did you mean: 'new_order_hover'?</failure></testcase><testcase classname="tests.test_filter_old_ftl" name="test_filter_regular_order_lkz[lkz]" time="10.518"><failure message="AttributeError: 'SideBar' object has no attribute 'order_hover'. Did you mean: 'new_order_hover'?">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_old_ftl.py:647: in test_filter_regular_order_lkz
+    base.move_and_click(move_to=sidebar.order_hover, click_to=sidebar.regular_list_button,
+                                ^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'SideBar' object has no attribute 'order_hover'. Did you mean: 'new_order_hover'?</failure></testcase><testcase classname="tests.test_filter_old_ftl" name="test_filter_insured_order_lke[lke]" time="64.712"><failure message="AttributeError: 'SideBar' object has no attribute 'insurers_list_button_lke'. Did you mean: 'insurers_list_button'?">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_old_ftl.py:856: in test_filter_insured_order_lke
+    base.move_and_click(move_to=sidebar.contractor_hover, click_to=sidebar.insurers_list_button_lke,
+                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'SideBar' object has no attribute 'insurers_list_button_lke'. Did you mean: 'insurers_list_button'?</failure></testcase><testcase classname="tests.test_filter_old_ftl" name="test_filter_insured_order_lkp[lkp]" time="16.875"><failure message="AssertionError: Expected text '37099' to be present on the page, but it was not found.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_old_ftl.py:954: in test_filter_insured_order_lkp
+    add.verify_text_on_page(text='37099', should_exist=True)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text '37099' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_filter_old_ftl" name="test_filter_insured_order_lkz[lkz]" time="17.187"><failure message="AssertionError: Expected text 'R-25-217' to be present on the page, but it was not found.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_old_ftl.py:791: in test_filter_insured_order_lkz
+    add.verify_text_on_page(text='R-25-217', should_exist=True)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text 'R-25-217' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_filter_old_ftl" name="test_filter_order_ftl_lkp[lkp]" time="43.794"><failure message="AssertionError: Expected text 'R-25-54-2449-1' to be present on the page, but it was not found.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_old_ftl.py:489: in test_filter_order_ftl_lkp
+    add.verify_text_on_page(text='R-25-54-2449-1', should_exist=True)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text 'R-25-54-2449-1' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_filter_new_ftl" name="test_filters_new_ftl_lke[lke]" time="99.268"><failure message="AssertionError: Expected text '26-VZ-15' to be absent on the page, but it was found.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_new_ftl.py:346: in test_filters_new_ftl_lke
+    add.verify_text_on_page(text='26-VZ-15', should_exist=False)
+base\base_class.py:389: in verify_text_on_page
+    assert not text_found, f"Expected text '{text}' to be absent on the page, but it was found."
+           ^^^^^^^^^^^^^^
+E   AssertionError: Expected text '26-VZ-15' to be absent on the page, but it was found.</failure></testcase><testcase classname="tests.test_filter_new_ftl" name="test_filters_new_ftl_lkp[lkp]" time="20.901"><failure message="AssertionError: Expected text '2026-4410' to be present on the page, but it was not found.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_new_ftl.py:378: in test_filters_new_ftl_lkp
+    add.verify_text_on_page(text='2026-4410', should_exist=True)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text '2026-4410' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_filter_new_ftl" name="test_filters_new_ftl_lkz[lkz]" time="42.377"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'request_status' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_new_ftl.py:55: in test_filters_new_ftl_lkz
+    add.dropdown_without_input(add.request_status, option_text='Формирование заявки')
+base\base_class.py:958: in dropdown_without_input
+    dropdown_element = self.get_element(
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'request_status' is not clickable within 10s</failure></testcase><testcase classname="tests.test_filter_old_ftl" name="test_filter_old_ftl_lkp[lkp]" time="21.466"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'ftl_active_list_button' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_old_ftl.py:218: in test_filter_old_ftl_lkp
+    base.move_and_click(move_to=sidebar.requests_hover, click_to=sidebar.ftl_active_list_button,
+base\base_class.py:1285: in move_and_click
+    self.click_button(click_to, index=click_index, wait_type=click_wait_type,
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'ftl_active_list_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_sidebar" name="test_sidebar_lke[lke]" time="85.139"><failure message="AssertionError: Expected 'Формирование реестров от Подрядчика', but found 'Формирование реестров от Перевозчика'.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_sidebar.py:195: in test_sidebar_lke
+    sidebar.move_and_click(move_to=sidebar.registries_hover, click_to=sidebar.reg_producer_create_list_button,
+base\base_class.py:1285: in move_and_click
+    self.click_button(click_to, index=click_index, wait_type=click_wait_type,
+base\base_class.py:563: in click_button
+    self.assert_element_text(element_dict, wait_type=wait_type, match_type=match_type)
+base\base_class.py:355: in assert_element_text
+    assert re.fullmatch(re.escape(expected_value), value_word), \
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: Expected 'Формирование реестров от Подрядчика', but found 'Формирование реестров от Перевозчика'.</failure></testcase><testcase classname="tests.test_sorting" name="test_sorting_orders_lke[lke]" time="280.795"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'reg_producer_create_old_list_button' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message:
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_sorting.py:117: in test_sorting_orders_lke
+    sidebar.move_and_click(move_to=sidebar.orders_old_hover, click_to=sidebar.reg_producer_create_old_list_button,
+base\base_class.py:1285: in move_and_click
+    self.click_button(click_to, index=click_index, wait_type=click_wait_type,
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'reg_producer_create_old_list_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_sorting" name="test_sorting_orders_lkp[lkp]" time="182.146"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'transport_doc_old_list_button' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message:
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_sorting.py:159: in test_sorting_orders_lkp
+    sidebar.move_and_click(move_to=sidebar.orders_old_hover, click_to=sidebar.transport_doc_old_list_button,
+base\base_class.py:1285: in move_and_click
+    self.click_button(click_to, index=click_index, wait_type=click_wait_type,
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'transport_doc_old_list_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_cargo_place_edit" name="test_cargo_place_edit_inner_lke[lke]" time="64.673"><failure message="AssertionError: Expected text '8411671548' to be present on the page, but it was not found.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_cargo_place_edit.py:240: in test_cargo_place_edit_inner_lke
+    add_cp.verify_text_on_page(text=tn_code, should_exist=True)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text '8411671548' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_user_edit_lke" name="test_user_responsible_fo_client_lke[lke]" time="23.425" /><testcase classname="tests.test_user_edit_lke" name="test_user_responsible_fo_producer_lke[lke]" time="56.817" /><testcase classname="tests.test_tariff_edit_lke" name="test_tariff_ltl_copy_lke[lke]" time="69.594" /><testcase classname="tests.test_tariff_edit_lkp" name="test_tariff_ltl_copy_lkp[lkp]" time="27.268" /><testcase classname="tests.test_tariff_edit_lke" name="test_tariff_luo_copy_lke[lke]" time="24.109"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+tests\test_tariff_edit_lke.py:71: in test_tariff_luo_copy_lke
+    tariff.click_button(tariff.confirm_button)
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_tariff_edit_lkp" name="test_tariff_luo_copy_lkp[lkp]" time="37.864"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'Reference element' is not visible within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+tests\test_tariff_edit_lkp.py:81: in test_tariff_luo_copy_lkp
+    tariff.assert_element_text(tariff.add_tariff_button, wait_type="visible")
+base\base_class.py:343: in assert_element_text
+    element = self.get_element(element_info, wait_type=wait_type)['element']
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'Reference element' is not visible within 10s</failure></testcase><testcase classname="tests.test_tariff_edit_lkz" name="test_tariff_luo_copy_lkz[lkz]" time="79.117"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'Reference element' is not visible within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+tests\test_tariff_edit_lkz.py:72: in test_tariff_luo_copy_lkz
+    tariff.assert_element_text(tariff.add_tariff_button, wait_type="visible")
+base\base_class.py:343: in assert_element_text
+    element = self.get_element(element_info, wait_type=wait_type)['element']
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'Reference element' is not visible within 10s</failure></testcase><testcase classname="tests.test_tariff_edit_lkp" name="test_tariff_ftl_cc_copy_lkp[lkp]" time="27.337"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+tests\test_tariff_edit_lkp.py:159: in test_tariff_ftl_cc_copy_lkp
+    tariff.click_button(tariff.confirm_button, do_assert=True)
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_tariff_edit_lkz" name="test_tariff_ftl_cc_copy_lkz[lkz]" time="83.059"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+tests\test_tariff_edit_lkz.py:151: in test_tariff_ftl_cc_copy_lkz
+    tariff.click_button(tariff.confirm_button, do_assert=True)
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_tariff_edit_lke" name="test_ftl_ml_tariff_copy_lke[lke]" time="95.544"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+tests\test_tariff_edit_lke.py:206: in test_ftl_ml_tariff_copy_lke
+    tariff.click_button(tariff.confirm_button, do_assert=True)
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_tariff_edit_lkp" name="test_ftl_ml_tariff_copy_lkp[lkp]" time="45.418" /><testcase classname="tests.test_tariff_edit_lkz" name="test_ftl_ml_tariff_copy_lkz[lkz]" time="45.432" /></testsuite></testsuites>

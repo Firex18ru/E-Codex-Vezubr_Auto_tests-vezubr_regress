@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="1" failures="0" skipped="0" tests="2" time="89.888" timestamp="2026-12-07T14:30:22.694017+04:00" hostname="FirexPC"><testcase classname="tests.test_filter_lkz" name="test_filter_users_lkz[lkz]" time="89.505"><error message="failed on teardown with &quot;Failed: Diagnostic only, 2 mismatches&quot;">reports\users-result-20261207\users_probe.py:61: in observe
+    pytest.fail(f'Diagnostic only, {len(failed)} mismatches')
+E   Failed: Diagnostic only, 2 mismatches</error></testcase></testsuite></testsuites>

@@ -1,0 +1,53 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "insurance_contract_add_page.InsuranceAdd",
+    "element": "confirm_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/insurers/:id/contracts/add",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_insurance_add.py::test_insurance_contract_add_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_insurance_add.py_test_insurance_contract_add_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_insurance_add.py_test_insurance_contract_add_lke[lke]_2026.11.25.22.08.40.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "insurance_contract_add_page.InsuranceAdd",
+    "element": "confirm_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/insurers/:id/contracts/add",
+    "host": "producer.vezubr.com",
+    "nodeid": "tests/test_insurance_add.py::test_insurance_contract_add_lkp[lkp]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_insurance_add.py_test_insurance_contract_add_lkp[lkp].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_insurance_add.py_test_insurance_contract_add_lkp[lkp]_2026.11.25.22.09.09.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "insurance_contract_add_page.InsuranceAdd",
+    "element": "confirm_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/insurers/:id/contracts/add",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_insurance_add.py::test_insurance_contract_add_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_insurance_add.py_test_insurance_contract_add_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_insurance_add.py_test_insurance_contract_add_lkz[lkz]_2026.11.25.22.08.11.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

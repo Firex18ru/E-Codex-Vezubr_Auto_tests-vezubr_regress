@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "AssertionError",
+    "evidence": "undetermined",
+    "page": "sidebar.SideBar",
+    "element": "",
+    "selector": "",
+    "count": null,
+    "visible": 0,
+    "route": "/insurers/:id/orders",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_filter_old_ftl.py::test_filter_insured_order_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_filter_old_ftl.py_test_filter_insured_order_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_filter_old_ftl.py_test_filter_insured_order_lkz[lkz]_2026.11.25.21.56.55.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

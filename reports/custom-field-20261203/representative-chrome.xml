@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="27.079" timestamp="2026-12-03T14:47:17.267543+04:00" hostname="FirexPC"><testcase classname="tests.test_settings_custom_lke" name="test_create_custom_field_lke[lke]" time="26.885"><failure message="AssertionError: Expected 'Поле успешно создано', but found 'An exception occurred while executing a query: SQLSTATE[23505]: Unique violation: 7 ОШИБКА: повторяющееся значение ключа нарушает ограничение уникальности &quot;i_cindex_custom_property_latin_name_contractor&quot; DETAIL: Ключ &quot;(lower(latin_name::text), contractor_id)=(new field, 2447)&quot; уже существует.'.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_settings_custom_lke.py:28: in test_create_custom_field_lke
+    add_param.click_button(add_param.click_ok, do_assert=True)
+base\base_class.py:563: in click_button
+    self.assert_element_text(element_dict, wait_type=wait_type, match_type=match_type)
+base\base_class.py:355: in assert_element_text
+    assert re.fullmatch(re.escape(expected_value), value_word), \
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: Expected 'Поле успешно создано', but found 'An exception occurred while executing a query: SQLSTATE[23505]: Unique violation: 7 ОШИБКА: повторяющееся значение ключа нарушает ограничение уникальности "i_cindex_custom_property_latin_name_contractor" DETAIL: Ключ "(lower(latin_name::text), contractor_id)=(new field, 2447)" уже существует.'.</failure></testcase></testsuite></testsuites>

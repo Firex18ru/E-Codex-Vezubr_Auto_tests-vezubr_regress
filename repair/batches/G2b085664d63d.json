@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "zero_matches",
+    "page": "",
+    "element": "ftl_active_list_button",
+    "selector": "//li[@id='requestsActive']",
+    "count": 0,
+    "visible": 0,
+    "route": "/request-list",
+    "host": "producer.vezubr.com",
+    "nodeid": "tests/test_filter_old_ftl.py::test_filter_old_ftl_lkp[lkp]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_filter_old_ftl.py_test_filter_old_ftl_lkp[lkp].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_filter_old_ftl.py_test_filter_old_ftl_lkp[lkp]_2026.11.25.21.53.28.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

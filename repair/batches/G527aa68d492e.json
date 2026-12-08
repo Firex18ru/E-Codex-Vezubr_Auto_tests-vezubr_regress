@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "hidden",
+    "page": "settings_page.EditFieldsParam",
+    "element": "name_value",
+    "selector": "(//button[@class='ant-btn ant-btn-primary'])[3]",
+    "count": 1,
+    "visible": 0,
+    "route": "/settings/custom-props/add",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_settings_custom_lkz.py::test_two_custom_settings_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_settings_custom_lkz.py_test_two_custom_settings_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_settings_custom_lkz.py_test_two_custom_settings_lkz[lkz]_2026.11.25.22.38.55.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

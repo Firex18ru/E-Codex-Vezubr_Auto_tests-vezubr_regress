@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="60.838" timestamp="2026-12-08T11:56:17.803878+04:00" hostname="FirexPC"><testcase classname="tests.test_cargo_place_edit" name="test_cargo_place_edit_own_lke[lke]" time="59.147"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'reset_button' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff6e27d2c85]
+E   	(No symbol) [0x7ff6e26d4b20]
+E   	(No symbol) [0x7ff6e2544313]
+E   	(No symbol) [0x7ff6e2d4fb11]
+E   	(No symbol) [0x7ff6e2d4fd6c]
+E   	(No symbol) [0x7ff6e2d7e117]
+E   	(No symbol) [0x7ff6e2578551]
+E   	(No symbol) [0x7ff6e255d3f1]
+E   	(No symbol) [0x7ff6e255e723]
+E   	(No symbol) [0x7ff6e2c36cdf]
+E   	(No symbol) [0x7ff6e2c583b8]
+E   	(No symbol) [0x7ff6e2c4ca88]
+E   	(No symbol) [0x7ff6e28faede]
+E   	(No symbol) [0x7ff6e26e4003]
+E   	(No symbol) [0x7ff6e26debd4]
+E   	(No symbol) [0x7ff6e26ded64]
+E   	(No symbol) [0x7ff6e26c796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_cargo_place_edit.py:136: in test_cargo_place_edit_own_lke
+    cp_list.click_button(cp_list.reset_button, wait="lst")
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'reset_button' is not clickable within 10s</failure></testcase></testsuite></testsuites>

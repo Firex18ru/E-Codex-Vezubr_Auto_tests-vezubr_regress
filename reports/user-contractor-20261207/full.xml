@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="85.486" timestamp="2026-12-07T14:17:45.140755+04:00" hostname="FirexPC"><testcase classname="tests.test_user_operations_lke" name="test_user_contractor_lke[lke]" time="85.327"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'first_producer_on_checkbox' is not located within 10s">E   selenium.common.exceptions.TimeoutException: Message: 
+    Stacktrace:
+    Symbols not available. Dumping unresolved backtrace:
+    	(No symbol) [0x7ff72c852c85]
+    	(No symbol) [0x7ff72c754b20]
+    	(No symbol) [0x7ff72c5c4313]
+    	(No symbol) [0x7ff72cdcfb11]
+    	(No symbol) [0x7ff72cdcfd6c]
+    	(No symbol) [0x7ff72cdfe117]
+    	(No symbol) [0x7ff72c5f8551]
+    	(No symbol) [0x7ff72c5dd3f1]
+    	(No symbol) [0x7ff72c5de723]
+    	(No symbol) [0x7ff72ccb6cdf]
+    	(No symbol) [0x7ff72ccd83b8]
+    	(No symbol) [0x7ff72cccca88]
+    	(No symbol) [0x7ff72c97aede]
+    	(No symbol) [0x7ff72c764003]
+    	(No symbol) [0x7ff72c75ebd4]
+    	(No symbol) [0x7ff72c75ed64]
+    	(No symbol) [0x7ff72c74796c]
+    	(No symbol) [0x7ffeb05cdda7]
+    	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+E   selenium.common.exceptions.TimeoutException: Message: Element 'first_producer_on_checkbox' is not located within 10s</failure></testcase></testsuite></testsuites>

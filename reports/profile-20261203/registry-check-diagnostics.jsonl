@@ -1,0 +1,1 @@
+{"nodeid": "tests/test_profile_edit.py::test_profile_check_lke[lke] (call)", "step": "Reference element", "data": {"notices": ["Ссылка скопирована", "Значение должно быть меньше или равно 3 дек. [number] г., 00:00."], "requests": [{"resource": "/v#/api/contractor/profile-main", "status": 400}]}}

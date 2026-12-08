@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "ElementClickInterceptedException",
+    "evidence": "undetermined",
+    "page": "",
+    "element": "",
+    "selector": "",
+    "count": null,
+    "visible": 0,
+    "route": "/monitor/selection",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_order_ftl.py::test_ftl_order_republish1_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_order_ftl.py_test_ftl_order_republish1_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_order_ftl.py_test_ftl_order_republish1_lke[lke]_2026.11.25.22.20.01.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

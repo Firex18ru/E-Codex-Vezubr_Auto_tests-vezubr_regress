@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "zero_matches",
+    "page": "request_old_ftl_add_page.FTLAdd",
+    "element": "continue_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary' and span[contains(text(), 'Продолжить')]]",
+    "count": 0,
+    "visible": 0,
+    "route": "/new-order/city",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_order_ftl.py::test_ftl_order_republish2_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_order_ftl.py_test_ftl_order_republish2_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_order_ftl.py_test_ftl_order_republish2_lke[lke]_2026.11.25.22.21.13.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

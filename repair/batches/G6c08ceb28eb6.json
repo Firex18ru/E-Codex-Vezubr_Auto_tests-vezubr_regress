@@ -1,0 +1,36 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "tariff_ltl_add_page.LTLTariffAdd",
+    "element": "confirm_add_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/tariffs/add",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_tariff_ltl_add_lke.py::test_ltl_tariff_add_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_tariff_ltl_add_lke.py_test_ltl_tariff_add_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_tariff_ltl_add_lke.py_test_ltl_tariff_add_lke[lke]_2026.11.25.23.50.04.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "tariff_ltl_add_page.LTLTariffAdd",
+    "element": "confirm_add_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/tariffs/add",
+    "host": "producer.vezubr.com",
+    "nodeid": "tests/test_tariff_ltl_add_lkp.py::test_ltl_tariff_add_lkp[lkp]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_tariff_ltl_add_lkp.py_test_ltl_tariff_add_lkp[lkp].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_tariff_ltl_add_lkp.py_test_ltl_tariff_add_lkp[lkp]_2026.11.25.23.51.09.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

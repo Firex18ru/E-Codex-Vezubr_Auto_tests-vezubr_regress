@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "hidden",
+    "page": "topbar.TopBar",
+    "element": "clients_list_button",
+    "selector": "//span[contains(text(),'Заказчики')]",
+    "count": 1,
+    "visible": 0,
+    "route": "/settings/personal",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_topbar.py::test_topbar_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_topbar.py_test_topbar_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_topbar.py_test_topbar_lke[lke]_2026.11.25.23.55.09.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

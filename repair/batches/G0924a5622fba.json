@@ -1,0 +1,53 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "settings_company_page.Company",
+    "element": "click_ok",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/profile/users/:id/edit",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_subdivision_lke.py::test_accept_user_to_division_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_subdivision_lke.py_test_accept_user_to_division_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_subdivision_lke.py_test_accept_user_to_division_lke[lke]_2026.11.25.23.27.22.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "settings_company_page.Company",
+    "element": "click_ok",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/profile/users/:id/edit",
+    "host": "producer.vezubr.com",
+    "nodeid": "tests/test_subdivision_lkp.py::test_accept_user_to_division_lkp[lkp]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_subdivision_lkp.py_test_accept_user_to_division_lkp[lkp].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_subdivision_lkp.py_test_accept_user_to_division_lkp[lkp]_2026.11.25.23.28.53.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "settings_company_page.Company",
+    "element": "click_ok",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/profile/users/:id/edit",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_subdivision_lkz.py::test_accept_user_to_division_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_subdivision_lkz.py_test_accept_user_to_division_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_subdivision_lkz.py_test_accept_user_to_division_lkz[lkz]_2026.11.25.23.30.30.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

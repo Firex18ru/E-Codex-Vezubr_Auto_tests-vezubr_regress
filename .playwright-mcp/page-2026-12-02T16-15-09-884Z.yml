@@ -1,0 +1,55 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e38]:
+    - heading "VEZUBR" [level=1] [ref=f1e39]
+    - heading "Зарегистрироваться как:" [level=2] [ref=f1e40]
+    - paragraph [ref=f1e45]: Грузовладелец
+    - generic [ref=f1e47]:
+      - generic [ref=f1e51]:
+        - generic [ref=f1e52]: Страна
+        - combobox [ref=f1e56] [cursor=pointer]:
+          - generic "Россия" [ref=f1e58]
+          - 'generic "icon: down" [ref=f1e60]'
+      - generic [ref=f1e64]:
+        - generic [ref=f1e66]:
+          - generic [ref=f1e67]: ИНН компании или ИП
+          - combobox [ref=f1e71] [cursor=pointer]:
+            - generic [ref=f1e72]:
+              - generic [ref=f1e73]: Введите ИНН
+              - list:
+                - listitem [ref=f1e74]:
+                  - textbox "ИНН компании или ИП" [ref=f1e76]
+        - generic [ref=f1e78]:
+          - generic [ref=f1e79]: КПП
+          - textbox "КПП" [ref=f1e82]
+        - generic [ref=f1e84]:
+          - generic [ref=f1e85]: Электронная почта
+          - textbox "Электронная почта" [ref=f1e88]
+        - generic [ref=f1e90]:
+          - generic [ref=f1e91]: Номер мобильного телефона
+          - textbox "Номер мобильного телефона" [ref=f1e95]:
+            - /placeholder: +7 (___) ___-__-__
+        - generic [ref=f1e97]:
+          - generic [ref=f1e98]: Имя пользователя
+          - textbox "Имя пользователя" [ref=f1e101]
+        - generic [ref=f1e103]:
+          - generic [ref=f1e104]: Фамилия пользователя
+          - textbox "Фамилия пользователя" [ref=f1e107]
+        - generic [ref=f1e109]:
+          - generic [ref=f1e110]: Введите пароль
+          - generic [ref=f1e113]:
+            - 'textbox "Введите пароль icon: eye-invisible" [ref=f1e114]'
+            - 'generic "icon: eye-invisible" [ref=f1e116] [cursor=pointer]'
+        - generic [ref=f1e121]:
+          - generic [ref=f1e122]: Повторите пароль
+          - generic [ref=f1e125]:
+            - 'textbox "Повторите пароль icon: eye-invisible" [ref=f1e126]'
+            - 'generic "icon: eye-invisible" [ref=f1e128] [cursor=pointer]'
+        - link "Инструкция по регистрации и авторизации" [ref=f1e133] [cursor=pointer]:
+          - /url: https://vezubr-ru.gitbook.io/instrukciya-dlya-gruzovladelcev
+        - generic [ref=f1e134]:
+          - checkbox [ref=f1e138] [cursor=pointer]
+          - generic [ref=f1e140]: Регистрируясь в системе “Vezubr”, вы даете Согласие на обработку персональных данных и соглашаетесь с Политикой конфиденциальности, Правилами пользования платформой.
+        - button "Завершить регистрацию" [ref=f1e142] [cursor=pointer]
+  - generic [ref=f1e31]:
+    - generic [ref=f1e32] [cursor=pointer]
+    - list

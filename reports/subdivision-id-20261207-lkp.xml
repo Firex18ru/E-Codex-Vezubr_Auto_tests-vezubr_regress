@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="3" failures="0" skipped="0" tests="3" time="11.871" timestamp="2026-12-07T12:44:06.373461+04:00" hostname="FirexPC"><testcase classname="tests.test_subdivision_lkp" name="test_create_subdivision_lkp[lkp]" time="3.924"><error message="failed on setup with &quot;selenium.common.exceptions.SessionNotCreatedException: Message: session not created: Chrome failed to start: crashed.&#10;  (session not created: DevToolsActivePort file doesn't exist)&#10;  (The process started from chrome location C:\Program Files\Google\Chrome\Application\chrome.exe is no longer running, so ChromeDriver is assuming that Chrome has crashed.); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception&#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;(No symbol) [0x7ff6bba80f05]&#10;&#09;(No symbol) [0x7ff6bb981db0]&#10;&#09;(No symbol) [0x7ff6bb803433]&#10;&#09;(No symbol) [0x7ff6bb81a632]&#10;&#09;(No symbol) [0x7ff6bc033fdf]&#10;&#09;(No symbol) [0x7ff6bc0642de]&#10;&#09;(No symbol) [0x7ff6bb81bea1]&#10;&#09;(No symbol) [0x7ff6bb81d1d3]&#10;&#09;(No symbol) [0x7ff6bbf20f0f]&#10;&#09;(No symbol) [0x7ff6bbf47638]&#10;&#09;(No symbol) [0x7ff6bbf3af28]&#10;&#09;(No symbol) [0x7ff6bbb9e62e]&#10;&#09;(No symbol) [0x7ff6bb9916f3]&#10;&#09;(No symbol) [0x7ff6bb98c304]&#10;&#09;(No symbol) [0x7ff6bb98c494]&#10;&#09;(No symbol) [0x7ff6bb97509c]&#10;&#09;(No symbol) [0x7ffeb05cdda7]&#10;&#09;(No symbol) [0x7ffeb2839c6c]&quot;">C:\Users\firex\PycharmProjects\vezubr_regress\tests\conftest.py:136: in base_fixture
+    base, sidebar = base_test_with_login(domain, role)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\base_test.py:14: in base_test_with_login
+    base = Base.get_driver()
+           ^^^^^^^^^^^^^^^^^
+base\base_class.py:128: in get_driver
+    driver = webdriver.Chrome(options=options)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\chrome\webdriver.py:47: in __init__
+    super().__init__(
+.venv\Lib\site-packages\selenium\webdriver\chromium\webdriver.py:71: in __init__
+    super().__init__(command_executor=executor, options=options)
+.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py:263: in __init__
+    self.start_session(capabilities)
+.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py:366: in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py:458: in execute
+    self.error_handler.check_response(response)
+.venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py:233: in check_response
+    raise exception_class(message, screen, stacktrace)
+E   selenium.common.exceptions.SessionNotCreatedException: Message: session not created: Chrome failed to start: crashed.
+E     (session not created: DevToolsActivePort file doesn't exist)
+E     (The process started from chrome location C:\Program Files\Google\Chrome\Application\chrome.exe is no longer running, so ChromeDriver is assuming that Chrome has crashed.); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff6bba80f05]
+E   	(No symbol) [0x7ff6bb981db0]
+E   	(No symbol) [0x7ff6bb803433]
+E   	(No symbol) [0x7ff6bb81a632]
+E   	(No symbol) [0x7ff6bc033fdf]
+E   	(No symbol) [0x7ff6bc0642de]
+E   	(No symbol) [0x7ff6bb81bea1]
+E   	(No symbol) [0x7ff6bb81d1d3]
+E   	(No symbol) [0x7ff6bbf20f0f]
+E   	(No symbol) [0x7ff6bbf47638]
+E   	(No symbol) [0x7ff6bbf3af28]
+E   	(No symbol) [0x7ff6bbb9e62e]
+E   	(No symbol) [0x7ff6bb9916f3]
+E   	(No symbol) [0x7ff6bb98c304]
+E   	(No symbol) [0x7ff6bb98c494]
+E   	(No symbol) [0x7ff6bb97509c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]</error></testcase><testcase classname="tests.test_subdivision_lkp" name="test_accept_user_to_division_lkp[lkp]" time="3.266"><error message="failed on setup with &quot;selenium.common.exceptions.SessionNotCreatedException: Message: session not created: Chrome failed to start: crashed.&#10;  (session not created: DevToolsActivePort file doesn't exist)&#10;  (The process started from chrome location C:\Program Files\Google\Chrome\Application\chrome.exe is no longer running, so ChromeDriver is assuming that Chrome has crashed.); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception&#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;(No symbol) [0x7ff6bba80f05]&#10;&#09;(No symbol) [0x7ff6bb981db0]&#10;&#09;(No symbol) [0x7ff6bb803433]&#10;&#09;(No symbol) [0x7ff6bb81a632]&#10;&#09;(No symbol) [0x7ff6bc033fdf]&#10;&#09;(No symbol) [0x7ff6bc0642de]&#10;&#09;(No symbol) [0x7ff6bb81bea1]&#10;&#09;(No symbol) [0x7ff6bb81d1d3]&#10;&#09;(No symbol) [0x7ff6bbf20f0f]&#10;&#09;(No symbol) [0x7ff6bbf47638]&#10;&#09;(No symbol) [0x7ff6bbf3af28]&#10;&#09;(No symbol) [0x7ff6bbb9e62e]&#10;&#09;(No symbol) [0x7ff6bb9916f3]&#10;&#09;(No symbol) [0x7ff6bb98c304]&#10;&#09;(No symbol) [0x7ff6bb98c494]&#10;&#09;(No symbol) [0x7ff6bb97509c]&#10;&#09;(No symbol) [0x7ffeb05cdda7]&#10;&#09;(No symbol) [0x7ffeb2839c6c]&quot;">C:\Users\firex\PycharmProjects\vezubr_regress\tests\conftest.py:136: in base_fixture
+    base, sidebar = base_test_with_login(domain, role)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\base_test.py:14: in base_test_with_login
+    base = Base.get_driver()
+           ^^^^^^^^^^^^^^^^^
+base\base_class.py:128: in get_driver
+    driver = webdriver.Chrome(options=options)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\chrome\webdriver.py:47: in __init__
+    super().__init__(
+.venv\Lib\site-packages\selenium\webdriver\chromium\webdriver.py:71: in __init__
+    super().__init__(command_executor=executor, options=options)
+.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py:263: in __init__
+    self.start_session(capabilities)
+.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py:366: in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py:458: in execute
+    self.error_handler.check_response(response)
+.venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py:233: in check_response
+    raise exception_class(message, screen, stacktrace)
+E   selenium.common.exceptions.SessionNotCreatedException: Message: session not created: Chrome failed to start: crashed.
+E     (session not created: DevToolsActivePort file doesn't exist)
+E     (The process started from chrome location C:\Program Files\Google\Chrome\Application\chrome.exe is no longer running, so ChromeDriver is assuming that Chrome has crashed.); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff6bba80f05]
+E   	(No symbol) [0x7ff6bb981db0]
+E   	(No symbol) [0x7ff6bb803433]
+E   	(No symbol) [0x7ff6bb81a632]
+E   	(No symbol) [0x7ff6bc033fdf]
+E   	(No symbol) [0x7ff6bc0642de]
+E   	(No symbol) [0x7ff6bb81bea1]
+E   	(No symbol) [0x7ff6bb81d1d3]
+E   	(No symbol) [0x7ff6bbf20f0f]
+E   	(No symbol) [0x7ff6bbf47638]
+E   	(No symbol) [0x7ff6bbf3af28]
+E   	(No symbol) [0x7ff6bbb9e62e]
+E   	(No symbol) [0x7ff6bb9916f3]
+E   	(No symbol) [0x7ff6bb98c304]
+E   	(No symbol) [0x7ff6bb98c494]
+E   	(No symbol) [0x7ff6bb97509c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]</error></testcase><testcase classname="tests.test_subdivision_lkp" name="test_edit_subdivision_lkp[lkp]" time="3.245"><error message="failed on setup with &quot;selenium.common.exceptions.SessionNotCreatedException: Message: session not created: Chrome failed to start: crashed.&#10;  (session not created: DevToolsActivePort file doesn't exist)&#10;  (The process started from chrome location C:\Program Files\Google\Chrome\Application\chrome.exe is no longer running, so ChromeDriver is assuming that Chrome has crashed.); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception&#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;(No symbol) [0x7ff6bba80f05]&#10;&#09;(No symbol) [0x7ff6bb981db0]&#10;&#09;(No symbol) [0x7ff6bb803433]&#10;&#09;(No symbol) [0x7ff6bb81a632]&#10;&#09;(No symbol) [0x7ff6bc033fdf]&#10;&#09;(No symbol) [0x7ff6bc0642de]&#10;&#09;(No symbol) [0x7ff6bb81bea1]&#10;&#09;(No symbol) [0x7ff6bb81d1d3]&#10;&#09;(No symbol) [0x7ff6bbf20f0f]&#10;&#09;(No symbol) [0x7ff6bbf47638]&#10;&#09;(No symbol) [0x7ff6bbf3af28]&#10;&#09;(No symbol) [0x7ff6bbb9e62e]&#10;&#09;(No symbol) [0x7ff6bb9916f3]&#10;&#09;(No symbol) [0x7ff6bb98c304]&#10;&#09;(No symbol) [0x7ff6bb98c494]&#10;&#09;(No symbol) [0x7ff6bb97509c]&#10;&#09;(No symbol) [0x7ffeb05cdda7]&#10;&#09;(No symbol) [0x7ffeb2839c6c]&quot;">C:\Users\firex\PycharmProjects\vezubr_regress\tests\conftest.py:136: in base_fixture
+    base, sidebar = base_test_with_login(domain, role)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\base_test.py:14: in base_test_with_login
+    base = Base.get_driver()
+           ^^^^^^^^^^^^^^^^^
+base\base_class.py:128: in get_driver
+    driver = webdriver.Chrome(options=options)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\chrome\webdriver.py:47: in __init__
+    super().__init__(
+.venv\Lib\site-packages\selenium\webdriver\chromium\webdriver.py:71: in __init__
+    super().__init__(command_executor=executor, options=options)
+.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py:263: in __init__
+    self.start_session(capabilities)
+.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py:366: in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py:458: in execute
+    self.error_handler.check_response(response)
+.venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py:233: in check_response
+    raise exception_class(message, screen, stacktrace)
+E   selenium.common.exceptions.SessionNotCreatedException: Message: session not created: Chrome failed to start: crashed.
+E     (session not created: DevToolsActivePort file doesn't exist)
+E     (The process started from chrome location C:\Program Files\Google\Chrome\Application\chrome.exe is no longer running, so ChromeDriver is assuming that Chrome has crashed.); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff6bba80f05]
+E   	(No symbol) [0x7ff6bb981db0]
+E   	(No symbol) [0x7ff6bb803433]
+E   	(No symbol) [0x7ff6bb81a632]
+E   	(No symbol) [0x7ff6bc033fdf]
+E   	(No symbol) [0x7ff6bc0642de]
+E   	(No symbol) [0x7ff6bb81bea1]
+E   	(No symbol) [0x7ff6bb81d1d3]
+E   	(No symbol) [0x7ff6bbf20f0f]
+E   	(No symbol) [0x7ff6bbf47638]
+E   	(No symbol) [0x7ff6bbf3af28]
+E   	(No symbol) [0x7ff6bbb9e62e]
+E   	(No symbol) [0x7ff6bb9916f3]
+E   	(No symbol) [0x7ff6bb98c304]
+E   	(No symbol) [0x7ff6bb98c494]
+E   	(No symbol) [0x7ff6bb97509c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]</error></testcase></testsuite></testsuites>

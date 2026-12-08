@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="41.495" timestamp="2026-12-08T12:20:16.682986+04:00" hostname="FirexPC"><testcase classname="tests.test_topbar" name="test_topbar_lke[lke]" time="40.585"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'clients_list_button' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message:
+
+During handling of the above exception, another exception occurred:
+tests\test_topbar.py:102: in test_topbar_lke
+    tb.move_and_click(tb.contractor_hover, tb.clients_list_button, do_assert=True)
+base\base_class.py:1285: in move_and_click
+    self.click_button(click_to, index=click_index, wait_type=click_wait_type,
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'clients_list_button' is not clickable within 10s</failure><system-out>--------------------------------- Captured Out ---------------------------------
+#x1F4CC Запуск локального Chrome...
+Start test
+Current url: https://enter.vezubr.com/login
+Input in user_email_input: ***
+Input in password_input: ***
+Click on login_button
+Click on sidebar_button
+Move to directories_hover
+Click on settings_button
+Assert "Настройки" exact "Настройки"
+Select 'Контрагенты' from dropdown customizing_top_menu
+Page refreshed successfully.
+Select 'Реестры' from dropdown customizing_top_menu
+Page refreshed successfully.
+Select 'Документы ЭПД' from dropdown customizing_top_menu
+Page refreshed successfully.
+Select 'Справочники' from dropdown customizing_top_menu
+Page refreshed successfully.
+Move to КОНТРАГЕНТЫ
+Element 'clients_list_button' is not clickable within 10s
+Select 'Справочники' from dropdown customizing_top_menu
+Page refreshed successfully.
+Select 'Документы ЭПД' from dropdown customizing_top_menu
+Page refreshed successfully.
+Select 'Реестры' from dropdown customizing_top_menu
+Page refreshed successfully.
+Select 'Контрагенты' from dropdown customizing_top_menu
+Page refreshed successfully.
+
+</system-out></testcase></testsuite></testsuites>

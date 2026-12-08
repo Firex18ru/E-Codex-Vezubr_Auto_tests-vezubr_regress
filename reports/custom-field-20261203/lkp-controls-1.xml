@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="2" failures="0" skipped="0" tests="2" time="85.612" timestamp="2026-12-03T19:18:26.322561+04:00" hostname="FirexPC"><testcase classname="tests.test_settings_custom_lkp" name="test_create_custom_field2_lkp[lkp]" time="23.512"><error message="failed on setup with &quot;selenium.common.exceptions.TimeoutException: Message: Element 'sidebar_button' is not clickable within 17s&quot;">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff60cf52c85]
+E   	(No symbol) [0x7ff60ce54b20]
+E   	(No symbol) [0x7ff60ccc4313]
+E   	(No symbol) [0x7ff60d4cfb11]
+E   	(No symbol) [0x7ff60d4cfd6c]
+E   	(No symbol) [0x7ff60d4fe117]
+E   	(No symbol) [0x7ff60ccf8551]
+E   	(No symbol) [0x7ff60ccdd3f1]
+E   	(No symbol) [0x7ff60ccde723]
+E   	(No symbol) [0x7ff60d3b6cdf]
+E   	(No symbol) [0x7ff60d3d83b8]
+E   	(No symbol) [0x7ff60d3cca88]
+E   	(No symbol) [0x7ff60d07aede]
+E   	(No symbol) [0x7ff60ce64003]
+E   	(No symbol) [0x7ff60ce5ebd4]
+E   	(No symbol) [0x7ff60ce5ed64]
+E   	(No symbol) [0x7ff60ce4796c]
+E   	(No symbol) [0x7ffdcdf7dda7]
+E   	(No symbol) [0x7ffdcf819c6c]
+
+During handling of the above exception, another exception occurred:
+tests\conftest.py:136: in base_fixture
+    base, sidebar = base_test_with_login(domain, role)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\base_test.py:21: in base_test_with_login
+    sidebar.get_element(sidebar.sidebar_button, timeout=17)
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'sidebar_button' is not clickable within 17s</error></testcase><testcase classname="tests.test_settings_custom_lkp" name="test_edit_custom_field2_lkp[lkp]" time="61.950"><error message="failed on setup with &quot;selenium.common.exceptions.TimeoutException: Message: Element 'sidebar_button' is not clickable within 17s&quot;">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff60cf52c85]
+E   	(No symbol) [0x7ff60ce54b20]
+E   	(No symbol) [0x7ff60ccc4313]
+E   	(No symbol) [0x7ff60d4cfb11]
+E   	(No symbol) [0x7ff60d4cfd6c]
+E   	(No symbol) [0x7ff60d4fe117]
+E   	(No symbol) [0x7ff60ccf8551]
+E   	(No symbol) [0x7ff60ccdd3f1]
+E   	(No symbol) [0x7ff60ccde723]
+E   	(No symbol) [0x7ff60d3b6cdf]
+E   	(No symbol) [0x7ff60d3d83b8]
+E   	(No symbol) [0x7ff60d3cca88]
+E   	(No symbol) [0x7ff60d07aede]
+E   	(No symbol) [0x7ff60ce64003]
+E   	(No symbol) [0x7ff60ce5ebd4]
+E   	(No symbol) [0x7ff60ce5ed64]
+E   	(No symbol) [0x7ff60ce4796c]
+E   	(No symbol) [0x7ffdcdf7dda7]
+E   	(No symbol) [0x7ffdcf819c6c]
+
+During handling of the above exception, another exception occurred:
+tests\conftest.py:136: in base_fixture
+    base, sidebar = base_test_with_login(domain, role)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\base_test.py:21: in base_test_with_login
+    sidebar.get_element(sidebar.sidebar_button, timeout=17)
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'sidebar_button' is not clickable within 17s</error></testcase></testsuite></testsuites>

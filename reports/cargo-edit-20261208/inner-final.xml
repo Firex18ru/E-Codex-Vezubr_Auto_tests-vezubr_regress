@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="55.576" timestamp="2026-12-08T11:58:47.516822+04:00" hostname="FirexPC"><testcase classname="tests.test_cargo_place_edit" name="test_cargo_place_edit_inner_lke[lke]" time="55.541"><system-out>--------------------------------- Captured Out ---------------------------------
+#x1F4CC Запуск локального Chrome...
+Start test
+Current url: https://enter.vezubr.com/login
+Input in user_email_input: ***
+Input in password_input: ***
+Click on login_button
+Click on sidebar_button
+Move to assignments_hover
+Click on cargo_place_list_button
+Assert "Грузоместа" exact "Грузоместа"
+Click on add_cargo_place_button
+Select 'ООО ТЕХТРЕЙД' from dropdown cargo_place_owner_select
+Select 'Мешок' from dropdown cargo_place_type_select
+Backspace all times and input in cp_quantity_input: 9
+Backspace all times and input in cp_weight_input: 4594
+Backspace all times and input in cp_value_input: 28.3
+Backspace all times and input in cp_cost_input: 110322
+Input in lke_cp_title_input: ГМ-ТЕХТРЕЙД-20261208075912
+Input in lke_invoice_number_input: ГМ-ТЕХТРЕЙД-20261208075912
+Input in lke_bar_code_input: ГМ-ТЕХТРЕЙД-20261208075912
+Input in lke_seal_number_input: ГМ-ТЕХТРЕЙД-20261208075912
+Input in temp_from_input: -4
+Input in temp_until_input: 0
+Input in lke_external_id_input: ГМ-ТЕХТРЕЙД-20261208075912
+Input in lke_comment_input: ГМ-ТЕХТРЕЙД-20261208075912
+Click on departure_address_select
+Input in factual_address: ул Леона Поземского, д 115Д
+Click on radio_button_first_address
+Scrolled to element save_selected_address
+Click on save_selected_address
+Click on delivery_address_select
+Input in factual_address: г Псков, ул Ленина
+Click on radio_button_first_address
+Scrolled to element save_selected_address
+Click on save_selected_address
+Click on create_cargo_place_button
+Assert "Грузоместо успешно создано" exact "Грузоместо успешно создано"
+Click on confirm_add_button
+Click on reset_button
+Input in barcode_filter: ГМ-ТЕХТРЕЙД-20261208075912
+Click on Ссылка созданного грузоместа
+Click on edit_button
+Прежний XPath кода ТНВЭД: Код ТНВЭД
+Backspace all times and input in Количество мест в ГМ: 9
+Backspace all times and input in Вес, кг: 14427
+Backspace all times and input in Объем, м3: 20.6
+Backspace all times and input in Стоимость без НДС, руб: 480038
+Backspace all times and input in Код ТНВЭД: 7318708999
+Click on save_button
+
+</system-out></testcase></testsuite></testsuites>

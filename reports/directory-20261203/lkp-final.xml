@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="3" skipped="0" tests="4" time="318.675" timestamp="2026-12-03T15:54:02.075386+04:00" hostname="FirexPC"><testcase classname="tests.test_filter_directory_lkp" name="test_tariff_directory_lkp[lkp]" time="27.508"><failure message="AssertionError: Expected text 'ПБ-20251224202829' to be absent on the page, but it was found.">tests\test_filter_directory_lkp.py:43: in test_tariff_directory_lkp
+    add.verify_text_on_page(text='ПБ-20251224202829', should_exist=False)
+reports\directory-20261203\run.py:20: in inspect
+    original(self, text, should_exist)
+base\base_class.py:389: in verify_text_on_page
+    assert not text_found, f"Expected text '{text}' to be absent on the page, but it was found."
+           ^^^^^^^^^^^^^^
+E   AssertionError: Expected text 'ПБ-20251224202829' to be absent on the page, but it was found.</failure></testcase><testcase classname="tests.test_filter_directory_lkp" name="test_driver_directory_lkp[lkp]" time="46.697"><failure message="AssertionError: Expected text 'нетзаказов' to be present on the page, but it was not found.">tests\test_filter_directory_lkp.py:138: in test_driver_directory_lkp
+    add.verify_text_on_page(text='нетзаказов', should_exist=True)
+reports\directory-20261203\run.py:20: in inspect
+    original(self, text, should_exist)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text 'нетзаказов' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_filter_directory_lkp" name="test_trailer_directory_lkp[lkp]" time="89.717"><failure message="AssertionError: Expected text 'СЛОТОВ_ПРИЦЕП' to be present on the page, but it was not found.">tests\test_filter_directory_lkp.py:680: in test_trailer_directory_lkp
+    add.verify_text_on_page(text='ПП-20240524194437', should_exist=False)
+reports\directory-20261203\run.py:20: in inspect
+    original(self, text, should_exist)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text 'СЛОТОВ_ПРИЦЕП' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_filter_directory_lkp" name="test_vehicle_directory_lkp[lkp]" time="151.804" /></testsuite></testsuites>

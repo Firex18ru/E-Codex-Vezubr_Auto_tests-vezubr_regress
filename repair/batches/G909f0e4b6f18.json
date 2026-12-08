@@ -1,0 +1,36 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "hidden",
+    "page": "extra_agreement_add_page.ExtraAgreementAdd",
+    "element": "create_button",
+    "selector": "(//button[@class='ant-btn ant-btn-primary'])[2]",
+    "count": 1,
+    "visible": 0,
+    "route": "/contract/:id/agreement/add",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_extra_agreement_add_lke.py::test_extra_agreements_client_add_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_extra_agreement_add_lke.py_test_extra_agreements_client_add_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_extra_agreement_add_lke.py_test_extra_agreements_client_add_lke[lke]_2026.11.25.21.27.08.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "hidden",
+    "page": "extra_agreement_add_page.ExtraAgreementAdd",
+    "element": "create_button",
+    "selector": "(//button[@class='ant-btn ant-btn-primary'])[2]",
+    "count": 1,
+    "visible": 0,
+    "route": "/contract/:id/agreement/add",
+    "host": "producer.vezubr.com",
+    "nodeid": "tests/test_extra_agreement_add_lkp.py::test_extra_agreements_client_add_lkp[lkp]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_extra_agreement_add_lkp.py_test_extra_agreements_client_add_lkp[lkp].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_extra_agreement_add_lkp.py_test_extra_agreements_client_add_lkp[lkp]_2026.11.25.21.28.30.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

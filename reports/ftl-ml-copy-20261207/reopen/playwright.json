@@ -1,0 +1,122 @@
+{
+  "source": {
+    "id": 26789,
+    "priceRub": 100,
+    "grid": [
+      100,
+      100,
+      100
+    ],
+    "costPerService": [
+      10000,
+      10000,
+      10000
+    ],
+    "minimum": 10000,
+    "status": 200
+  },
+  "keyboard": {
+    "path": "/tariffs/copy/26789",
+    "editor": [
+      {
+        "value": "100,00",
+        "focused": true,
+        "visible": true,
+        "readOnly": false,
+        "disabled": false,
+        "column": 2,
+        "step": "50"
+      }
+    ],
+    "typed": "200",
+    "afterTab": "100",
+    "step1": "100,00",
+    "step2": "100,00",
+    "afterArrows": "100"
+  },
+  "editors": [
+    {
+      "identity": {
+        "matched": true,
+        "column": 2,
+        "visible": true,
+        "value": "100,00"
+      },
+      "keys": "200,00",
+      "exit": "Tab",
+      "entered": {
+        "value": "200,00",
+        "ariaValue": "100",
+        "active": true
+      },
+      "stillOpen": false,
+      "grid": "100"
+    },
+    {
+      "identity": {
+        "matched": true,
+        "column": 3,
+        "visible": true,
+        "value": "100,00"
+      },
+      "keys": "200.00",
+      "exit": "Tab",
+      "entered": {
+        "value": "200,00",
+        "ariaValue": "100",
+        "active": true
+      },
+      "stillOpen": false,
+      "grid": "100"
+    },
+    {
+      "identity": {
+        "matched": true,
+        "column": 4,
+        "visible": true,
+        "value": "100,00"
+      },
+      "keys": "200",
+      "exit": "Enter",
+      "entered": {
+        "value": "200",
+        "ariaValue": "100",
+        "active": true
+      },
+      "stillOpen": false,
+      "grid": "100"
+    }
+  ],
+  "automaticCopy": {
+    "grid": [
+      "100",
+      "100",
+      "100"
+    ],
+    "source": 26789,
+    "costs": [
+      [
+        1415,
+        10000.34
+      ],
+      [
+        1410,
+        10000.34
+      ],
+      [
+        1035,
+        10000.34
+      ]
+    ],
+    "minimum": [
+      10000
+    ],
+    "status": 400,
+    "fields": [
+      "serviceCosts.0.costPerService",
+      "serviceCosts.1.costPerService",
+      "serviceCosts.2.costPerService"
+    ],
+    "integerError": true
+  }
+}

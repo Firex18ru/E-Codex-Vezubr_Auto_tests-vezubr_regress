@@ -1,0 +1,9 @@
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_regular_order_lkz[lkz]", "phase": "setup", "outcome": "passed", "xfail": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_regular_order_lkz[lkz]", "phase": "call", "outcome": "failed", "xfail": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_regular_order_lkz[lkz]", "phase": "teardown", "outcome": "passed", "xfail": false}
+{"nodeid": "tests/test_sidebar.py::test_sidebar_lkz[lkz]", "phase": "setup", "outcome": "passed", "xfail": false}
+{"nodeid": "tests/test_sidebar.py::test_sidebar_lkz[lkz]", "phase": "call", "outcome": "passed", "xfail": false}
+{"nodeid": "tests/test_sidebar.py::test_sidebar_lkz[lkz]", "phase": "teardown", "outcome": "passed", "xfail": false}
+{"nodeid": "tests/test_sidebar.py::test_sidebar_lkp[lkp]", "phase": "setup", "outcome": "passed", "xfail": false}
+{"nodeid": "tests/test_sidebar.py::test_sidebar_lkp[lkp]", "phase": "call", "outcome": "passed", "xfail": false}
+{"nodeid": "tests/test_sidebar.py::test_sidebar_lkp[lkp]", "phase": "teardown", "outcome": "passed", "xfail": false}

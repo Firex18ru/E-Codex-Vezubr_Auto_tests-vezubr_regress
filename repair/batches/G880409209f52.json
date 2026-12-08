@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "AssertionError",
+    "evidence": "undetermined",
+    "page": "profile_page.UsersFilter",
+    "element": "",
+    "selector": "",
+    "count": null,
+    "visible": 0,
+    "route": "/profile/users",
+    "host": "producer.vezubr.com",
+    "nodeid": "tests/test_filter_lkp.py::test_filter_users_lkp[lkp]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_filter_lkp.py_test_filter_users_lkp[lkp].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_filter_lkp.py_test_filter_users_lkp[lkp]_2026.11.25.21.45.33.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

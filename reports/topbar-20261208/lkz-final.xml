@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="44.557" timestamp="2026-12-08T12:24:01.779409+04:00" hostname="FirexPC"><testcase classname="tests.test_topbar" name="test_topbar_lkz[lkz]" time="43.998"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'customizing_top_menu' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff6e27d2c85]
+E   	(No symbol) [0x7ff6e26d4b20]
+E   	(No symbol) [0x7ff6e2544313]
+E   	(No symbol) [0x7ff6e2d4fb11]
+E   	(No symbol) [0x7ff6e2d4fd6c]
+E   	(No symbol) [0x7ff6e2d7e117]
+E   	(No symbol) [0x7ff6e2578551]
+E   	(No symbol) [0x7ff6e255d3f1]
+E   	(No symbol) [0x7ff6e255e723]
+E   	(No symbol) [0x7ff6e2c36cdf]
+E   	(No symbol) [0x7ff6e2c583b8]
+E   	(No symbol) [0x7ff6e2c4ca88]
+E   	(No symbol) [0x7ff6e28faede]
+E   	(No symbol) [0x7ff6e26e4003]
+E   	(No symbol) [0x7ff6e26debd4]
+E   	(No symbol) [0x7ff6e26ded64]
+E   	(No symbol) [0x7ff6e26c796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+tests\test_topbar.py:54: in _pinned_tabs
+    _set_pin(settings, topbar, label, tab, enabled=True)
+tests\test_topbar.py:35: in _set_pin
+    settings.dropdown_without_input(settings.customizing_top_menu, label)
+base\base_class.py:975: in dropdown_without_input
+    option_element = self.get_element(
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'Option 'Заявки'' is not clickable within 10s
+
+During handling of the above exception, another exception occurred:
+base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff6e27d2c85]
+E   	(No symbol) [0x7ff6e26d4b20]
+E   	(No symbol) [0x7ff6e2544313]
+E   	(No symbol) [0x7ff6e2d4fb11]
+E   	(No symbol) [0x7ff6e2d4fd6c]
+E   	(No symbol) [0x7ff6e2d7e117]
+E   	(No symbol) [0x7ff6e2578551]
+E   	(No symbol) [0x7ff6e255d3f1]
+E   	(No symbol) [0x7ff6e255e723]
+E   	(No symbol) [0x7ff6e2c36cdf]
+E   	(No symbol) [0x7ff6e2c583b8]
+E   	(No symbol) [0x7ff6e2c4ca88]
+E   	(No symbol) [0x7ff6e28faede]
+E   	(No symbol) [0x7ff6e26e4003]
+E   	(No symbol) [0x7ff6e26debd4]
+E   	(No symbol) [0x7ff6e26ded64]
+E   	(No symbol) [0x7ff6e26c796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+tests\test_topbar.py:85: in test_topbar_lkz
+    with _pinned_tabs(sidebar, tb, (("Заявки", tb.requests_hover),)):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\firex\AppData\Local\Programs\Python\Python314\Lib\contextlib.py:141: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+tests\test_topbar.py:58: in _pinned_tabs
+    _open_personal_settings(sidebar, settings)
+tests\test_topbar.py:24: in _open_personal_settings
+    settings.get_element(settings.customizing_top_menu)
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'customizing_top_menu' is not clickable within 10s</failure><system-out>--------------------------------- Captured Out ---------------------------------
+#x1F4CC Запуск локального Chrome...
+Start test
+Current url: https://enter.vezubr.com/login
+Input in user_email_input: ***
+Input in password_input: ***
+Click on login_button
+Click on sidebar_button
+Move to directories_hover
+Click on settings_button
+Assert "Настройки" exact "Настройки"
+Select 'Мониторинг FTL Заявок' from dropdown customizing_top_menu
+Page refreshed successfully.
+Select 'Задания' from dropdown customizing_top_menu
+Page refreshed successfully.
+Click on МОНИТОРИНГ FTL ЗАЯВОК
+Click on ЗАДАНИЯ
+Click on tasks_list_button
+Assert "Задания" exact "Задания"
+Move to new_order_hover_lkz
+Click on new_delivery_request_button
+Assert "Создание Заявки" exact "Создание Заявки"
+Click on sidebar_button
+Move to requests_hover
+Click on cdr_active_list_button
+Assert "Заявки на доставку Груза" exact "Заявки на доставку Груза"
+Move to directories_hover
+Click on settings_button
+Assert "Настройки" exact "Настройки"
+Select 'Задания' from dropdown customizing_top_menu
+Page refreshed successfully.
+Select 'Мониторинг FTL Заявок' from dropdown customizing_top_menu
+Page refreshed successfully.
+Element 'Option 'Заявки'' is not clickable within 10s
+Element 'customizing_top_menu' is not clickable within 10s
+
+</system-out></testcase></testsuite></testsuites>

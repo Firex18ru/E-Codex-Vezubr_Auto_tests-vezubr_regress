@@ -1,0 +1,12 @@
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_delayed_order_lke[lke]", "phase": "setup", "outcome": "passed", "xfail": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_delayed_order_lke[lke]", "phase": "call", "outcome": "failed", "xfail": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_delayed_order_lke[lke]", "phase": "teardown", "outcome": "passed", "xfail": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_order_ftl_lkz[lkz]", "phase": "setup", "outcome": "passed", "xfail": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_order_ftl_lkz[lkz]", "phase": "call", "outcome": "failed", "xfail": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_order_ftl_lkz[lkz]", "phase": "teardown", "outcome": "passed", "xfail": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_regular_order_lke[lke]", "phase": "setup", "outcome": "passed", "xfail": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_regular_order_lke[lke]", "phase": "call", "outcome": "failed", "xfail": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_regular_order_lke[lke]", "phase": "teardown", "outcome": "passed", "xfail": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_regular_order_lkz[lkz]", "phase": "setup", "outcome": "passed", "xfail": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_regular_order_lkz[lkz]", "phase": "call", "outcome": "failed", "xfail": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_regular_order_lkz[lkz]", "phase": "teardown", "outcome": "passed", "xfail": false}

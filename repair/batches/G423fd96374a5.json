@@ -1,0 +1,138 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "tariff_ftl_add_page.FTLTariffAdd",
+    "element": "confirm_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/tariffs/copy/:id",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_tariff_edit_lke.py::test_tariff_ftl_cc_copy_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_tariff_edit_lke.py_test_tariff_ftl_cc_copy_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_tariff_edit_lke.py_test_tariff_ftl_cc_copy_lke[lke]_2026.11.25.23.35.52.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "tariff_ftl_add_page.FTLTariffAdd",
+    "element": "confirm_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/tariffs/copy/:id",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_tariff_edit_lke.py::test_tariff_ftl_h_copy_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_tariff_edit_lke.py_test_tariff_ftl_h_copy_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_tariff_edit_lke.py_test_tariff_ftl_h_copy_lke[lke]_2026.11.25.23.35.23.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "tariff_ftl_add_page.FTLTariffAdd",
+    "element": "confirm_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/tariffs/copy/:id",
+    "host": "producer.vezubr.com",
+    "nodeid": "tests/test_tariff_edit_lkp.py::test_ftl_ml_tariff_copy_lkp[lkp]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_tariff_edit_lkp.py_test_ftl_ml_tariff_copy_lkp[lkp].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_tariff_edit_lkp.py_test_ftl_ml_tariff_copy_lkp[lkp]_2026.11.25.23.39.42.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "tariff_ftl_add_page.FTLTariffAdd",
+    "element": "confirm_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/tariffs/copy/:id",
+    "host": "producer.vezubr.com",
+    "nodeid": "tests/test_tariff_edit_lkp.py::test_tariff_ftl_cc_copy_lkp[lkp]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_tariff_edit_lkp.py_test_tariff_ftl_cc_copy_lkp[lkp].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_tariff_edit_lkp.py_test_tariff_ftl_cc_copy_lkp[lkp]_2026.11.25.23.39.12.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "tariff_ftl_add_page.FTLTariffAdd",
+    "element": "confirm_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/tariffs/copy/:id",
+    "host": "producer.vezubr.com",
+    "nodeid": "tests/test_tariff_edit_lkp.py::test_tariff_ftl_h_copy_lkp[lkp]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_tariff_edit_lkp.py_test_tariff_ftl_h_copy_lkp[lkp].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_tariff_edit_lkp.py_test_tariff_ftl_h_copy_lkp[lkp]_2026.11.25.23.38.43.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "tariff_ftl_add_page.FTLTariffAdd",
+    "element": "confirm_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/tariffs/copy/:id",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_tariff_edit_lkz.py::test_ftl_ml_tariff_copy_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_tariff_edit_lkz.py_test_ftl_ml_tariff_copy_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_tariff_edit_lkz.py_test_ftl_ml_tariff_copy_lkz[lkz]_2026.11.25.23.42.58.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "tariff_ftl_add_page.FTLTariffAdd",
+    "element": "confirm_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/tariffs/copy/:id",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_tariff_edit_lkz.py::test_tariff_ftl_cc_copy_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_tariff_edit_lkz.py_test_tariff_ftl_cc_copy_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_tariff_edit_lkz.py_test_tariff_ftl_cc_copy_lkz[lkz]_2026.11.25.23.42.29.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "tariff_ftl_add_page.FTLTariffAdd",
+    "element": "confirm_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/tariffs/copy/:id",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_tariff_edit_lkz.py::test_tariff_ftl_h_copy_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_tariff_edit_lkz.py_test_tariff_ftl_h_copy_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_tariff_edit_lkz.py_test_tariff_ftl_h_copy_lkz[lkz]_2026.11.25.23.41.59.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "ElementClickInterceptedException",
+    "evidence": "undetermined",
+    "page": "",
+    "element": "",
+    "selector": "",
+    "count": null,
+    "visible": 0,
+    "route": "/settings/notification",
+    "host": "producer.vezubr.com",
+    "nodeid": "tests/test_notifications_lkp.py::test_notification_field_lkp[lkp]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_notifications_lkp.py_test_notification_field_lkp[lkp].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_notifications_lkp.py_test_notification_field_lkp[lkp]_2026.11.25.22.16.51.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "kind": "timeout_located",
+    "evidence": "zero_matches",
+    "page": "cargo_place_add_page.CargoPlaceAdd",
+    "element": "radio_button_first_address",
+    "selector": "//input[@class='ant-radio-input']",
+    "count": 0,
+    "visible": 0,
+    "route": "/cargoPlaces/add",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_cargo_place_add.py::test_cargo_place_add_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_cargo_place_add.py_test_cargo_place_add_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_cargo_place_add.py_test_cargo_place_add_lkz[lkz]_2026.11.25.20.42.46.png",
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_cargo_place_add.py_test_cargo_place_add_lkz[lkz]_2026.11.25.21.03.02.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_located",
+    "evidence": "zero_matches",
+    "page": "cargo_place_add_page.CargoPlaceAdd",
+    "element": "radio_button_first_address",
+    "selector": "//input[@class='ant-radio-input']",
+    "count": 0,
+    "visible": 0,
+    "route": "/cargoPlaces/add",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_cargo_place_edit.py::test_cargo_place_edit_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_cargo_place_edit.py_test_cargo_place_edit_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_cargo_place_edit.py_test_cargo_place_edit_lkz[lkz]_2026.11.25.21.05.35.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

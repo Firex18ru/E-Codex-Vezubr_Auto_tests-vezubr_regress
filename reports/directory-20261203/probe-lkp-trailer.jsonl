@@ -1,0 +1,3 @@
+{"step": "кандидат из сценария ЛКЭ", "needle": "ПП-20250309203400", "contractorIsTest": [], "distribution": {"Марка": [], "Статус в рейсе": [], "Статус в системе": [], "Тип Кузова": [], "Тип автоперевозки": []}, "emptyVisible": true, "inputs": [{"id": "", "label": "Госномер Полуприцепа", "placeholder": "", "testValue": "ПП-20250309203400"}], "matchedColumns": [], "matches": 0, "options": [], "rows": 0, "selections": ["Активный"], "structure": [{"body": 0, "heads": 17, "matchingBody": [], "status": [{"index": 6, "raw": "Статус в рейсе", "visible": "Статус в рейсе"}]}, {"body": 0, "heads": 0, "matchingBody": [], "status": []}]}
+{"status": "Назначен на заказ", "candidates": []}
+{"status": "На заказе", "candidates": []}

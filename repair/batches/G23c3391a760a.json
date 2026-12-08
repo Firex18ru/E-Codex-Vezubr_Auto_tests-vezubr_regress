@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "shipment_task_page.ShipmentTaskAdd",
+    "element": "task_delete_button_confirm",
+    "selector": "//div[@class='ant-modal-root']//button[2]",
+    "count": 2,
+    "visible": 1,
+    "route": "/shipment-tasks/detail/:id",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_shipment_task_operations.py::test_shipment_task_with_gm_delete_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_shipment_task_operations.py_test_shipment_task_with_gm_delete_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_shipment_task_operations.py_test_shipment_task_with_gm_delete_lkz[lkz]_2026.11.25.22.42.15.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="3" time="280.790" timestamp="2026-12-04T18:01:24.806433+04:00" hostname="FirexPC"><testcase classname="tests.test_filter_old_ftl" name="test_filter_regular_order_lkz[lkz]" time="33.751"><failure message="AssertionError: Expected text '25-172973' to be present on the page, but it was not found.">tests\test_filter_old_ftl.py:673: in test_filter_regular_order_lkz
+    add.verify_text_on_page(text='25-172973', should_exist=True)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text '25-172973' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_sidebar" name="test_sidebar_lkz[lkz]" time="139.254" /><testcase classname="tests.test_sidebar" name="test_sidebar_lkp[lkp]" time="106.771" /></testsuite></testsuites>

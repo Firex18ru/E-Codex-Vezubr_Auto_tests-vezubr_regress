@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="35.081" timestamp="2026-12-01T16:23:59.387591+04:00" hostname="FirexPC"><testcase classname="tests.test_cargo_place_operations" name="test_cargo_place_routing_lkz[lkz]" time="35.053" /></testsuite></testsuites>

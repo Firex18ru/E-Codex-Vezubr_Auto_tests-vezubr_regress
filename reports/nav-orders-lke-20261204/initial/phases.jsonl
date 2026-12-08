@@ -1,0 +1,6 @@
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_delayed_order_lke[lke]", "phase": "setup", "outcome": "passed", "xfail": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_delayed_order_lke[lke]", "phase": "call", "outcome": "passed", "xfail": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_delayed_order_lke[lke]", "phase": "teardown", "outcome": "passed", "xfail": false, "chromedriver_exited": true, "chrome_running": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_regular_order_lke[lke]", "phase": "setup", "outcome": "passed", "xfail": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_regular_order_lke[lke]", "phase": "call", "outcome": "passed", "xfail": false}
+{"nodeid": "tests/test_filter_old_ftl.py::test_filter_regular_order_lke[lke]", "phase": "teardown", "outcome": "passed", "xfail": false, "chromedriver_exited": true, "chrome_running": false}

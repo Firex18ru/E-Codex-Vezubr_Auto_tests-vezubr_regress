@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="3" time="121.690" timestamp="2026-12-08T12:01:50.211836+04:00" hostname="FirexPC"><testcase classname="tests.test_cargo_place_edit" name="test_cargo_place_edit_inner_lke[lke]" time="41.832"><system-out>--------------------------------- Captured Out ---------------------------------
+#x1F4CC Запуск локального Chrome...
+Start test
+Current url: https://enter.vezubr.com/login
+Input in user_email_input: ***
+Input in password_input: ***
+Click on login_button
+Click on sidebar_button
+Move to assignments_hover
+Click on cargo_place_list_button
+Assert "Грузоместа" exact "Грузоместа"
+Click on add_cargo_place_button
+Select 'ООО ТЕХТРЕЙД' from dropdown cargo_place_owner_select
+Select 'Мешок' from dropdown cargo_place_type_select
+Backspace all times and input in cp_quantity_input: 6
+Backspace all times and input in cp_weight_input: 7246
+Backspace all times and input in cp_value_input: 21.5
+Backspace all times and input in cp_cost_input: 500745
+Input in lke_cp_title_input: ГМ-ТЕХТРЕЙД-20261208080201
+Input in lke_invoice_number_input: ГМ-ТЕХТРЕЙД-20261208080201
+Input in lke_bar_code_input: ГМ-ТЕХТРЕЙД-20261208080201
+Input in lke_seal_number_input: ГМ-ТЕХТРЕЙД-20261208080201
+Input in temp_from_input: -0
+Input in temp_until_input: 0
+Input in lke_external_id_input: ГМ-ТЕХТРЕЙД-20261208080201
+Input in lke_comment_input: ГМ-ТЕХТРЕЙД-20261208080201
+Click on departure_address_select
+Input in factual_address: ул Леона Поземского, д 115Д
+Click on radio_button_first_address
+Scrolled to element save_selected_address
+Click on save_selected_address
+Click on delivery_address_select
+Input in factual_address: г Псков, ул Ленина
+Click on radio_button_first_address
+Scrolled to element save_selected_address
+Click on save_selected_address
+Click on create_cargo_place_button
+Assert "Грузоместо успешно создано" exact "Грузоместо успешно создано"
+Click on confirm_add_button
+Click on reset_button
+Input in barcode_filter: ГМ-ТЕХТРЕЙД-20261208080201
+Click on Ссылка созданного грузоместа
+Click on edit_button
+Backspace all times and input in Код ТНВЭД: 4118126266
+Backspace all times and input in Количество мест в ГМ: 8
+Backspace all times and input in Вес, кг: 4970
+Backspace all times and input in Объем, м3: 30.2
+Backspace all times and input in Стоимость без НДС, руб: 370064
+Click on save_button
+
+</system-out></testcase><testcase classname="tests.test_cargo_place_add" name="test_cargo_place_inner_add_lke[lke]" time="48.517"><system-out>--------------------------------- Captured Out ---------------------------------
+#x1F4CC Запуск локального Chrome...
+Start test
+Current url: https://enter.vezubr.com/login
+Input in user_email_input: ***
+Input in password_input: ***
+Click on login_button
+Click on sidebar_button
+Move to assignments_hover
+Click on cargo_place_list_button
+Assert "Грузоместа" exact "Грузоместа"
+Click on add_cargo_place_button
+Select 'ООО ТЕХТРЕЙД' from dropdown cargo_place_owner_select
+Select 'Мешок' from dropdown cargo_place_type_select
+Backspace all times and input in cp_quantity_input: 7
+Backspace all times and input in cp_weight_input: 2891
+Backspace all times and input in cp_value_input: 17.5
+Backspace all times and input in cp_cost_input: 85501
+Input in lke_cp_title_input: ГМ-ТЕХТРЕЙД-20261208080245
+Input in lke_invoice_number_input: ГМ-ТЕХТРЕЙД-20261208080245
+Input in lke_bar_code_input: ГМ-ТЕХТРЕЙД-20261208080245
+Input in lke_seal_number_input: ГМ-ТЕХТРЕЙД-20261208080245
+Input in temp_from_input: -2
+Input in temp_until_input: 2
+Input in lke_external_id_input: ГМ-ТЕХТРЕЙД-20261208080245
+Input in lke_comment_input: ГМ-ТЕХТРЕЙД-20261208080245
+Click on departure_address_select
+Input in factual_address: ул Леона Поземского, д 115Д
+Click on radio_button_first_address
+Scrolled to element save_selected_address
+Click on save_selected_address
+Click on delivery_address_select
+Input in factual_address: г Псков, ул Ленина
+Click on radio_button_first_address
+Scrolled to element save_selected_address
+Click on save_selected_address
+Click on create_cargo_place_button
+Assert "Грузоместо успешно создано" exact "Грузоместо успешно создано"
+Click on confirm_add_button
+Click on reset_button
+Input in barcode_filter: ГМ-ТЕХТРЕЙД-20261208080245
+Click on first_cp_link
+Click on delete_button
+Assert "Подтвердите действие" exact "Подтвердите действие"
+Click on yes_button
+Page reload successfully.
+Text 'ГМ-ТЕХТРЕЙД-20261208080245' found 2 times as expected.
+
+</system-out></testcase><testcase classname="tests.test_cargo_place_add" name="test_cargo_place_own_add_lke[lke]" time="31.302"><system-out>--------------------------------- Captured Out ---------------------------------
+#x1F4CC Запуск локального Chrome...
+Start test
+Current url: https://enter.vezubr.com/login
+Input in user_email_input: ***
+Input in password_input: ***
+Click on login_button
+Click on sidebar_button
+Move to assignments_hover
+Click on cargo_place_list_button
+Assert "Грузоместа" exact "Грузоместа"
+Click on add_cargo_place_button
+Select 'Собственное ГМ' from dropdown cargo_place_owner_select
+Select 'Короб' from dropdown cargo_place_type_select
+Backspace all times and input in cp_quantity_input: 6
+Backspace all times and input in cp_weight_input: 12221
+Backspace all times and input in cp_value_input: 22.3
+Backspace all times and input in cp_cost_input: 409048
+Input in lke_cp_title_input: ГМ-20261208080335
+Input in lke_invoice_number_input: ГМ-20261208080335
+Input in lke_bar_code_input: ГМ-20261208080335
+Input in lke_seal_number_input: ГМ-20261208080335
+Input in temp_from_input: -2
+Input in temp_until_input: 2
+Input in lke_external_id_input: ГМ-20261208080335
+Input in lke_comment_input: ГМ-20261208080335
+Click on departure_address_select
+Input in factual_address: ул Маршала Захарова, д 17
+Click on radio_button_first_address
+Scrolled to element save_selected_address
+Click on save_selected_address
+Click on delivery_address_select
+Input in factual_address: Победы-Софийская пл
+Click on radio_button_first_address
+Scrolled to element save_selected_address
+Click on save_selected_address
+Click on uncreate_cargo_place_button
+Assert "Клиент не найден" exact "Клиент не найден"
+Click on client_not_found_ok
+
+</system-out></testcase></testsuite></testsuites>

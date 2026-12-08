@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="30.977" timestamp="2026-12-08T11:59:59.253482+04:00" hostname="FirexPC"><testcase classname="tests.test_cargo_place_edit" name="test_cargo_place_edit_own_lke[lke]" time="29.813"><failure message="selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element &lt;div class=&quot;vz-form-item__label&quot;&gt;...&lt;/div&gt; is not clickable at point (2385, 602). Other element would receive the click: &lt;div class=&quot;ant-col ant-col-12 vz-form-col&quot; style=&quot;padding: 4px;&quot;&gt;...&lt;/div&gt;&#10;  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception&#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;(No symbol) [0x7ff6e27d2c85]&#10;&#09;(No symbol) [0x7ff6e26d4b20]&#10;&#09;(No symbol) [0x7ff6e2544313]&#10;&#09;(No symbol) [0x7ff6e2d55a42]&#10;&#09;(No symbol) [0x7ff6e2d5405a]&#10;&#09;(No symbol) [0x7ff6e2d51f4f]&#10;&#09;(No symbol) [0x7ff6e2d516e0]&#10;&#09;(No symbol) [0x7ff6e2d46362]&#10;&#09;(No symbol) [0x7ff6e2d62b4a]&#10;&#09;(No symbol) [0x7ff6e2d45da9]&#10;&#09;(No symbol) [0x7ff6e2d45d40]&#10;&#09;(No symbol) [0x7ff6e2578551]&#10;&#09;(No symbol) [0x7ff6e255d3f1]&#10;&#09;(No symbol) [0x7ff6e255e723]&#10;&#09;(No symbol) [0x7ff6e2c36cdf]&#10;&#09;(No symbol) [0x7ff6e2c583b8]&#10;&#09;(No symbol) [0x7ff6e2c4ca88]&#10;&#09;(No symbol) [0x7ff6e28faede]&#10;&#09;(No symbol) [0x7ff6e26e4003]&#10;&#09;(No symbol) [0x7ff6e26debd4]&#10;&#09;(No symbol) [0x7ff6e26ded64]&#10;&#09;(No symbol) [0x7ff6e26c796c]&#10;&#09;(No symbol) [0x7ffeb05cdda7]&#10;&#09;(No symbol) [0x7ffeb2839c6c]">tests\test_cargo_place_edit.py:106: in test_cargo_place_edit_own_lke
+    add_cp.click_button(add_cp.child_cp_select, wait="lst")
+base\base_class.py:553: in click_button
+    element.click()
+.venv\Lib\site-packages\selenium\webdriver\remote\webelement.py:119: in click
+    self._execute(Command.CLICK_ELEMENT)
+.venv\Lib\site-packages\selenium\webdriver\remote\webelement.py:572: in _execute
+    return self._parent.execute(command, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py:458: in execute
+    self.error_handler.check_response(response)
+.venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py:233: in check_response
+    raise exception_class(message, screen, stacktrace)
+E   selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element &lt;div class="vz-form-item__label"&gt;...&lt;/div&gt; is not clickable at point (2385, 602). Other element would receive the click: &lt;div class="ant-col ant-col-12 vz-form-col" style="padding: 4px;"&gt;...&lt;/div&gt;
+E     (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff6e27d2c85]
+E   	(No symbol) [0x7ff6e26d4b20]
+E   	(No symbol) [0x7ff6e2544313]
+E   	(No symbol) [0x7ff6e2d55a42]
+E   	(No symbol) [0x7ff6e2d5405a]
+E   	(No symbol) [0x7ff6e2d51f4f]
+E   	(No symbol) [0x7ff6e2d516e0]
+E   	(No symbol) [0x7ff6e2d46362]
+E   	(No symbol) [0x7ff6e2d62b4a]
+E   	(No symbol) [0x7ff6e2d45da9]
+E   	(No symbol) [0x7ff6e2d45d40]
+E   	(No symbol) [0x7ff6e2578551]
+E   	(No symbol) [0x7ff6e255d3f1]
+E   	(No symbol) [0x7ff6e255e723]
+E   	(No symbol) [0x7ff6e2c36cdf]
+E   	(No symbol) [0x7ff6e2c583b8]
+E   	(No symbol) [0x7ff6e2c4ca88]
+E   	(No symbol) [0x7ff6e28faede]
+E   	(No symbol) [0x7ff6e26e4003]
+E   	(No symbol) [0x7ff6e26debd4]
+E   	(No symbol) [0x7ff6e26ded64]
+E   	(No symbol) [0x7ff6e26c796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]</failure><system-out>--------------------------------- Captured Out ---------------------------------
+#x1F4CC Запуск локального Chrome...
+Start test
+Current url: https://enter.vezubr.com/login
+Input in user_email_input: ***
+Input in password_input: ***
+Click on login_button
+Click on sidebar_button
+Move to assignments_hover
+Click on cargo_place_list_button
+Assert "Грузоместа" exact "Грузоместа"
+Click on add_cargo_place_button
+Select 'Auto LKZ' from dropdown cargo_place_owner_select
+Select 'Короб' from dropdown cargo_place_type_select
+Backspace all times and input in cp_quantity_input: 2
+Backspace all times and input in cp_weight_input: 3195
+Backspace all times and input in cp_value_input: 11.6
+Backspace all times and input in cp_cost_input: 87063
+Input in lke_cp_title_input: ГМ-20261208080011
+Input in lke_invoice_number_input: ГМ-20261208080011
+Input in lke_bar_code_input: ГМ-20261208080011
+Input in lke_seal_number_input: ГМ-20261208080011
+Input in temp_from_input: -2
+Input in temp_until_input: 2
+Input in lke_external_id_input: ГМ-20261208080011
+Input in lke_comment_input: ГМ-20261208080011
+Click on departure_address_select
+Input in factual_address: ул Маршала Захарова, д 17
+Click on radio_button_first_address
+Scrolled to element save_selected_address
+Click on save_selected_address
+Click on delivery_address_select
+Input in factual_address: Победы-Софийская пл
+Click on radio_button_first_address
+Scrolled to element save_selected_address
+Click on save_selected_address
+Click on create_cargo_place_button
+Assert "Грузоместо успешно создано" exact "Грузоместо успешно создано"
+Click on confirm_cargo_place_create_button
+Assert "Грузоместо успешно создано" exact "Грузоместо успешно создано"
+Click on add_cargo_place_button
+Select 'Собственное ГМ' from dropdown cargo_place_owner_select
+
+</system-out></testcase></testsuite></testsuites>

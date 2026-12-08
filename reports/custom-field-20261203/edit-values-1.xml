@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="40.989" timestamp="2026-12-03T18:31:11.813913+04:00" hostname="FirexPC"><testcase classname="tests.test_settings_custom_lke" name="test_edit_custom_field2_lke[lke]" time="40.484"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'confirm_add' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message:
+
+During handling of the above exception, another exception occurred:
+tests\test_settings_custom_lke.py:120: in test_edit_custom_field2_lke
+    add_param.click_button(add_param.confirm_add)
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+reports\custom-field-20261203\run.py:20: in inspect_element
+    result = get_element(self, info, wait_type, timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'confirm_add' is not clickable within 10s</failure></testcase></testsuite></testsuites>

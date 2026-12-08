@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "ElementClickInterceptedException",
+    "evidence": "undetermined",
+    "page": "",
+    "element": "",
+    "selector": "",
+    "count": null,
+    "visible": 0,
+    "route": "/contract/:id/agreement/add",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_extra_agreement_add_lke.py::test_extra_agreements_inner_contractor_add_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_extra_agreement_add_lke.py_test_extra_agreements_inner_contractor_add_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_extra_agreement_add_lke.py_test_extra_agreements_inner_contractor_add_lke[lke]_2026.11.25.21.27.48.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

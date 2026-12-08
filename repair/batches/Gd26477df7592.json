@@ -1,0 +1,36 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "group_page.Group",
+    "element": "confirm_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/profile/groups/add",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_group_lke.py::test_group_attr_add_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_group_lke.py_test_group_attr_add_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_group_lke.py_test_group_attr_add_lke[lke]_2026.11.25.21.57.58.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "group_page.Group",
+    "element": "confirm_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/profile/groups/add",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_group_lke.py::test_group_client_add_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_group_lke.py_test_group_client_add_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_group_lke.py_test_group_client_add_lke[lke]_2026.11.25.21.58.25.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

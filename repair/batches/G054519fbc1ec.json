@@ -1,0 +1,70 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "address_list_page.AddressesList",
+    "element": "save_selected_address",
+    "selector": "//div[@class='ant-modal-root']//button[2]",
+    "count": 2,
+    "visible": 1,
+    "route": "/shipment-tasks/create",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_shipment_task_add.py::test_shipment_task_with_gm_add_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_shipment_task_add.py_test_shipment_task_with_gm_add_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_shipment_task_add.py_test_shipment_task_with_gm_add_lkz[lkz]_2026.11.25.22.40.00.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "address_list_page.AddressesList",
+    "element": "save_selected_address",
+    "selector": "//div[@class='ant-modal-root']//button[2]",
+    "count": 2,
+    "visible": 1,
+    "route": "/shipment-tasks/create",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_shipment_task_add.py::test_shipment_task_without_gm_add_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_shipment_task_add.py_test_shipment_task_without_gm_add_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_shipment_task_add.py_test_shipment_task_without_gm_add_lkz[lkz]_2026.11.25.22.39.27.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "address_list_page.AddressesList",
+    "element": "save_selected_address",
+    "selector": "//div[@class='ant-modal-root']//button[2]",
+    "count": 2,
+    "visible": 1,
+    "route": "/shipment-tasks/create",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_shipment_task_edit.py::test_shipment_task_with_gm_edit2_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_shipment_task_edit.py_test_shipment_task_with_gm_edit2_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_shipment_task_edit.py_test_shipment_task_with_gm_edit2_lkz[lkz]_2026.11.25.22.41.06.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "address_list_page.AddressesList",
+    "element": "save_selected_address",
+    "selector": "//div[@class='ant-modal-root']//button[2]",
+    "count": 2,
+    "visible": 1,
+    "route": "/shipment-tasks/create",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_shipment_task_edit.py::test_shipment_task_with_gm_edit3_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_shipment_task_edit.py_test_shipment_task_with_gm_edit3_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_shipment_task_edit.py_test_shipment_task_with_gm_edit3_lkz[lkz]_2026.11.25.22.41.39.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "hidden",
+    "page": "setting_page.Settings",
+    "element": "delete_ok",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 1,
+    "visible": 0,
+    "route": "/settings/custom-props",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_settings_custom_lke.py::test_delete_custom_field2_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_settings_custom_lke.py_test_delete_custom_field2_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_settings_custom_lke.py_test_delete_custom_field2_lke[lke]_2026.11.25.22.35.28.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

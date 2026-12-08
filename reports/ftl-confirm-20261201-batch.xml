@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="9" skipped="0" tests="21" time="572.688" timestamp="2026-12-01T14:49:12.489406+04:00" hostname="FirexPC"><testcase classname="tests.test_tariff_ftl_add_lke" name="test_ftl_hh_tariff_add_lke[lke]" time="19.268" /><testcase classname="tests.test_tariff_ftl_add_lke" name="test_ftl_ml_tariff_add_lke[lke]" time="19.600" /><testcase classname="tests.test_tariff_ftl_add_lkp" name="test_ftl_cc_tariff_add_lkp[lkp]" time="26.998" /><testcase classname="tests.test_tariff_ftl_add_lkp" name="test_ftl_h_tariff_add_lkp[lkp]" time="18.822" /><testcase classname="tests.test_tariff_ftl_add_lkp" name="test_ftl_ml_tariff_add_lkp[lkp]" time="19.498" /><testcase classname="tests.test_tariff_ftl_add_lkz" name="test_ftl_cc_tariff_add_lkz[lkz]" time="24.617" /><testcase classname="tests.test_tariff_ftl_add_lkz" name="test_ftl_h_tariff_add_lkz[lkz]" time="19.210" /><testcase classname="tests.test_tariff_ftl_add_lkz" name="test_ftl_ml_tariff_add_lkz[lkz]" time="19.808" /><testcase classname="tests.test_tariff_ftl_add_lkz" name="test_ftl_pp_tariff_add_lkz[lkz]" time="25.100" /><testcase classname="tests.test_tariff_edit_lke" name="test_tariff_ftl_h_copy_lke[lke]" time="29.045" /><testcase classname="tests.test_tariff_edit_lkp" name="test_ftl_ml_tariff_copy_lkp[lkp]" time="30.667"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s">E   selenium.common.exceptions.TimeoutException: Message: 
+    Stacktrace:
+    Symbols not available. Dumping unresolved backtrace:
+    	(No symbol) [0x7ff7da200f05]
+    	(No symbol) [0x7ff7da101db0]
+    	(No symbol) [0x7ff7d9f83433]
+    	(No symbol) [0x7ff7da7c5ff1]
+    	(No symbol) [0x7ff7da7c624c]
+    	(No symbol) [0x7ff7da7f4647]
+    	(No symbol) [0x7ff7d9fb5b01]
+    	(No symbol) [0x7ff7d9f9bea1]
+    	(No symbol) [0x7ff7d9f9d1d3]
+    	(No symbol) [0x7ff7da6a0f4f]
+    	(No symbol) [0x7ff7da6c7678]
+    	(No symbol) [0x7ff7da6baf68]
+    	(No symbol) [0x7ff7da31e62e]
+    	(No symbol) [0x7ff7da1116f3]
+    	(No symbol) [0x7ff7da10c304]
+    	(No symbol) [0x7ff7da10c494]
+    	(No symbol) [0x7ff7da0f509c]
+    	(No symbol) [0x7ffdfbcbdda7]
+    	(No symbol) [0x7ffdfd839c6c]
+
+During handling of the above exception, another exception occurred:
+E   selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_tariff_edit_lkp" name="test_tariff_ftl_cc_copy_lkp[lkp]" time="29.988"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s">E   selenium.common.exceptions.TimeoutException: Message: 
+    Stacktrace:
+    Symbols not available. Dumping unresolved backtrace:
+    	(No symbol) [0x7ff7da200f05]
+    	(No symbol) [0x7ff7da101db0]
+    	(No symbol) [0x7ff7d9f83433]
+    	(No symbol) [0x7ff7da7c5ff1]
+    	(No symbol) [0x7ff7da7c624c]
+    	(No symbol) [0x7ff7da7f4647]
+    	(No symbol) [0x7ff7d9fb5b01]
+    	(No symbol) [0x7ff7d9f9bea1]
+    	(No symbol) [0x7ff7d9f9d1d3]
+    	(No symbol) [0x7ff7da6a0f4f]
+    	(No symbol) [0x7ff7da6c7678]
+    	(No symbol) [0x7ff7da6baf68]
+    	(No symbol) [0x7ff7da31e62e]
+    	(No symbol) [0x7ff7da1116f3]
+    	(No symbol) [0x7ff7da10c304]
+    	(No symbol) [0x7ff7da10c494]
+    	(No symbol) [0x7ff7da0f509c]
+    	(No symbol) [0x7ffdfbcbdda7]
+    	(No symbol) [0x7ffdfd839c6c]
+
+During handling of the above exception, another exception occurred:
+E   selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_tariff_edit_lkp" name="test_tariff_ftl_h_copy_lkp[lkp]" time="20.719" /><testcase classname="tests.test_tariff_edit_lkz" name="test_ftl_ml_tariff_copy_lkz[lkz]" time="31.712"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s">E   selenium.common.exceptions.TimeoutException: Message: 
+    Stacktrace:
+    Symbols not available. Dumping unresolved backtrace:
+    	(No symbol) [0x7ff7da200f05]
+    	(No symbol) [0x7ff7da101db0]
+    	(No symbol) [0x7ff7d9f83433]
+    	(No symbol) [0x7ff7da7c5ff1]
+    	(No symbol) [0x7ff7da7c624c]
+    	(No symbol) [0x7ff7da7f4647]
+    	(No symbol) [0x7ff7d9fb5b01]
+    	(No symbol) [0x7ff7d9f9bea1]
+    	(No symbol) [0x7ff7d9f9d1d3]
+    	(No symbol) [0x7ff7da6a0f4f]
+    	(No symbol) [0x7ff7da6c7678]
+    	(No symbol) [0x7ff7da6baf68]
+    	(No symbol) [0x7ff7da31e62e]
+    	(No symbol) [0x7ff7da1116f3]
+    	(No symbol) [0x7ff7da10c304]
+    	(No symbol) [0x7ff7da10c494]
+    	(No symbol) [0x7ff7da0f509c]
+    	(No symbol) [0x7ffdfbcbdda7]
+    	(No symbol) [0x7ffdfd839c6c]
+
+During handling of the above exception, another exception occurred:
+E   selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_tariff_edit_lkz" name="test_tariff_ftl_cc_copy_lkz[lkz]" time="32.750"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s">E   selenium.common.exceptions.TimeoutException: Message: 
+    Stacktrace:
+    Symbols not available. Dumping unresolved backtrace:
+    	(No symbol) [0x7ff7da200f05]
+    	(No symbol) [0x7ff7da101db0]
+    	(No symbol) [0x7ff7d9f83433]
+    	(No symbol) [0x7ff7da7c5ff1]
+    	(No symbol) [0x7ff7da7c624c]
+    	(No symbol) [0x7ff7da7f4647]
+    	(No symbol) [0x7ff7d9fb5b01]
+    	(No symbol) [0x7ff7d9f9bea1]
+    	(No symbol) [0x7ff7d9f9d1d3]
+    	(No symbol) [0x7ff7da6a0f4f]
+    	(No symbol) [0x7ff7da6c7678]
+    	(No symbol) [0x7ff7da6baf68]
+    	(No symbol) [0x7ff7da31e62e]
+    	(No symbol) [0x7ff7da1116f3]
+    	(No symbol) [0x7ff7da10c304]
+    	(No symbol) [0x7ff7da10c494]
+    	(No symbol) [0x7ff7da0f509c]
+    	(No symbol) [0x7ffdfbcbdda7]
+    	(No symbol) [0x7ffdfd839c6c]
+
+During handling of the above exception, another exception occurred:
+E   selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_tariff_edit_lkz" name="test_tariff_ftl_h_copy_lkz[lkz]" time="21.191" /><testcase classname="tests.test_tariff_edit_lke" name="test_tariff_ltl_copy_lke[lke]" time="29.583"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s">E   selenium.common.exceptions.TimeoutException: Message:
+
+During handling of the above exception, another exception occurred:
+E   selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_tariff_edit_lkp" name="test_tariff_luo_copy_lkp[lkp]" time="41.597"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s">E   selenium.common.exceptions.TimeoutException: Message:
+
+During handling of the above exception, another exception occurred:
+E   selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_tariff_edit_lkp" name="test_tariff_ltl_copy_lkp[lkp]" time="43.192"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s">E   selenium.common.exceptions.TimeoutException: Message:
+
+During handling of the above exception, another exception occurred:
+E   selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_tariff_edit_lkz" name="test_tariff_luo_copy_lkz[lkz]" time="29.644"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s">E   selenium.common.exceptions.TimeoutException: Message:
+
+During handling of the above exception, another exception occurred:
+E   selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s</failure></testcase><testcase classname="tests.test_tariff_edit_lkz" name="test_tariff_ltl_copy_lkz[lkz]" time="24.832"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'tariffs_list_button' is not clickable within 10s">E   selenium.common.exceptions.TimeoutException: Message: 
+    Stacktrace:
+    Symbols not available. Dumping unresolved backtrace:
+    	(No symbol) [0x7ff7da200f05]
+    	(No symbol) [0x7ff7da101db0]
+    	(No symbol) [0x7ff7d9f83433]
+    	(No symbol) [0x7ff7da7c5ff1]
+    	(No symbol) [0x7ff7da7c624c]
+    	(No symbol) [0x7ff7da7f4647]
+    	(No symbol) [0x7ff7d9fb5b01]
+    	(No symbol) [0x7ff7d9f9bea1]
+    	(No symbol) [0x7ff7d9f9d1d3]
+    	(No symbol) [0x7ff7da6a0f4f]
+    	(No symbol) [0x7ff7da6c7678]
+    	(No symbol) [0x7ff7da6baf68]
+    	(No symbol) [0x7ff7da31e62e]
+    	(No symbol) [0x7ff7da1116f3]
+    	(No symbol) [0x7ff7da10c304]
+    	(No symbol) [0x7ff7da10c494]
+    	(No symbol) [0x7ff7da0f509c]
+    	(No symbol) [0x7ffdfbcbdda7]
+    	(No symbol) [0x7ffdfd839c6c]
+
+During handling of the above exception, another exception occurred:
+E   selenium.common.exceptions.TimeoutException: Message: Element 'tariffs_list_button' is not clickable within 10s</failure></testcase></testsuite></testsuites>

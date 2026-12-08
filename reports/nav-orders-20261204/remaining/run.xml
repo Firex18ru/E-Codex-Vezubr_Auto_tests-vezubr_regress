@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="4" skipped="0" tests="4" time="236.926" timestamp="2026-12-04T17:53:01.514851+04:00" hostname="FirexPC"><testcase classname="tests.test_filter_old_ftl" name="test_filter_delayed_order_lke[lke]" time="77.417"><failure message="AssertionError: Expected text '25-67-2448' to be present on the page, but it was not found.">tests\test_filter_old_ftl.py:632: in test_filter_delayed_order_lke
+    time.sleep(1)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text '25-67-2448' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_filter_old_ftl" name="test_filter_order_ftl_lkz[lkz]" time="30.251"><failure message="AssertionError: Expected text 'R-25-311-2448-1' to be present on the page, but it was not found.">tests\test_filter_old_ftl.py:329: in test_filter_order_ftl_lkz
+    add.verify_text_on_page(text='R-25-311-2448-1', should_exist=True)
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text 'R-25-311-2448-1' to be present on the page, but it was not found.</failure></testcase><testcase classname="tests.test_filter_old_ftl" name="test_filter_regular_order_lke[lke]" time="70.532"><failure message="AssertionError: Expected 'картограф' to appear 2 times, but found 0 times.">tests\test_filter_old_ftl.py:726: in test_filter_regular_order_lke
+    time.sleep(1)
+base\base_class.py:418: in find_text_on_page
+    raise AssertionError(
+E   AssertionError: Expected 'картограф' to appear 2 times, but found 0 times.</failure></testcase><testcase classname="tests.test_filter_old_ftl" name="test_filter_regular_order_lkz[lkz]" time="55.080"><failure message="selenium.common.exceptions.TimeoutException: Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;(No symbol) [0x7ff62ec12c85]&#10;&#09;(No symbol) [0x7ff62eb14b20]&#10;&#09;(No symbol) [0x7ff62e984313]&#10;&#09;(No symbol) [0x7ff62f18fb11]&#10;&#09;(No symbol) [0x7ff62f18fd6c]&#10;&#09;(No symbol) [0x7ff62f1be117]&#10;&#09;(No symbol) [0x7ff62e9b8551]&#10;&#09;(No symbol) [0x7ff62e99d3f1]&#10;&#09;(No symbol) [0x7ff62e99e723]&#10;&#09;(No symbol) [0x7ff62f076cdf]&#10;&#09;(No symbol) [0x7ff62f0983b8]&#10;&#09;(No symbol) [0x7ff62f08ca88]&#10;&#09;(No symbol) [0x7ff62ed3aede]&#10;&#09;(No symbol) [0x7ff62eb24003]&#10;&#09;(No symbol) [0x7ff62eb1ebd4]&#10;&#09;(No symbol) [0x7ff62eb1ed64]&#10;&#09;(No symbol) [0x7ff62eb0796c]&#10;&#09;(No symbol) [0x7ffeb05cdda7]&#10;&#09;(No symbol) [0x7ffeb2839c6c]">tests\test_filter_old_ftl.py:665: in test_filter_regular_order_lkz
+    add.find_text_on_page(text='проект 34-11905643', occurrences=2)
+base\base_class.py:919: in dropdown_with_input
+    option_input = WebDriverWait(self.driver, timeout).until(
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]</failure></testcase></testsuite></testsuites>

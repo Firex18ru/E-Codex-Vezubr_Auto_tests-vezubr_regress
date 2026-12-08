@@ -1,0 +1,16 @@
+{"nodeid": "tests/test_settings_custom_lkp.py::test_create_custom_field_lkp[lkp] (call)", "matches": [{"displayed": true, "enabled": true}]}
+{"nodeid": "tests/test_settings_custom_lkp.py::test_create_custom_field_lkp[lkp] (call)", "matches": []}
+{"nodeid": "tests/test_settings_custom_lkp.py::test_edit_custom_field_lkp[lkp] (call)", "matches": [{"displayed": true, "enabled": true}]}
+{"nodeid": "tests/test_settings_custom_lkp.py::test_edit_custom_field_lkp[lkp] (call)", "matches": []}
+{"nodeid": "tests/test_settings_custom_lkp.py::test_edit_custom_field_lkp[lkp] (call)", "matches": [{"displayed": true, "enabled": true}]}
+{"nodeid": "tests/test_settings_custom_lkp.py::test_edit_custom_field_lkp[lkp] (call)", "matches": []}
+{"nodeid": "tests/test_settings_custom_lkp.py::test_delete_custom_field_lkp[lkp] (call)", "matches": [{"displayed": true, "enabled": true}]}
+{"nodeid": "tests/test_settings_custom_lkp.py::test_delete_custom_field_lkp[lkp] (call)", "matches": []}
+{"nodeid": "tests/test_settings_custom_lkp.py::test_delete_custom_field2_lkp[lkp] (call)", "matches": [{"displayed": true, "enabled": true}]}
+{"nodeid": "tests/test_settings_custom_lkp.py::test_delete_custom_field2_lkp[lkp] (call)", "matches": []}
+{"nodeid": "tests/test_settings_custom_lkp.py::test_create_custom_field2_lkp[lkp] (call)", "matches": [{"displayed": true, "enabled": true}]}
+{"nodeid": "tests/test_settings_custom_lkp.py::test_create_custom_field2_lkp[lkp] (call)", "matches": []}
+{"nodeid": "tests/test_settings_custom_lkp.py::test_edit_custom_field2_lkp[lkp] (call)", "matches": [{"displayed": true, "enabled": true}]}
+{"nodeid": "tests/test_settings_custom_lkp.py::test_edit_custom_field2_lkp[lkp] (call)", "matches": []}
+{"nodeid": "tests/test_settings_custom_lkp.py::test_edit_custom_field2_lkp[lkp] (call)", "matches": [{"displayed": true, "enabled": true}]}
+{"nodeid": "tests/test_settings_custom_lkp.py::test_edit_custom_field2_lkp[lkp] (call)", "matches": []}

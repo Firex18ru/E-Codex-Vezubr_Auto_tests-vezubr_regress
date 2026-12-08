@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="56.930" timestamp="2026-12-02T20:29:00.701836+04:00" hostname="FirexPC"><testcase classname="tests.test_registration_new" name="test_simple_registration_new_lkz_with_email[without_login]" time="56.199"><failure message="requests.exceptions.HTTPError: 504 Server Error: Gateway Timeout for url: https://api.mail.tm/domains?page=1">tests\test_registration_new.py:128: in test_simple_registration_new_lkz_with_email
+    temp_email = reg.create_temp_email(mail_api)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pages\registration_page.py:479: in create_temp_email
+    temp_email = mail_api.create_account()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+pages\registration_page.py:40: in create_account
+    domains_data = self.get_domains()
+                   ^^^^^^^^^^^^^^^^^^
+pages\registration_page.py:32: in get_domains
+    response.raise_for_status()
+.venv\Lib\site-packages\requests\models.py:1026: in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+E   requests.exceptions.HTTPError: 504 Server Error: Gateway Timeout for url: https://api.mail.tm/domains?page=1</failure></testcase></testsuite></testsuites>

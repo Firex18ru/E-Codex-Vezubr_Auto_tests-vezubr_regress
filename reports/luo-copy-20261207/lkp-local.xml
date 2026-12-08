@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="57.782" timestamp="2026-12-07T13:06:31.084830+04:00" hostname="FirexPC"><testcase classname="tests.test_tariff_edit_lkp" name="test_tariff_luo_copy_lkp[lkp]" time="56.045"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'Reference element' is not visible within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff72c852c85]
+E   	(No symbol) [0x7ff72c754b20]
+E   	(No symbol) [0x7ff72c5c4313]
+E   	(No symbol) [0x7ff72cdcfb11]
+E   	(No symbol) [0x7ff72cdcfd6c]
+E   	(No symbol) [0x7ff72cdfe117]
+E   	(No symbol) [0x7ff72c5f8551]
+E   	(No symbol) [0x7ff72c5dd3f1]
+E   	(No symbol) [0x7ff72c5de723]
+E   	(No symbol) [0x7ff72ccb6cdf]
+E   	(No symbol) [0x7ff72ccd83b8]
+E   	(No symbol) [0x7ff72cccca88]
+E   	(No symbol) [0x7ff72c97aede]
+E   	(No symbol) [0x7ff72c764003]
+E   	(No symbol) [0x7ff72c75ebd4]
+E   	(No symbol) [0x7ff72c75ed64]
+E   	(No symbol) [0x7ff72c74796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+tests\test_tariff_edit_lkp.py:44: in test_tariff_luo_copy_lkp
+    check_loader_tariff_copy(base)
+helpers\tariff_setup.py:80: in check_loader_tariff_copy
+    tariff.assert_element_text(tariff.add_tariff_button, wait_type="visible", match_type="contains")
+base\base_class.py:343: in assert_element_text
+    element = self.get_element(element_info, wait_type=wait_type)['element']
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'Reference element' is not visible within 10s</failure></testcase></testsuite></testsuites>

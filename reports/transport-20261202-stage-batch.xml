@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="6" time="227.108" timestamp="2026-12-02T19:18:29.921607+04:00" hostname="FirexPC"><testcase classname="tests.test_vehicle_add_lke" name="test_trailer_inner_add_lke[lke]" time="27.062"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'Reference element' is not clickable within 10s">E   selenium.common.exceptions.TimeoutException: Message: 
+    Stacktrace:
+    Symbols not available. Dumping unresolved backtrace:
+    	(No symbol) [0x7ff6326c0f05]
+    	(No symbol) [0x7ff6325c1db0]
+    	(No symbol) [0x7ff632443433]
+    	(No symbol) [0x7ff632c85fb1]
+    	(No symbol) [0x7ff632c8620c]
+    	(No symbol) [0x7ff632cb4607]
+    	(No symbol) [0x7ff632475b01]
+    	(No symbol) [0x7ff63245bea1]
+    	(No symbol) [0x7ff63245d1d3]
+    	(No symbol) [0x7ff632b60f0f]
+    	(No symbol) [0x7ff632b87638]
+    	(No symbol) [0x7ff632b7af28]
+    	(No symbol) [0x7ff6327de62e]
+    	(No symbol) [0x7ff6325d16f3]
+    	(No symbol) [0x7ff6325cc304]
+    	(No symbol) [0x7ff6325cc494]
+    	(No symbol) [0x7ff6325b509c]
+    	(No symbol) [0x7ffdcdf7dda7]
+    	(No symbol) [0x7ffdcf819c6c]
+
+During handling of the above exception, another exception occurred:
+E   selenium.common.exceptions.TimeoutException: Message: Element 'Reference element' is not clickable within 10s</failure></testcase><testcase classname="tests.test_vehicle_add_lkp" name="test_trailer1_add_lkp[lkp]" time="53.225" /><testcase classname="tests.test_vehicle_add_lkp" name="test_trailer2_add_lkp[lkp]" time="43.353" /><testcase classname="tests.test_vehicle_add_lkp" name="test_tractor2_add_lkp[lkp]" time="41.464" /><testcase classname="tests.test_vehicle_add_lke" name="test_tractor2_add_lke[lke]" time="31.244" /><testcase classname="tests.test_vehicle_add_lkp" name="test_tractor1_add_lkp[lkp]" time="28.299"><failure message="selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element &lt;button type=&quot;button&quot; class=&quot;filter-button rounded box-shadow primary default&quot;&gt;...&lt;/button&gt; is not clickable at point (2875, 97). Other element would receive the click: &lt;div tabindex=&quot;-1&quot; class=&quot;ant-modal-wrap &quot; role=&quot;dialog&quot; aria-labelledby=&quot;rcDialogTitle0&quot;&gt;...&lt;/div&gt;&#10;  (Session info: chrome=158.0.8127.38); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception&#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;(No symbol) [0x7ff6326c0f05]&#10;&#09;(No symbol) [0x7ff6325c1db0]&#10;&#09;(No symbol) [0x7ff632443433]&#10;&#09;(No symbol) [0x7ff632c8bee2]&#10;&#09;(No symbol) [0x7ff632c8a4fa]&#10;&#09;(No symbol) [0x7ff632c883ef]&#10;&#09;(No symbol) [0x7ff632c87b80]&#10;&#09;(No symbol) [0x7ff632c7c802]&#10;&#09;(No symbol) [0x7ff632c98fea]&#10;&#09;(No symbol) [0x7ff632c7c249]&#10;&#09;(No symbol) [0x7ff632c7c1e0]&#10;&#09;(No symbol) [0x7ff632475b01]&#10;&#09;(No symbol) [0x7ff63245bea1]&#10;&#09;(No symbol) [0x7ff63245d1d3]&#10;&#09;(No symbol) [0x7ff632b60f0f]&#10;&#09;(No symbol) [0x7ff632b87638]&#10;&#09;(No symbol) [0x7ff632b7af28]&#10;&#09;(No symbol) [0x7ff6327de62e]&#10;&#09;(No symbol) [0x7ff6325d16f3]&#10;&#09;(No symbol) [0x7ff6325cc304]&#10;&#09;(No symbol) [0x7ff6325cc494]&#10;&#09;(No symbol) [0x7ff6325b509c]&#10;&#09;(No symbol) [0x7ffdcdf7dda7]&#10;&#09;(No symbol) [0x7ffdcf819c6c]">E   selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element &lt;button type="button" class="filter-button rounded box-shadow primary default"&gt;...&lt;/button&gt; is not clickable at point (2875, 97). Other element would receive the click: &lt;div tabindex="-1" class="ant-modal-wrap " role="dialog" aria-labelledby="rcDialogTitle0"&gt;...&lt;/div&gt;
+      (Session info: chrome=158.0.8127.38); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+    Stacktrace:
+    Symbols not available. Dumping unresolved backtrace:
+    	(No symbol) [0x7ff6326c0f05]
+    	(No symbol) [0x7ff6325c1db0]
+    	(No symbol) [0x7ff632443433]
+    	(No symbol) [0x7ff632c8bee2]
+    	(No symbol) [0x7ff632c8a4fa]
+    	(No symbol) [0x7ff632c883ef]
+    	(No symbol) [0x7ff632c87b80]
+    	(No symbol) [0x7ff632c7c802]
+    	(No symbol) [0x7ff632c98fea]
+    	(No symbol) [0x7ff632c7c249]
+    	(No symbol) [0x7ff632c7c1e0]
+    	(No symbol) [0x7ff632475b01]
+    	(No symbol) [0x7ff63245bea1]
+    	(No symbol) [0x7ff63245d1d3]
+    	(No symbol) [0x7ff632b60f0f]
+    	(No symbol) [0x7ff632b87638]
+    	(No symbol) [0x7ff632b7af28]
+    	(No symbol) [0x7ff6327de62e]
+    	(No symbol) [0x7ff6325d16f3]
+    	(No symbol) [0x7ff6325cc304]
+    	(No symbol) [0x7ff6325cc494]
+    	(No symbol) [0x7ff6325b509c]
+    	(No symbol) [0x7ffdcdf7dda7]
+    	(No symbol) [0x7ffdcf819c6c]</failure></testcase></testsuite></testsuites>

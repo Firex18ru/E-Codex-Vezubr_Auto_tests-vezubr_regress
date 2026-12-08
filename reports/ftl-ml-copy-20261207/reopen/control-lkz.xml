@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="17.382" timestamp="2026-12-07T15:07:40.473131+04:00" hostname="FirexPC"><testcase classname="tests.test_tariff_ftl_add_lkz" name="test_ftl_ml_tariff_add_lkz[lkz]" time="17.163" /></testsuite></testsuites>

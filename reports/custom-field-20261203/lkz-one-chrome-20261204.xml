@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="58.083" timestamp="2026-12-04T15:59:25.943914+04:00" hostname="FirexPC"><testcase classname="tests.test_settings_custom_lkz" name="test_one_custom_settings_lkz[lkz]" time="58.064" /></testsuite></testsuites>

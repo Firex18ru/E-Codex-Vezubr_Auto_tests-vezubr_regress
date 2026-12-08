@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="80.916" timestamp="2026-12-02T20:44:44.760585+04:00" hostname="FirexPC"><testcase classname="tests.test_registration_new" name="test_simple_registration_new_lkz_with_email[without_login]" time="79.477"><failure message="TimeoutError: No message received within 60 seconds">tests\test_registration_new.py:134: in test_simple_registration_new_lkz_with_email
+    reg.confirm_email(mail_api)
+pages\registration_page.py:520: in confirm_email
+    message = mail_api.wait_for_message(timeout=60)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pages\registration_page.py:153: in wait_for_message
+    raise TimeoutError(f"No message received within {timeout} seconds")
+E   TimeoutError: No message received within 60 seconds</failure></testcase></testsuite></testsuites>

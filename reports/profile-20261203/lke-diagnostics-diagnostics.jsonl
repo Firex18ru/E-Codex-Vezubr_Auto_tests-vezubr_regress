@@ -1,0 +1,4 @@
+{"nodeid": "tests/test_profile_edit.py::test_profile_check_lke[lke] (call)", "step": "Reference element", "data": {"notices": ["Ссылка скопирована", "Исправьте ошибки в форме"], "requests": []}}
+{"nodeid": "tests/test_profile_edit.py::test_profile_edit_lke[lke] (call)", "step": "Reference element", "data": {"notices": ["Ссылка скопирована", "Исправьте ошибки в форме"], "requests": []}}
+{"nodeid": "tests/test_group_lke.py::test_group_delete_lke[lke] (call)", "step": "groups_delete_button", "data": [{"visible": true, "enabled": true}]}
+{"nodeid": "tests/test_group_lke.py::test_group_delete_lke[lke] (call)", "step": "confirm_group_delete_button", "data": [{"visible": true, "enabled": true}]}

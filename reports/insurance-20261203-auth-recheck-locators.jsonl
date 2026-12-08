@@ -1,0 +1,8 @@
+{"host": "producer.vezubr.com", "locator": "creation_ok_button", "count": 1, "visible_enabled": 1}
+{"host": "producer.vezubr.com", "locator": "test_contract_link", "count": 1, "visible_enabled": 1}
+{"host": "producer.vezubr.com", "locator": "confirm_deactivation_button", "count": 1, "visible_enabled": 1}
+{"host": "producer.vezubr.com", "locator": "deactivation_ok_button", "count": 1, "visible_enabled": 1}
+{"host": "client.vezubr.com", "locator": "creation_ok_button", "count": 1, "visible_enabled": 1}
+{"host": "client.vezubr.com", "locator": "test_contract_link", "count": 1, "visible_enabled": 1}
+{"host": "client.vezubr.com", "locator": "confirm_deactivation_button", "count": 1, "visible_enabled": 1}
+{"host": "client.vezubr.com", "locator": "deactivation_ok_button", "count": 1, "visible_enabled": 1}

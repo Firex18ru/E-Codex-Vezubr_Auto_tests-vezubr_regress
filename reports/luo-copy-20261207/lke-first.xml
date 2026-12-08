@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="1" failures="0" skipped="0" tests="1" time="0.839" timestamp="2026-12-07T13:05:04.487785+04:00" hostname="FirexPC"><testcase classname="tests.test_tariff_edit_lke" name="test_tariff_luo_copy_lke[lke]" time="0.075"><error message="failed on setup with &quot;UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4cc' in position 0: character maps to &lt;undefined&gt;&quot;">C:\Users\firex\PycharmProjects\vezubr_regress\tests\conftest.py:136: in base_fixture
+    base, sidebar = base_test_with_login(domain, role)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\base_test.py:14: in base_test_with_login
+    base = Base.get_driver()
+           ^^^^^^^^^^^^^^^^^
+base\base_class.py:120: in get_driver
+    print("#x1F4CC Запуск локального Chrome...")
+C:\Users\firex\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1251.py:19: in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4cc' in position 0: character maps to &lt;undefined&gt;</error></testcase></testsuite></testsuites>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="51.956" timestamp="2026-12-07T13:35:19.967524+04:00" hostname="FirexPC"><testcase classname="tests.test_tariff_ftl_add_lkp" name="test_ftl_cc_tariff_add_lkp[lkp]" time="25.185"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'select_city_three' is not located within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff72c852c85]
+E   	(No symbol) [0x7ff72c754b20]
+E   	(No symbol) [0x7ff72c5c4313]
+E   	(No symbol) [0x7ff72cdcfb11]
+E   	(No symbol) [0x7ff72cdcfd6c]
+E   	(No symbol) [0x7ff72cdfe117]
+E   	(No symbol) [0x7ff72c5f8551]
+E   	(No symbol) [0x7ff72c5dd3f1]
+E   	(No symbol) [0x7ff72c5de723]
+E   	(No symbol) [0x7ff72ccb6cdf]
+E   	(No symbol) [0x7ff72ccd83b8]
+E   	(No symbol) [0x7ff72cccca88]
+E   	(No symbol) [0x7ff72c97aede]
+E   	(No symbol) [0x7ff72c764003]
+E   	(No symbol) [0x7ff72c75ebd4]
+E   	(No symbol) [0x7ff72c75ed64]
+E   	(No symbol) [0x7ff72c74796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_tariff_ftl_add_lkp.py:74: in test_ftl_cc_tariff_add_lkp
+    add_tariff.click_button(add_tariff.select_city_four, wait_type='located')
+reports\ftl-cc-copy-20261207\ftl_cc_observe.py:133: in observe_save
+    result = ftl_click(self, target, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'select_city_three' is not located within 10s</failure></testcase><testcase classname="tests.test_tariff_ftl_add_lkz" name="test_ftl_cc_tariff_add_lkz[lkz]" time="24.865"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'select_city_one' is not clickable within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff72c852c85]
+E   	(No symbol) [0x7ff72c754b20]
+E   	(No symbol) [0x7ff72c5c4313]
+E   	(No symbol) [0x7ff72cdcfb11]
+E   	(No symbol) [0x7ff72cdcfd6c]
+E   	(No symbol) [0x7ff72cdfe117]
+E   	(No symbol) [0x7ff72c5f8551]
+E   	(No symbol) [0x7ff72c5dd3f1]
+E   	(No symbol) [0x7ff72c5de723]
+E   	(No symbol) [0x7ff72ccb6cdf]
+E   	(No symbol) [0x7ff72ccd83b8]
+E   	(No symbol) [0x7ff72cccca88]
+E   	(No symbol) [0x7ff72c97aede]
+E   	(No symbol) [0x7ff72c764003]
+E   	(No symbol) [0x7ff72c75ebd4]
+E   	(No symbol) [0x7ff72c75ed64]
+E   	(No symbol) [0x7ff72c74796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+tests\test_tariff_ftl_add_lkz.py:76: in test_ftl_cc_tariff_add_lkz
+    add_tariff.click_button(add_tariff.select_city_one)
+reports\ftl-cc-copy-20261207\ftl_cc_observe.py:133: in observe_save
+    result = ftl_click(self, target, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:549: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'select_city_one' is not clickable within 10s</failure></testcase></testsuite></testsuites>

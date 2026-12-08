@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="2" failures="1" skipped="0" tests="4" time="148.707" timestamp="2026-12-02T14:31:34.737425+04:00" hostname="FirexPC"><testcase classname="tests.test_tariff_ltl_add_lke" name="test_ltl_tariff_add_lke[lke]" time="74.194"><error message="failed on setup with &quot;selenium.common.exceptions.TimeoutException: Message: Element 'sidebar_button' is not clickable within 10s&quot;">base\base_class.py:260: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff6e0e40f05]
+E   	(No symbol) [0x7ff6e0d41db0]
+E   	(No symbol) [0x7ff6e0bc3433]
+E   	(No symbol) [0x7ff6e1405fb1]
+E   	(No symbol) [0x7ff6e140620c]
+E   	(No symbol) [0x7ff6e1434607]
+E   	(No symbol) [0x7ff6e0bf5b01]
+E   	(No symbol) [0x7ff6e0bdbea1]
+E   	(No symbol) [0x7ff6e0bdd1d3]
+E   	(No symbol) [0x7ff6e12e0f0f]
+E   	(No symbol) [0x7ff6e1307638]
+E   	(No symbol) [0x7ff6e12faf28]
+E   	(No symbol) [0x7ff6e0f5e62e]
+E   	(No symbol) [0x7ff6e0d516f3]
+E   	(No symbol) [0x7ff6e0d4c304]
+E   	(No symbol) [0x7ff6e0d4c494]
+E   	(No symbol) [0x7ff6e0d3509c]
+E   	(No symbol) [0x7ffdcdf7dda7]
+E   	(No symbol) [0x7ffdcf819c6c]
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\conftest.py:136: in base_fixture
+    base, sidebar = base_test_with_login(domain, role)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\base_test.py:17: in base_test_with_login
+    sidebar.click_button(sidebar.sidebar_button)
+base\base_class.py:544: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:268: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'sidebar_button' is not clickable within 10s</error></testcase><testcase classname="tests.test_tariff_edit_lke" name="test_tariff_ltl_copy_lke[lke]" time="24.589"><error message="failed on setup with &quot;selenium.common.exceptions.TimeoutException: Message: Element 'sidebar_button' is not clickable within 10s&quot;">base\base_class.py:260: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff6e0e40f05]
+E   	(No symbol) [0x7ff6e0d41db0]
+E   	(No symbol) [0x7ff6e0bc3433]
+E   	(No symbol) [0x7ff6e1405fb1]
+E   	(No symbol) [0x7ff6e140620c]
+E   	(No symbol) [0x7ff6e1434607]
+E   	(No symbol) [0x7ff6e0bf5b01]
+E   	(No symbol) [0x7ff6e0bdbea1]
+E   	(No symbol) [0x7ff6e0bdd1d3]
+E   	(No symbol) [0x7ff6e12e0f0f]
+E   	(No symbol) [0x7ff6e1307638]
+E   	(No symbol) [0x7ff6e12faf28]
+E   	(No symbol) [0x7ff6e0f5e62e]
+E   	(No symbol) [0x7ff6e0d516f3]
+E   	(No symbol) [0x7ff6e0d4c304]
+E   	(No symbol) [0x7ff6e0d4c494]
+E   	(No symbol) [0x7ff6e0d3509c]
+E   	(No symbol) [0x7ffdcdf7dda7]
+E   	(No symbol) [0x7ffdcf819c6c]
+
+During handling of the above exception, another exception occurred:
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\conftest.py:136: in base_fixture
+    base, sidebar = base_test_with_login(domain, role)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\firex\PycharmProjects\vezubr_regress\tests\base_test.py:17: in base_test_with_login
+    sidebar.click_button(sidebar.sidebar_button)
+base\base_class.py:544: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:268: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'sidebar_button' is not clickable within 10s</error></testcase><testcase classname="tests.test_tariff_luo_add_lke" name="test_luo_tariff_add_lke[lke]" time="19.380" /><testcase classname="tests.test_tariff_edit_lke" name="test_tariff_luo_copy_lke[lke]" time="28.561"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s">base\base_class.py:260: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff6e0e40f05]
+E   	(No symbol) [0x7ff6e0d41db0]
+E   	(No symbol) [0x7ff6e0bc3433]
+E   	(No symbol) [0x7ff6e1405fb1]
+E   	(No symbol) [0x7ff6e140620c]
+E   	(No symbol) [0x7ff6e1434607]
+E   	(No symbol) [0x7ff6e0bf5b01]
+E   	(No symbol) [0x7ff6e0bdbea1]
+E   	(No symbol) [0x7ff6e0bdd1d3]
+E   	(No symbol) [0x7ff6e12e0f0f]
+E   	(No symbol) [0x7ff6e1307638]
+E   	(No symbol) [0x7ff6e12faf28]
+E   	(No symbol) [0x7ff6e0f5e62e]
+E   	(No symbol) [0x7ff6e0d516f3]
+E   	(No symbol) [0x7ff6e0d4c304]
+E   	(No symbol) [0x7ff6e0d4c494]
+E   	(No symbol) [0x7ff6e0d3509c]
+E   	(No symbol) [0x7ffdcdf7dda7]
+E   	(No symbol) [0x7ffdcf819c6c]
+
+During handling of the above exception, another exception occurred:
+tests\test_tariff_edit_lke.py:75: in test_tariff_luo_copy_lke
+    tariff.click_button(tariff.confirm_button)
+base\base_class.py:544: in click_button
+    result = self.get_element(updated_element_dict, wait_type=wait_type, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:268: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'confirm_button' is not clickable within 10s</failure></testcase></testsuite></testsuites>

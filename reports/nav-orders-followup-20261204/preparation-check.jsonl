@@ -1,0 +1,2 @@
+{"role": "lke", "path": "/regular-order/new", "form": {"actions": ["Отмена"], "fields": ["ТИП РЕЙСА\nГородской", "НАЗВАНИЕ ШАБЛОНА", "НАЧАЛО ПЕРИОДА", "КОНЕЦ ПЕРИОДА", "ПЕРИОД ВРЕМЕНИ", "ТИП АВТОПЕРЕВОЗКИ\nГрузовая", "ТИП ТС", "ТИП КУЗОВА\n \nВыберите тип кузова"]}, "driver_closed": true}
+{"role": "lkz", "selection_candidate_found": false, "driver_closed": true}

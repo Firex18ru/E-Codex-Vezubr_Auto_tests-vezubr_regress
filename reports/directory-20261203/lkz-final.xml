@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="30.050" timestamp="2026-12-03T15:54:33.253995+04:00" hostname="FirexPC"><testcase classname="tests.test_filter_directory_lkz" name="test_tariff_directory_lkz[lkz]" time="28.729"><failure message="AssertionError: Expected text 'ГГ-20250705130741' to be absent on the page, but it was found.">tests\test_filter_directory_lkz.py:295: in test_tariff_directory_lkz
+    add.verify_text_on_page(text='ГГ-20250705130741', should_exist=False)
+reports\directory-20261203\run.py:20: in inspect
+    original(self, text, should_exist)
+base\base_class.py:389: in verify_text_on_page
+    assert not text_found, f"Expected text '{text}' to be absent on the page, but it was found."
+           ^^^^^^^^^^^^^^
+E   AssertionError: Expected text 'ГГ-20250705130741' to be absent on the page, but it was found.</failure></testcase></testsuite></testsuites>

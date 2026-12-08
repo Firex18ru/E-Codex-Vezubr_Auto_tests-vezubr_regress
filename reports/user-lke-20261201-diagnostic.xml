@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="3" failures="0" skipped="0" tests="3" time="38.148" timestamp="2026-12-01T17:55:38.317945+04:00" hostname="FirexPC"><testcase classname="tests.test_user_edit_lke" name="test_user_responsible_fo_client_lke[lke]" time="13.553"><error message="failed on setup with &quot;selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element &lt;button type=&quot;button&quot; class=&quot;border narrow light-bold notBlocked top-nav__sidebar button-icon-menuHamburgerOrange element-button-icon element-button theme-simple&quot; default=&quot;&quot;&gt;...&lt;/button&gt; is not clickable at point (29, 30). Other element would receive the click: &lt;div tabindex=&quot;-1&quot; class=&quot;ant-modal-wrap &quot; role=&quot;dialog&quot; aria-labelledby=&quot;rcDialogTitle0&quot;&gt;...&lt;/div&gt;&#10;  (Session info: chrome=158.0.8127.38); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception&#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;(No symbol) [0x7ff7da200f05]&#10;&#09;(No symbol) [0x7ff7da101db0]&#10;&#09;(No symbol) [0x7ff7d9f83433]&#10;&#09;(No symbol) [0x7ff7da7cbf22]&#10;&#09;(No symbol) [0x7ff7da7ca53a]&#10;&#09;(No symbol) [0x7ff7da7c842f]&#10;&#09;(No symbol) [0x7ff7da7c7bc0]&#10;&#09;(No symbol) [0x7ff7da7bc842]&#10;&#09;(No symbol) [0x7ff7da7d902a]&#10;&#09;(No symbol) [0x7ff7da7bc289]&#10;&#09;(No symbol) [0x7ff7da7bc220]&#10;&#09;(No symbol) [0x7ff7d9fb5b01]&#10;&#09;(No symbol) [0x7ff7d9f9bea1]&#10;&#09;(No symbol) [0x7ff7d9f9d1d3]&#10;&#09;(No symbol) [0x7ff7da6a0f4f]&#10;&#09;(No symbol) [0x7ff7da6c7678]&#10;&#09;(No symbol) [0x7ff7da6baf68]&#10;&#09;(No symbol) [0x7ff7da31e62e]&#10;&#09;(No symbol) [0x7ff7da1116f3]&#10;&#09;(No symbol) [0x7ff7da10c304]&#10;&#09;(No symbol) [0x7ff7da10c494]&#10;&#09;(No symbol) [0x7ff7da0f509c]&#10;&#09;(No symbol) [0x7ffdfbcbdda7]&#10;&#09;(No symbol) [0x7ffdfd839c6c]&quot;">E   selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element &lt;button type="button" class="border narrow light-bold notBlocked top-nav__sidebar button-icon-menuHamburgerOrange element-button-icon element-button theme-simple" default=""&gt;...&lt;/button&gt; is not clickable at point (29, 30). Other element would receive the click: &lt;div tabindex="-1" class="ant-modal-wrap " role="dialog" aria-labelledby="rcDialogTitle0"&gt;...&lt;/div&gt;
+      (Session info: chrome=158.0.8127.38); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+    Stacktrace:
+    Symbols not available. Dumping unresolved backtrace:
+    	(No symbol) [0x7ff7da200f05]
+    	(No symbol) [0x7ff7da101db0]
+    	(No symbol) [0x7ff7d9f83433]
+    	(No symbol) [0x7ff7da7cbf22]
+    	(No symbol) [0x7ff7da7ca53a]
+    	(No symbol) [0x7ff7da7c842f]
+    	(No symbol) [0x7ff7da7c7bc0]
+    	(No symbol) [0x7ff7da7bc842]
+    	(No symbol) [0x7ff7da7d902a]
+    	(No symbol) [0x7ff7da7bc289]
+    	(No symbol) [0x7ff7da7bc220]
+    	(No symbol) [0x7ff7d9fb5b01]
+    	(No symbol) [0x7ff7d9f9bea1]
+    	(No symbol) [0x7ff7d9f9d1d3]
+    	(No symbol) [0x7ff7da6a0f4f]
+    	(No symbol) [0x7ff7da6c7678]
+    	(No symbol) [0x7ff7da6baf68]
+    	(No symbol) [0x7ff7da31e62e]
+    	(No symbol) [0x7ff7da1116f3]
+    	(No symbol) [0x7ff7da10c304]
+    	(No symbol) [0x7ff7da10c494]
+    	(No symbol) [0x7ff7da0f509c]
+    	(No symbol) [0x7ffdfbcbdda7]
+    	(No symbol) [0x7ffdfd839c6c]</error></testcase><testcase classname="tests.test_user_operations_lke" name="test_user_group_lke[lke]" time="11.203"><error message="failed on setup with &quot;selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id: session deleted as the browser has closed the connection&#10;from disconnected: not connected to DevTools&#10;  (Session info: chrome=158.0.8127.38); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception&#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;(No symbol) [0x7ff7da200f05]&#10;&#09;(No symbol) [0x7ff7da101db0]&#10;&#09;(No symbol) [0x7ff7d9f83433]&#10;&#09;(No symbol) [0x7ff7d9f77d7f]&#10;&#09;(No symbol) [0x7ff7d9f89a4d]&#10;&#09;(No symbol) [0x7ff7d9fb1546]&#10;&#09;(No symbol) [0x7ff7d9fb583f]&#10;&#09;(No symbol) [0x7ff7d9f9bea1]&#10;&#09;(No symbol) [0x7ff7d9f9d1d3]&#10;&#09;(No symbol) [0x7ff7da6a0f4f]&#10;&#09;(No symbol) [0x7ff7da6c7678]&#10;&#09;(No symbol) [0x7ff7da6baf68]&#10;&#09;(No symbol) [0x7ff7da31e62e]&#10;&#09;(No symbol) [0x7ff7da1116f3]&#10;&#09;(No symbol) [0x7ff7da10c304]&#10;&#09;(No symbol) [0x7ff7da10c494]&#10;&#09;(No symbol) [0x7ff7da0f509c]&#10;&#09;(No symbol) [0x7ffdfbcbdda7]&#10;&#09;(No symbol) [0x7ffdfd839c6c]&quot;">E   selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id: session deleted as the browser has closed the connection
+    from disconnected: not connected to DevTools
+      (Session info: chrome=158.0.8127.38); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+    Stacktrace:
+    Symbols not available. Dumping unresolved backtrace:
+    	(No symbol) [0x7ff7da200f05]
+    	(No symbol) [0x7ff7da101db0]
+    	(No symbol) [0x7ff7d9f83433]
+    	(No symbol) [0x7ff7d9f77d7f]
+    	(No symbol) [0x7ff7d9f89a4d]
+    	(No symbol) [0x7ff7d9fb1546]
+    	(No symbol) [0x7ff7d9fb583f]
+    	(No symbol) [0x7ff7d9f9bea1]
+    	(No symbol) [0x7ff7d9f9d1d3]
+    	(No symbol) [0x7ff7da6a0f4f]
+    	(No symbol) [0x7ff7da6c7678]
+    	(No symbol) [0x7ff7da6baf68]
+    	(No symbol) [0x7ff7da31e62e]
+    	(No symbol) [0x7ff7da1116f3]
+    	(No symbol) [0x7ff7da10c304]
+    	(No symbol) [0x7ff7da10c494]
+    	(No symbol) [0x7ff7da0f509c]
+    	(No symbol) [0x7ffdfbcbdda7]
+    	(No symbol) [0x7ffdfd839c6c]</error></testcase><testcase classname="tests.test_user_add_lke" name="test_user_add_lke[lke]" time="13.346"><error message="failed on setup with &quot;selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element &lt;button type=&quot;button&quot; class=&quot;border narrow light-bold notBlocked top-nav__sidebar button-icon-menuHamburgerOrange element-button-icon element-button theme-simple&quot; default=&quot;&quot;&gt;...&lt;/button&gt; is not clickable at point (29, 30). Other element would receive the click: &lt;div tabindex=&quot;-1&quot; class=&quot;ant-modal-wrap &quot; role=&quot;dialog&quot; aria-labelledby=&quot;rcDialogTitle0&quot;&gt;...&lt;/div&gt;&#10;  (Session info: chrome=158.0.8127.38); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception&#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;(No symbol) [0x7ff7da200f05]&#10;&#09;(No symbol) [0x7ff7da101db0]&#10;&#09;(No symbol) [0x7ff7d9f83433]&#10;&#09;(No symbol) [0x7ff7da7cbf22]&#10;&#09;(No symbol) [0x7ff7da7ca53a]&#10;&#09;(No symbol) [0x7ff7da7c842f]&#10;&#09;(No symbol) [0x7ff7da7c7bc0]&#10;&#09;(No symbol) [0x7ff7da7bc842]&#10;&#09;(No symbol) [0x7ff7da7d902a]&#10;&#09;(No symbol) [0x7ff7da7bc289]&#10;&#09;(No symbol) [0x7ff7da7bc220]&#10;&#09;(No symbol) [0x7ff7d9fb5b01]&#10;&#09;(No symbol) [0x7ff7d9f9bea1]&#10;&#09;(No symbol) [0x7ff7d9f9d1d3]&#10;&#09;(No symbol) [0x7ff7da6a0f4f]&#10;&#09;(No symbol) [0x7ff7da6c7678]&#10;&#09;(No symbol) [0x7ff7da6baf68]&#10;&#09;(No symbol) [0x7ff7da31e62e]&#10;&#09;(No symbol) [0x7ff7da1116f3]&#10;&#09;(No symbol) [0x7ff7da10c304]&#10;&#09;(No symbol) [0x7ff7da10c494]&#10;&#09;(No symbol) [0x7ff7da0f509c]&#10;&#09;(No symbol) [0x7ffdfbcbdda7]&#10;&#09;(No symbol) [0x7ffdfd839c6c]&quot;">E   selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element &lt;button type="button" class="border narrow light-bold notBlocked top-nav__sidebar button-icon-menuHamburgerOrange element-button-icon element-button theme-simple" default=""&gt;...&lt;/button&gt; is not clickable at point (29, 30). Other element would receive the click: &lt;div tabindex="-1" class="ant-modal-wrap " role="dialog" aria-labelledby="rcDialogTitle0"&gt;...&lt;/div&gt;
+      (Session info: chrome=158.0.8127.38); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+    Stacktrace:
+    Symbols not available. Dumping unresolved backtrace:
+    	(No symbol) [0x7ff7da200f05]
+    	(No symbol) [0x7ff7da101db0]
+    	(No symbol) [0x7ff7d9f83433]
+    	(No symbol) [0x7ff7da7cbf22]
+    	(No symbol) [0x7ff7da7ca53a]
+    	(No symbol) [0x7ff7da7c842f]
+    	(No symbol) [0x7ff7da7c7bc0]
+    	(No symbol) [0x7ff7da7bc842]
+    	(No symbol) [0x7ff7da7d902a]
+    	(No symbol) [0x7ff7da7bc289]
+    	(No symbol) [0x7ff7da7bc220]
+    	(No symbol) [0x7ff7d9fb5b01]
+    	(No symbol) [0x7ff7d9f9bea1]
+    	(No symbol) [0x7ff7d9f9d1d3]
+    	(No symbol) [0x7ff7da6a0f4f]
+    	(No symbol) [0x7ff7da6c7678]
+    	(No symbol) [0x7ff7da6baf68]
+    	(No symbol) [0x7ff7da31e62e]
+    	(No symbol) [0x7ff7da1116f3]
+    	(No symbol) [0x7ff7da10c304]
+    	(No symbol) [0x7ff7da10c494]
+    	(No symbol) [0x7ff7da0f509c]
+    	(No symbol) [0x7ffdfbcbdda7]
+    	(No symbol) [0x7ffdfd839c6c]</error></testcase></testsuite></testsuites>

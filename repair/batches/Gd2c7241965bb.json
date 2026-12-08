@@ -1,0 +1,36 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "zero_matches",
+    "page": "profile_page.Profile",
+    "element": "Reference element",
+    "selector": "//div[@class='ant-modal-confirm-content' and text()='Профиль успешно обновлен']",
+    "count": 0,
+    "visible": 0,
+    "route": "/profile/main",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_profile_edit.py::test_profile_check_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_profile_edit.py_test_profile_check_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_profile_edit.py_test_profile_check_lke[lke]_2026.11.25.22.24.50.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "zero_matches",
+    "page": "profile_page.Profile",
+    "element": "Reference element",
+    "selector": "//div[@class='ant-modal-confirm-content' and text()='Профиль успешно обновлен']",
+    "count": 0,
+    "visible": 0,
+    "route": "/profile/main",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_profile_edit.py::test_profile_edit_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_profile_edit.py_test_profile_edit_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_profile_edit.py_test_profile_edit_lke[lke]_2026.11.25.22.25.49.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

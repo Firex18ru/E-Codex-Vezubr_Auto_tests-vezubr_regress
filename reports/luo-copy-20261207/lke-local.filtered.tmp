@@ -1,0 +1,92 @@
+📌 Запуск локального Chrome...
+Start test
+Current url: https://enter.vezubr.com/login
+Input in user_email_input: ***
+Input in password_input: ***
+Click on login_button
+Click on sidebar_button
+Move to directories_hover
+Click on tariffs_list_button
+Assert "Тарифы" exact "Тарифы"
+Click on add_tariff_button
+Select 'ПРР' from dropdown tariff_type_select
+Input in tariff_name_input: ПРР-AUTO-61ec86cce4a9
+Select 'Грузчик' from dropdown loader_type_select
+Click on price_input
+Input in params_input: 2506
+Click on price_hour_input
+Input in params_input: 735
+Click on price_mrr_input
+Input in params_input: 384
+TARIFF_BEFORE add_tariff_button {"cells": [["tariff-cost-wrap tariff-cost-wrap--editable", "2506", null], ["tariff-cost-wrap tariff-cost-wrap--editable", "735", null], ["tariff-cost-wrap tariff-cost-wrap--editable", "", null], ["tariff-cost-wrap tariff-cost-wrap--editable", "", null], ["tariff-cost-wrap tariff-cost-wrap--editable", "", null]], "modals": [], "path": "/tariffs/add"}
+Click on add_tariff_button
+Assert "Тариф был успешно создан" exact "Тариф был успешно создан"
+Click on confirm_add_button
+Input in tariff_name_filter: ПРР-AUTO-61ec86cce4a9
+Click on tariff_link_by_name
+Click on action_menu_button
+Click on copy_tariff_button
+TARIFF_COPY_FORM {"cells": [["tariff-cost-wrap tariff-cost-wrap--editable", "2506", null], ["tariff-cost-wrap tariff-cost-wrap--editable", "735", null], ["tariff-cost-wrap tariff-cost-wrap--editable", "384", null], ["tariff-cost-wrap tariff-cost-wrap--editable", "", null], ["tariff-cost-wrap tariff-cost-wrap--editable", "", null], ["tariff-cost-wrap tariff-cost-wrap--editable", "", null]], "modals": [], "path": "/tariffs/copy/26769"}
+Backspace all times and input in tariff_name_input: ПРР-AUTO-61ec86cce4a9-copy
+Click on price_input
+Backspace all times and input in params_input: 2982
+Click on price_hour_input
+Backspace all times and input in params_input: 953
+Click on price_mrr_input
+Backspace all times and input in params_input: 495
+TARIFF_BEFORE add_tariff_button {"cells": [["tariff-cost-wrap tariff-cost-wrap--editable", "2506", null], ["tariff-cost-wrap tariff-cost-wrap--editable", "735", null], ["tariff-cost-wrap tariff-cost-wrap--editable", "", null], ["tariff-cost-wrap tariff-cost-wrap--editable", "", null], ["tariff-cost-wrap tariff-cost-wrap--editable", "", null]], "modals": [], "path": "/tariffs/copy/26769"}
+Click on add_tariff_button
+Element 'Reference element' is not visible within 10s
+Screenshot saved at: E:\Codex\Vezubr_Auto_tests\vezubr_regress\screens\tests_test_tariff_edit_lke.py_test_tariff_luo_copy_lke[lke]_2026.12.07.09.05.51.png
+TARIFF_END {"cells": [["tariff-cost-wrap tariff-cost-wrap--editable", "2506", null], ["tariff-cost-wrap tariff-cost-wrap--editable", "735", null], ["tariff-cost-wrap tariff-cost-wrap--editable", "384", null], ["tariff-cost-wrap tariff-cost-wrap--editable", "", null], ["tariff-cost-wrap tariff-cost-wrap--editable", "", null], ["tariff-cost-wrap tariff-cost-wrap--editable", "", null]], "modals": ["Ошибка\nЗначение не является допустимым целым числом.\nЗначение не является допустимым целым числом.\nЗначение не является допустимым целым числом.\nOK"], "path": "/tariffs/copy/26769"}
+TARIFF_HTTP POST /v1/api/tariffs/create/hourly {".type": ["int", 2], ".dayHourFrom": ["int", 0], ".dayHourTill": ["int", 24], ".territoryId": ["int", 1], ".baseLoadersWorkCosts[0].hoursWork": ["int", 7], ".baseLoadersWorkCosts[0].cost": ["int", 250600], ".loadersWorkDistanceCosts[0].distance": ["int", 10], ".loadersWorkDistanceCosts[0].cost": ["int", 38400], ".specialityServiceCosts[0].article": ["int", 2021], ".specialityServiceCosts[0].costPerService": ["int", 73500]}
+TARIFF_RESPONSE /v1/api/tariffs/create/hourly 200 {".id": ["int", 26769], ".type": ["int", 1], ".dayHourFrom": ["int", 0], ".dayHourTill": ["int", 24], ".territoryId": ["int", 1], ".contractorId": ["int", 2447], ".params.specialityServiceCosts[0].article": ["int", 2021], ".params.specialityServiceCosts[0].costPerService": ["int", 60246], ".params.baseLoadersWorkCosts[0].cost": ["int", 205410], ".params.baseLoadersWorkCosts[0].hoursWork": ["int", 7], ".params.loadersWorkDistanceCosts[0].distance": ["int", 10], ".params.loadersWorkDistanceCosts[0].cost": ["int", 31475], ".costVatRate": ["int", 22], ".roundMinutes": ["int", 60], ".currency": ["int", 643]}
+TARIFF_HTTP POST /v1/api/tariffs/create/hourly {".id": ["int", 26769], ".type": ["int", 2], ".dayHourFrom": ["int", 0], ".dayHourTill": ["int", 24], ".territoryId": ["int", 1], ".baseLoadersWorkCosts[0].hoursWork": ["int", 7], ".baseLoadersWorkCosts[0].cost": ["float", 250600.2], ".loadersWorkDistanceCosts[0].distance": ["int", 10], ".loadersWorkDistanceCosts[0].cost": ["float", 38399.5], ".specialityServiceCosts[0].article": ["int", 2021], ".specialityServiceCosts[0].costPerService": ["float", 73500.12]}
+TARIFF_RESPONSE /v1/api/tariffs/create/hourly 400 {".errors[0].message": "целочисленная валидация", ".errors[1].message": "целочисленная валидация", ".errors[2].message": "целочисленная валидация"}
+FCHROMEDRIVER 8064 exit 0
+
+================================== FAILURES ===================================
+________________________ test_tariff_luo_copy_lke[lke] ________________________
+base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff72c852c85]
+E   	(No symbol) [0x7ff72c754b20]
+E   	(No symbol) [0x7ff72c5c4313]
+E   	(No symbol) [0x7ff72cdcfb11]
+E   	(No symbol) [0x7ff72cdcfd6c]
+E   	(No symbol) [0x7ff72cdfe117]
+E   	(No symbol) [0x7ff72c5f8551]
+E   	(No symbol) [0x7ff72c5dd3f1]
+E   	(No symbol) [0x7ff72c5de723]
+E   	(No symbol) [0x7ff72ccb6cdf]
+E   	(No symbol) [0x7ff72ccd83b8]
+E   	(No symbol) [0x7ff72cccca88]
+E   	(No symbol) [0x7ff72c97aede]
+E   	(No symbol) [0x7ff72c764003]
+E   	(No symbol) [0x7ff72c75ebd4]
+E   	(No symbol) [0x7ff72c75ed64]
+E   	(No symbol) [0x7ff72c74796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+tests\test_tariff_edit_lke.py:45: in test_tariff_luo_copy_lke
+    check_loader_tariff_copy(base)
+helpers\tariff_setup.py:80: in check_loader_tariff_copy
+    tariff.assert_element_text(tariff.add_tariff_button, wait_type="visible", match_type="contains")
+base\base_class.py:343: in assert_element_text
+    element = self.get_element(element_info, wait_type=wait_type)['element']
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'Reference element' is not visible within 10s
+- generated xml file: E:\Codex\Vezubr_Auto_tests\vezubr_regress\reports\luo-copy-20261207\lke-local.xml -
+=========================== short test summary info ===========================
+FAILED tests/test_tariff_edit_lke.py::test_tariff_luo_copy_lke[lke] - seleniu...
+1 failed in 29.23s

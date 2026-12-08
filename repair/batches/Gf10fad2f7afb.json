@@ -1,0 +1,36 @@
+[
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "profile_page.Profile",
+    "element": "confirm_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/profile/main",
+    "host": "producer.vezubr.com",
+    "nodeid": "tests/test_profile_edit.py::test_profile_edit_lkp[lkp]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_profile_edit.py_test_profile_edit_lkp[lkp].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_profile_edit.py_test_profile_edit_lkp[lkp]_2026.11.25.22.26.18.png"
+    ],
+    "pytest_nodeid": true
+  },
+  {
+    "kind": "timeout_clickable",
+    "evidence": "multiple_matches",
+    "page": "profile_page.Profile",
+    "element": "confirm_button",
+    "selector": "//button[@class='ant-btn ant-btn-primary']",
+    "count": 2,
+    "visible": 1,
+    "route": "/profile/main",
+    "host": "client.vezubr.com",
+    "nodeid": "tests/test_profile_edit.py::test_profile_edit_lkz[lkz]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_profile_edit.py_test_profile_edit_lkz[lkz].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_profile_edit.py_test_profile_edit_lkz[lkz]_2026.11.25.22.25.18.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

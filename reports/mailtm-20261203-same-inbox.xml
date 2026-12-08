@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="164.016" timestamp="2026-12-03T13:22:38.981694+04:00" hostname="FirexPC"><testcase classname="tests.test_registration_new" name="test_simple_registration_new_lke_with_email[without_login]" time="78.772"><failure message="TimeoutError: mail.tm confirmation: письмо не получено за 60.0 с; последний временный сбой: mail.tm /messages: HTTP 429">tests\test_registration_new.py:168: in test_simple_registration_new_lke_with_email
+    reg.confirm_email(mail_api)
+pages\registration_page.py:499: in confirm_email
+    message = mail_api.wait_for_message(timeout=60, matches=mail_api.find_confirmation_code)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pages\registration_page.py:199: in wait_for_message
+    raise TimeoutError(f"mail.tm {stage}: письмо не получено за {time.monotonic() - started:.1f} с{details}")
+E   TimeoutError: mail.tm confirmation: письмо не получено за 60.0 с; последний временный сбой: mail.tm /messages: HTTP 429</failure></testcase><testcase classname="tests.test_registration_new" name="test_reset_password_lkz[without_login]" time="77.360"><failure message="TimeoutError: mail.tm confirmation: письмо не получено за 60.0 с; последний временный сбой: mail.tm /messages: HTTP 429">tests\test_registration_new.py:231: in test_reset_password_lkz
+    reg.confirm_email(mail_api)
+pages\registration_page.py:499: in confirm_email
+    message = mail_api.wait_for_message(timeout=60, matches=mail_api.find_confirmation_code)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pages\registration_page.py:199: in wait_for_message
+    raise TimeoutError(f"mail.tm {stage}: письмо не получено за {time.monotonic() - started:.1f} с{details}")
+E   TimeoutError: mail.tm confirmation: письмо не получено за 60.0 с; последний временный сбой: mail.tm /messages: HTTP 429</failure></testcase></testsuite></testsuites>

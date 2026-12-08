@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="95.188" timestamp="2026-12-04T16:17:13.369073+04:00" hostname="FirexPC"><testcase classname="tests.test_extra_agreement_add_lkz" name="test_extra_agreements_producer_add_lkz[lkz]" time="95.120" /></testsuite></testsuites>

@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "AssertionError",
+    "evidence": "undetermined",
+    "page": "filters_gm_lkz_lke_page.GmFilters",
+    "element": "",
+    "selector": "",
+    "count": null,
+    "visible": 0,
+    "route": "/assignments/list",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_filter_lke.py::test_filter_gm_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_filter_lke.py_test_filter_gm_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_filter_lke.py_test_filter_gm_lke[lke]_2026.11.25.21.41.44.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

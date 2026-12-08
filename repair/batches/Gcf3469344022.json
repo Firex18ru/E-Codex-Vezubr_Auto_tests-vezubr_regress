@@ -1,0 +1,20 @@
+[
+  {
+    "kind": "ElementClickInterceptedException",
+    "evidence": "undetermined",
+    "page": "",
+    "element": "",
+    "selector": "",
+    "count": null,
+    "visible": 0,
+    "route": "/address-form/create",
+    "host": "expeditor.vezubr.com",
+    "nodeid": "tests/test_address_add.py::test_address_add_lke[lke]",
+    "report": "repair\\baseline\\20261201-131550\\failures\\tests_test_address_add.py_test_address_add_lke[lke].json",
+    "screens": [
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_address_add.py_test_address_add_lke[lke]_2026.11.25.20.28.27.png",
+      "repair\\baseline\\20261201-131550\\screens\\tests_test_address_add.py_test_address_add_lke[lke]_2026.11.25.20.50.19.png"
+    ],
+    "pytest_nodeid": true
+  }
+]

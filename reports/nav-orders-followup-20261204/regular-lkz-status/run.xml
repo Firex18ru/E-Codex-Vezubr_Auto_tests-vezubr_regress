@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="28.670" timestamp="2026-12-04T18:35:20.570323+04:00" hostname="FirexPC"><testcase classname="tests.test_filter_old_ftl" name="test_filter_regular_order_lkz[lkz]" time="28.100"><failure message="selenium.common.exceptions.TimeoutException: Message: Element 'Неактивный шаблон 25-172973' is not visible within 10s">base\base_class.py:265: in get_element
+    element = WebDriverWait(self.driver, timeout).until(condition(locator))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: 
+E   Stacktrace:
+E   Symbols not available. Dumping unresolved backtrace:
+E   	(No symbol) [0x7ff62ec12c85]
+E   	(No symbol) [0x7ff62eb14b20]
+E   	(No symbol) [0x7ff62e984313]
+E   	(No symbol) [0x7ff62f18fb11]
+E   	(No symbol) [0x7ff62f18fd6c]
+E   	(No symbol) [0x7ff62f1be117]
+E   	(No symbol) [0x7ff62e9b8551]
+E   	(No symbol) [0x7ff62e99d3f1]
+E   	(No symbol) [0x7ff62e99e723]
+E   	(No symbol) [0x7ff62f076cdf]
+E   	(No symbol) [0x7ff62f0983b8]
+E   	(No symbol) [0x7ff62f08ca88]
+E   	(No symbol) [0x7ff62ed3aede]
+E   	(No symbol) [0x7ff62eb24003]
+E   	(No symbol) [0x7ff62eb1ebd4]
+E   	(No symbol) [0x7ff62eb1ed64]
+E   	(No symbol) [0x7ff62eb0796c]
+E   	(No symbol) [0x7ffeb05cdda7]
+E   	(No symbol) [0x7ffeb2839c6c]
+
+During handling of the above exception, another exception occurred:
+tests\test_filter_old_ftl.py:677: in test_filter_regular_order_lkz
+    add.get_element(inactive_template, wait_type='visible')
+base\base_class.py:273: in get_element
+    raise TimeoutException(message)
+E   selenium.common.exceptions.TimeoutException: Message: Element 'Неактивный шаблон 25-172973' is not visible within 10s</failure></testcase></testsuite></testsuites>

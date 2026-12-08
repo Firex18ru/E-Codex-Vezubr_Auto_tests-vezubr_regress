@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="22.629" timestamp="2026-12-07T12:51:30.457377+04:00" hostname="FirexPC"><testcase classname="tests.test_filter_lke" name="test_filter_gm_lke[lke]" time="22.363"><failure message="AssertionError: Expected text '2448445440000' to be present on the page, but it was not found.">C:\Users\firex\PycharmProjects\vezubr_regress\tests\test_filter_lke.py:84: in test_filter_gm_lke
+    add.filter_type_gm()
+pages\filters_gm_lkz_lke_page.py:350: in filter_type_gm
+    self.verify_text_on_page(text="2448445440000")
+base\base_class.py:387: in verify_text_on_page
+    assert text_found, f"Expected text '{text}' to be present on the page, but it was not found."
+           ^^^^^^^^^^
+E   AssertionError: Expected text '2448445440000' to be present on the page, but it was not found.</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="33.011" timestamp="2026-12-08T12:21:55.268085+04:00" hostname="FirexPC"><testcase classname="tests.test_topbar" name="test_topbar_lkz[lkz]" time="32.130"><failure message="selenium.common.exceptions.TimeoutException: Message:">tests\test_topbar.py:76: in test_topbar_lkz
+    WebDriverWait(base.driver, 10).until(EC.url_matches(r"/monitor/selection(?:[/?#]|$)"))
+.venv\Lib\site-packages\selenium\webdriver\support\wait.py:138: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message:</failure><system-out>--------------------------------- Captured Out ---------------------------------
+#x1F4CC Запуск локального Chrome...
+Start test
+Current url: https://enter.vezubr.com/login
+Input in user_email_input: ***
+Input in password_input: ***
+Click on login_button
+Click on sidebar_button
+Move to directories_hover
+Click on settings_button
+Assert "Настройки" exact "Настройки"
+Select 'Мониторинг FTL Заявок' from dropdown customizing_top_menu
+Page refreshed successfully.
+Select 'Задания' from dropdown customizing_top_menu
+Page refreshed successfully.
+Click on МОНИТОРИНГ FTL ЗАЯВОК
+Click on sidebar_button
+Move to directories_hover
+Click on settings_button
+Assert "Настройки" exact "Настройки"
+Select 'Задания' from dropdown customizing_top_menu
+Page refreshed successfully.
+Select 'Мониторинг FTL Заявок' from dropdown customizing_top_menu
+Page refreshed successfully.
+
+</system-out></testcase></testsuite></testsuites>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="22.205" timestamp="2026-12-07T13:10:48.151943+04:00" hostname="FirexPC"><testcase classname="tests.test_tariff_edit_lkp" name="test_tariff_luo_copy_lkp[lkp]" time="21.057"><failure message="AssertionError: Expected '3093', but found '3600'.">tests\test_tariff_edit_lkp.py:44: in test_tariff_luo_copy_lkp
+    check_loader_tariff_copy(base)
+helpers\tariff_setup.py:90: in check_loader_tariff_copy
+    tariff.assert_element_text(tariff.loader_cost_cell(column), str(value), wait_type="visible")
+base\base_class.py:355: in assert_element_text
+    assert re.fullmatch(re.escape(expected_value), value_word), \
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: Expected '3093', but found '3600'.</failure></testcase></testsuite></testsuites>

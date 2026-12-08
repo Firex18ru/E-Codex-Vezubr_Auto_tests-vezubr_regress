@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="42.478" timestamp="2026-12-07T13:12:05.104125+04:00" hostname="FirexPC"><testcase classname="tests.test_tariff_luo_add_lkp" name="test_luo_tariff_add_lkp[lkp]" time="42.260" /></testsuite></testsuites>

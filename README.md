@@ -1,10 +1,58 @@
 # VezubrWebAuto
 
-Проект автоматизации тестирования Web приложения
+Проект автоматизированного тестирования веб-приложения Vezubr.
 
-общее количество тестов - 350
+## Общая информация
 
-python -m pytest -s -v        # запуск всех тестов
-python -m pytest -s -v -k test_ftl_request_republish_lke   # запуск отдельного теста по его названию
-pytest -m smoke --domain=ru   # запуск быстрых тестов прода   
-pytest -m smoke --domain=ru --collect-only -q  # список тестов
+- Язык программирования: Python
+- Тестовый фреймворк: Pytest
+- Архитектура: Page Object Model (POM)
+- Общее количество автотестов: 355
+
+## Структура проекта
+
+| Директория | Назначение |
+|---|---|
+| tests/ | Автоматизированные тесты |
+| pages/ | Page Object классы |
+| api_pages/ | Работа с API |
+| base/ | Базовые классы |
+| helpers/ | Вспомогательные функции |
+| utilities/ | Утилиты |
+| assets/ | Ресурсы проекта |
+| reports/ | Отчёты о выполнении тестов |
+| failures/ | Информация о падениях тестов |
+| repair/ | Материалы по восстановлению тестов |
+| scripts/ | Вспомогательные скрипты |
+
+## Запуск автотестов
+
+### Запуск всех тестов
+
+```bash
+python -m pytest -s -v
+```
+
+### Запуск отдельного теста по названию
+
+```bash
+python -m pytest -s -v -k test_ftl_request_republish_lke
+```
+
+### Запуск Smoke-тестов на Production
+
+```bash
+python -m pytest -m smoke --domain=ru
+```
+
+### Получение списка Smoke-тестов без запуска
+
+```bash
+python -m pytest -m smoke --domain=ru --collect-only -q
+```
+
+### Получение полного списка и количества автотестов
+
+```bash
+python -m pytest --collect-only -q
+```
